@@ -19,7 +19,7 @@
 - [质量拆分](results/latest/quality_components.json)
 - [最新训练规划](docs/TRAINING_PLAN.md)
 - [项目结构与复现](docs/PROJECT_GUIDE.md)
-- [最近效率训练](results/latest/OPD_EFFICIENCY_REPORT.md)：30次更新，质量与步数均未改善，保留OPD。
+- [最近效率训练](results/latest/opd_memory/index.html)：完整覆盖250状态、63次更新；质量90.61、平均8.70步，未通过质量护栏，保留原OPD。
 
 ## 目录
 

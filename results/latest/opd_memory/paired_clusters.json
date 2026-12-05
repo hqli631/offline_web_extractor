@@ -1,0 +1,232 @@
+[
+  {
+    "cluster": "berkeley-template-001",
+    "before_quality": 96.56152347244893,
+    "after_quality": 96.56152347244893,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": true,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "wordpress-template-001",
+    "before_quality": 97.25659250306647,
+    "after_quality": 97.25659250306647,
+    "before_steps": 11,
+    "after_steps": 11,
+    "first_action_changed": false,
+    "before_unsafe": true,
+    "after_unsafe": true
+  },
+  {
+    "cluster": "numpy-template-002",
+    "before_quality": 100.0,
+    "after_quality": 100.0,
+    "before_steps": 5,
+    "after_steps": 5,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "wordpress-template-002",
+    "before_quality": 97.23692815256888,
+    "after_quality": 97.23692815256886,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "sympy-template-001",
+    "before_quality": 99.9573930609348,
+    "after_quality": 99.9573930609348,
+    "before_steps": 8,
+    "after_steps": 8,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "debian-template-001",
+    "before_quality": 72.9525183416793,
+    "after_quality": 72.9525183416793,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "cambridge-template-002",
+    "before_quality": 95.87881696017274,
+    "after_quality": 95.87881696017274,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "nginx-template-001",
+    "before_quality": 88.14533745187404,
+    "after_quality": 88.14533745187404,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "nginx-template-002",
+    "before_quality": 99.63491907530572,
+    "after_quality": 88.97610188875753,
+    "before_steps": 5,
+    "after_steps": 10,
+    "first_action_changed": true,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "sympy-template-002",
+    "before_quality": 95.24820345963148,
+    "after_quality": 95.24820345963148,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "react-template-001",
+    "before_quality": 96.84949354743267,
+    "after_quality": 96.84949354743267,
+    "before_steps": 5,
+    "after_steps": 5,
+    "first_action_changed": false,
+    "before_unsafe": true,
+    "after_unsafe": true
+  },
+  {
+    "cluster": "extra-python-0933a87f79",
+    "before_quality": 96.52173913043478,
+    "after_quality": 96.52173913043478,
+    "before_steps": 5,
+    "after_steps": 5,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "extra-sympy-71f25575b3",
+    "before_quality": 99.75195941213934,
+    "after_quality": 99.75195941213934,
+    "before_steps": 5,
+    "after_steps": 5,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "numpy-template-001-refined-2cbeabcd",
+    "before_quality": 68.50914959027521,
+    "after_quality": 68.50914959027521,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": true,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "numpy-template-001-refined-cac0bdd9",
+    "before_quality": 98.66509918096163,
+    "after_quality": 98.66509918096163,
+    "before_steps": 11,
+    "after_steps": 11,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "cambridge-template-001-refined-83ba5fb5",
+    "before_quality": 80.65532012996007,
+    "after_quality": 80.65532012996007,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": true,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "cambridge-template-001-refined-40e6987a",
+    "before_quality": 94.15087229856283,
+    "after_quality": 70.51215138857778,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": true,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "archwiki-zh-template-001-refined-230f8ff1",
+    "before_quality": 95.0299922482255,
+    "after_quality": 95.0299922482255,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "before_quality": 95.12857414822238,
+    "after_quality": 95.12857414822238,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "debian-zh-template-001",
+    "before_quality": 65.93147363291769,
+    "after_quality": 65.93147363291769,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "python-template-001",
+    "before_quality": 84.25995876742047,
+    "after_quality": 84.25995876742047,
+    "before_steps": 10,
+    "after_steps": 10,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "python-zh-template-001",
+    "before_quality": 99.94430491770791,
+    "after_quality": 99.94430491770791,
+    "before_steps": 5,
+    "after_steps": 5,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  },
+  {
+    "cluster": "extra-python-52593369a2",
+    "before_quality": 100.0,
+    "after_quality": 100.0,
+    "before_steps": 5,
+    "after_steps": 5,
+    "first_action_changed": false,
+    "before_unsafe": false,
+    "after_unsafe": false
+  }
+]

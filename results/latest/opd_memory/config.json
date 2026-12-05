@@ -1,0 +1,11 @@
+{
+  "opd_path": "/data/project3-realweb-v9/run9/opd/round-3/adapter",
+  "lr": 3e-06,
+  "kl": 0.1,
+  "seed": 83,
+  "epochs": 2,
+  "accumulation": 4,
+  "gpu_cap_seconds": 10800,
+  "api_calls": 0,
+  "goal": "preserve quality,>=one complete epoch, measure probability and greedy actions; <=2epochs"
+}

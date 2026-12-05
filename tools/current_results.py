@@ -12,8 +12,12 @@ def main():
         shutil.copy2(v11/n,OUT/n)
     # No links into local-only outputs on the published page.
     page=(OUT/'index.html').read_text(encoding='utf8');page=page.replace(' · <a href="full_experiment_archive/index.html">完整实验与失败记录</a>','')
+    if (OUT/'opd_memory/index.html').exists():
+        page=page.replace('</html>','<p><a href="opd_memory/index.html">最新OPD效率专项训练：结果与失败分析</a></p></html>')
     (OUT/'index.html').write_text(page,encoding='utf8')
-    shutil.copy2(v12/'FINAL_REPORT.md',OUT/'OPD_EFFICIENCY_REPORT.md')
+    if not (OUT/'opd_memory/results.json').exists():
+        text=(v12/'FINAL_REPORT.md').read_text(encoding='utf8').replace('OPD（原 OPD／新工具）','OPD')
+        (OUT/'OPD_EFFICIENCY_REPORT.md').write_text(text,encoding='utf8')
     sources={
         'base.jsonl':ROOT/'outputs/realweb_training.v10/downloaded/run10/development-base.jsonl',
         'sft.jsonl':ROOT/'outputs/realweb_training.v10/downloaded/run10/development-SFT.jsonl',

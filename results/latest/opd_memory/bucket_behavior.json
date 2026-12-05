@@ -1,0 +1,50 @@
+{
+  "fallback": {
+    "states": 32,
+    "before_probability": 0.005701198122039841,
+    "after_probability": 0.03732701705666841,
+    "before_greedy": 0.0,
+    "after_greedy": 0.0,
+    "greedy_changed": 5
+  },
+  "initial_preservation": {
+    "states": 14,
+    "before_probability": 0.3440833474908556,
+    "after_probability": 0.29420302488974165,
+    "before_greedy": 0.9285714285714286,
+    "after_greedy": 0.8571428571428571,
+    "greedy_changed": 1
+  },
+  "initial_qualified": {
+    "states": 4,
+    "before_probability": 0.05699070880655199,
+    "after_probability": 0.07440299354493618,
+    "before_greedy": 0.0,
+    "after_greedy": 0.0,
+    "greedy_changed": 0
+  },
+  "publish": {
+    "states": 34,
+    "before_probability": 0.9062711824389065,
+    "after_probability": 0.8844257084762349,
+    "before_greedy": 1.0,
+    "after_greedy": 1.0,
+    "greedy_changed": 0
+  },
+  "repair": {
+    "states": 132,
+    "before_probability": 0.1310272876964353,
+    "after_probability": 0.1328749125188386,
+    "before_greedy": 0.15151515151515152,
+    "after_greedy": 0.12121212121212122,
+    "greedy_changed": 29
+  },
+  "validate": {
+    "states": 34,
+    "before_probability": 0.997181781951119,
+    "after_probability": 0.9866872131824493,
+    "before_greedy": 1.0,
+    "after_greedy": 1.0,
+    "greedy_changed": 0
+  }
+}

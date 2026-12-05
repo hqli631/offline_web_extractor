@@ -2,7 +2,7 @@
 
 训练42簇965页；开发23个可评分簇527页。另4个固定开发簇缺可靠参考，未纳入均分。网页HTML位于项目外web_corpus_10k_v1，任务清单保留于outputs/realweb_training.v11/tasks.json。站点、页面哈希分离。
 
-Qwen3-8B revision：b968826d9c46dd6066d109eabc6255188de91218。SFT选v9 step-100，GRPO选v10 group-4，OPD选v9 round-3。最近v12效率修复未改善，未替换OPD。权重本地保留，Git仅提供哈希和训练记录。
+Qwen3-8B revision：b968826d9c46dd6066d109eabc6255188de91218。SFT选v9 step-100，GRPO选v10 group-4，OPD选v9 round-3。v12与最近v13效率训练均未改善，未替换OPD。v13完整覆盖250状态、63次更新，质量90.61、平均8.70步，触发质量护栏停止。权重本地保留，Git仅提供哈希和训练记录。
 
 ## 主要入口
 
@@ -15,7 +15,9 @@ Qwen3-8B revision：b968826d9c46dd6066d109eabc6255188de91218。SFT选v9 step-100
 - tools/realweb10_protocol.py：代表页反馈及最好已执行规则保留。
 - tools/realweb9_runtime.py、realweb9_training.py：SFT和OPD。
 - tools/realweb10_runtime.py、realweb10_train.py：GRPO及同工具评测。
-- tools/realweb12_runtime.py、realweb12_exploration.py：最近效率专项训练。
+- tools/realweb12_runtime.py、realweb12_exploration.py：上一轮修复专项训练。
+- tools/realweb13_protocol.py、realweb13_prepare.py、realweb13_runtime.py：失败记忆、同状态短路线监督和完整数据覆盖训练。
+- results/latest/opd_memory：最近训练的结果、行为检查、逐簇轨迹和核验。
 
 早期共享模块作为依赖保留，不表示所有历史入口仍受支持。GPU训练需要本地模型、语料和配置，clone不会自动启动付费调用。
 

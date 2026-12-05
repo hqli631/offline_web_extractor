@@ -1,0 +1,38 @@
+{
+  "rows": 250,
+  "clusters": 37,
+  "episodes": 206,
+  "buckets": {
+    "fallback": 32,
+    "initial_preservation": 14,
+    "initial_qualified": 4,
+    "publish": 34,
+    "repair": 132,
+    "validate": 34
+  },
+  "quarantine": [
+    {
+      "task_id": "fastapi-template-001-refined-c25412fc",
+      "reason": "terminal replay mismatch"
+    },
+    {
+      "task_id": "sklearn-template-001-refined-80c0cc9b",
+      "reason": "terminal replay mismatch"
+    },
+    {
+      "task_id": "sklearn-template-001-refined-80c0cc9b",
+      "reason": "terminal replay mismatch"
+    },
+    {
+      "task_id": "mongodb-template-001",
+      "reason": "terminal replay mismatch"
+    },
+    {
+      "task_id": "mongodb-template-001",
+      "reason": "terminal replay mismatch"
+    }
+  ],
+  "memory_source": "executed reference feedback; no full-cluster quality in prompt",
+  "api_calls": 0,
+  "original_correct_initial_replay": 14
+}

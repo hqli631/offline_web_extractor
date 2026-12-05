@@ -1,0 +1,5 @@
+# Evidence manifests hash exact result bytes on all operating systems.
+*.py text eol=lf
+*.md text eol=lf
+results/** -text
+samples/** -text

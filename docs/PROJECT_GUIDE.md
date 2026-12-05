@@ -18,6 +18,7 @@ Qwen3-8B revision：b968826d9c46dd6066d109eabc6255188de91218。SFT选v9 step-100
 - tools/realweb12_runtime.py、realweb12_exploration.py：上一轮修复专项训练。
 - tools/realweb13_protocol.py、realweb13_prepare.py、realweb13_runtime.py：失败记忆、同状态短路线监督和完整数据覆盖训练。
 - results/latest/opd_memory：最近训练的结果、行为检查、逐簇轨迹和核验。
+- tools/realweb14_protocol.py、realweb14_prepare.py、realweb14_runtime.py：同状态短长路线对照及修复分支训练；results/latest/opd_repair保留最新小试结果，未通过质量门槛，不替换原OPD。
 
 早期共享模块作为依赖保留，不表示所有历史入口仍受支持。GPU训练需要本地模型、语料和配置，clone不会自动启动付费调用。
 

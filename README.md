@@ -19,7 +19,8 @@
 - [质量拆分](results/latest/quality_components.json)
 - [最新训练规划](docs/TRAINING_PLAN.md)
 - [项目结构与复现](docs/PROJECT_GUIDE.md)
-- [最近效率训练](results/latest/opd_memory/index.html)：完整覆盖250状态、63次更新；质量90.61、平均8.70步，未通过质量护栏，保留原OPD。
+- [最新修复方向训练](results/latest/opd_repair/index.html)：20次小试更新，留出首选命中15.8%→23.7%；完整质量91.58、平均8.48步，未过质量护栏，保留原OPD。
+- [上一轮效率训练](results/latest/opd_memory/index.html)：250状态、63次更新，质量90.61、平均8.70步。
 
 ## 目录
 

@@ -1,0 +1,20 @@
+{
+  "method": "Original OPD",
+  "score100": 92.14133333517763,
+  "page_coverage": 0.5994157071661798,
+  "severe_rate": 0.10396975425330812,
+  "mean_steps": 8.521739130434783,
+  "p95_steps": 11,
+  "successful_mean_steps": 7.1,
+  "successes": 10,
+  "success_rate": 0.37037037037037035,
+  "scored_clusters": 23,
+  "fixed_clusters": 27,
+  "unsafe_publications": 1,
+  "fallback_rate": 0.5217391304347826,
+  "execution_rate": 1.0,
+  "invalid_actions": 0,
+  "input_tokens": 190241,
+  "action_tokens": 196,
+  "evaluation_seconds": 181.90855663921684
+}

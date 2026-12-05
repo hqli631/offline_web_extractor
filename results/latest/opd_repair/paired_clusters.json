@@ -1,0 +1,186 @@
+[
+  {
+    "cluster": "berkeley-template-001",
+    "old_quality": 96.56152347244893,
+    "new_quality": 96.56152347244893,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "wordpress-template-001",
+    "old_quality": 90.2421952789123,
+    "new_quality": 97.25659250306647,
+    "old_steps": 10,
+    "new_steps": 11,
+    "initial_equal": true
+  },
+  {
+    "cluster": "numpy-template-002",
+    "old_quality": 100.0,
+    "new_quality": 100.0,
+    "old_steps": 5,
+    "new_steps": 5,
+    "initial_equal": true
+  },
+  {
+    "cluster": "wordpress-template-002",
+    "old_quality": 99.97868218080343,
+    "new_quality": 91.56568042404052,
+    "old_steps": 11,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "sympy-template-001",
+    "old_quality": 99.9573930609348,
+    "new_quality": 99.9573930609348,
+    "old_steps": 8,
+    "new_steps": 8,
+    "initial_equal": true
+  },
+  {
+    "cluster": "debian-template-001",
+    "old_quality": 72.9525183416793,
+    "new_quality": 72.9525183416793,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "cambridge-template-002",
+    "old_quality": 96.42003444618163,
+    "new_quality": 95.87881696017274,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "nginx-template-001",
+    "old_quality": 88.14533745187404,
+    "new_quality": 88.14533745187404,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "nginx-template-002",
+    "old_quality": 99.63491907530572,
+    "new_quality": 99.63491907530572,
+    "old_steps": 5,
+    "new_steps": 5,
+    "initial_equal": true
+  },
+  {
+    "cluster": "sympy-template-002",
+    "old_quality": 99.96012639668483,
+    "new_quality": 97.55362579001547,
+    "old_steps": 11,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "react-template-001",
+    "old_quality": 96.84949354743267,
+    "new_quality": 96.84949354743267,
+    "old_steps": 5,
+    "new_steps": 5,
+    "initial_equal": true
+  },
+  {
+    "cluster": "extra-python-0933a87f79",
+    "old_quality": 96.52173913043478,
+    "new_quality": 96.52173913043478,
+    "old_steps": 5,
+    "new_steps": 5,
+    "initial_equal": true
+  },
+  {
+    "cluster": "extra-sympy-71f25575b3",
+    "old_quality": 99.75195941213934,
+    "new_quality": 99.75195941213934,
+    "old_steps": 5,
+    "new_steps": 5,
+    "initial_equal": true
+  },
+  {
+    "cluster": "numpy-template-001-refined-2cbeabcd",
+    "old_quality": 68.50914959027521,
+    "new_quality": 98.92950819945733,
+    "old_steps": 10,
+    "new_steps": 11,
+    "initial_equal": true
+  },
+  {
+    "cluster": "numpy-template-001-refined-cac0bdd9",
+    "old_quality": 98.66509918096163,
+    "new_quality": 67.18981614707786,
+    "old_steps": 11,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "cambridge-template-001-refined-83ba5fb5",
+    "old_quality": 80.65532012996007,
+    "new_quality": 80.65532012996007,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "cambridge-template-001-refined-40e6987a",
+    "old_quality": 94.15087229856283,
+    "new_quality": 94.15087229856283,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "archwiki-zh-template-001-refined-230f8ff1",
+    "old_quality": 95.0299922482255,
+    "new_quality": 95.0299922482255,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "old_quality": 95.12857414822238,
+    "new_quality": 87.50552597095785,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "debian-zh-template-001",
+    "old_quality": 65.93147363291769,
+    "new_quality": 65.93147363291769,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "python-template-001",
+    "old_quality": 84.25995876742047,
+    "new_quality": 84.25995876742047,
+    "old_steps": 10,
+    "new_steps": 10,
+    "initial_equal": true
+  },
+  {
+    "cluster": "python-zh-template-001",
+    "old_quality": 99.94430491770791,
+    "new_quality": 99.94430491770791,
+    "old_steps": 5,
+    "new_steps": 5,
+    "initial_equal": true
+  },
+  {
+    "cluster": "extra-python-52593369a2",
+    "old_quality": 100.0,
+    "new_quality": 100.0,
+    "old_steps": 5,
+    "new_steps": 5,
+    "initial_equal": true
+  }
+]

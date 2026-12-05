@@ -1,0 +1,20 @@
+{
+  "ready": true,
+  "rows": 120,
+  "partition_rows": {
+    "update": 82,
+    "probe": 38
+  },
+  "partition_clusters": {
+    "update": 12,
+    "probe": 4
+  },
+  "held_sites": [
+    "django",
+    "llvm",
+    "vue"
+  ],
+  "all_routes_qualified": true,
+  "strict_shorter": true,
+  "api_calls": 0
+}

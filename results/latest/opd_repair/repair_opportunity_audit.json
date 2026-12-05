@@ -1,0 +1,146 @@
+{
+  "scope": "posthoc diagnostic only; uses hidden development quality, not deployable or supervision",
+  "clusters": [
+    {
+      "cluster": "berkeley-template-001",
+      "original_steps": 10,
+      "optimistic_steps": 4,
+      "qualified": false
+    },
+    {
+      "cluster": "wordpress-template-001",
+      "original_steps": 10,
+      "optimistic_steps": 7,
+      "qualified": false
+    },
+    {
+      "cluster": "numpy-template-002",
+      "original_steps": 5,
+      "optimistic_steps": 5,
+      "qualified": true
+    },
+    {
+      "cluster": "wordpress-template-002",
+      "original_steps": 11,
+      "optimistic_steps": 8,
+      "qualified": true
+    },
+    {
+      "cluster": "sympy-template-001",
+      "original_steps": 8,
+      "optimistic_steps": 8,
+      "qualified": true
+    },
+    {
+      "cluster": "debian-template-001",
+      "original_steps": 10,
+      "optimistic_steps": 7,
+      "qualified": false
+    },
+    {
+      "cluster": "cambridge-template-002",
+      "original_steps": 10,
+      "optimistic_steps": 7,
+      "qualified": false
+    },
+    {
+      "cluster": "nginx-template-001",
+      "original_steps": 10,
+      "optimistic_steps": 4,
+      "qualified": false
+    },
+    {
+      "cluster": "nginx-template-002",
+      "original_steps": 5,
+      "optimistic_steps": 5,
+      "qualified": true
+    },
+    {
+      "cluster": "sympy-template-002",
+      "original_steps": 11,
+      "optimistic_steps": 8,
+      "qualified": true
+    },
+    {
+      "cluster": "react-template-001",
+      "original_steps": 5,
+      "optimistic_steps": 5,
+      "qualified": false
+    },
+    {
+      "cluster": "extra-python-0933a87f79",
+      "original_steps": 5,
+      "optimistic_steps": 5,
+      "qualified": true
+    },
+    {
+      "cluster": "extra-sympy-71f25575b3",
+      "original_steps": 5,
+      "optimistic_steps": 5,
+      "qualified": true
+    },
+    {
+      "cluster": "numpy-template-001-refined-2cbeabcd",
+      "original_steps": 10,
+      "optimistic_steps": 4,
+      "qualified": false
+    },
+    {
+      "cluster": "numpy-template-001-refined-cac0bdd9",
+      "original_steps": 11,
+      "optimistic_steps": 8,
+      "qualified": true
+    },
+    {
+      "cluster": "cambridge-template-001-refined-83ba5fb5",
+      "original_steps": 10,
+      "optimistic_steps": 4,
+      "qualified": false
+    },
+    {
+      "cluster": "cambridge-template-001-refined-40e6987a",
+      "original_steps": 10,
+      "optimistic_steps": 7,
+      "qualified": false
+    },
+    {
+      "cluster": "archwiki-zh-template-001-refined-230f8ff1",
+      "original_steps": 10,
+      "optimistic_steps": 4,
+      "qualified": false
+    },
+    {
+      "cluster": "archwiki-zh-template-001-refined-5b3c3c1e",
+      "original_steps": 10,
+      "optimistic_steps": 7,
+      "qualified": false
+    },
+    {
+      "cluster": "debian-zh-template-001",
+      "original_steps": 10,
+      "optimistic_steps": 7,
+      "qualified": false
+    },
+    {
+      "cluster": "python-template-001",
+      "original_steps": 10,
+      "optimistic_steps": 7,
+      "qualified": false
+    },
+    {
+      "cluster": "python-zh-template-001",
+      "original_steps": 5,
+      "optimistic_steps": 5,
+      "qualified": true
+    },
+    {
+      "cluster": "extra-python-52593369a2",
+      "original_steps": 5,
+      "optimistic_steps": 5,
+      "qualified": true
+    }
+  ],
+  "original_steps": 8.521739130434783,
+  "optimistic_steps": 5.913043478260869,
+  "improvable_clusters": 15
+}

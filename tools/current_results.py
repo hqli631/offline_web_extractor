@@ -14,6 +14,8 @@ def main():
     page=(OUT/'index.html').read_text(encoding='utf8');page=page.replace(' · <a href="full_experiment_archive/index.html">完整实验与失败记录</a>','')
     if (OUT/'opd_memory/index.html').exists():
         page=page.replace('</html>','<p><a href="opd_memory/index.html">最新OPD效率专项训练：结果与失败分析</a></p></html>')
+    if (OUT/'opd_repair/index.html').exists():
+        page=page.replace('</html>','<p><a href="opd_repair/index.html">OPD修复方向专项：最新训练结果</a></p></html>')
     (OUT/'index.html').write_text(page,encoding='utf8')
     if not (OUT/'opd_memory/results.json').exists():
         text=(v12/'FINAL_REPORT.md').read_text(encoding='utf8').replace('OPD（原 OPD／新工具）','OPD')

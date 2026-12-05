@@ -1,0 +1,15 @@
+{
+  "opd_path": "/data/project3-realweb-v9/run9/opd/round-3/adapter",
+  "seed": 97,
+  "lr": 1e-05,
+  "kl": 0.05,
+  "pair_weight": 0.5,
+  "pair_margin": 0.5,
+  "accumulation": 4,
+  "epochs": 3,
+  "max_updates": 180,
+  "pilot_updates": 20,
+  "gpu_cap_seconds": 10800,
+  "api_calls": 0,
+  "gate": "probe greedy +5pp, probability increases; original quality safety; >=10% step reduction for replacement"
+}

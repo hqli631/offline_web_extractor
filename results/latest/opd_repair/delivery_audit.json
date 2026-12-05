@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "failures": [],
+  "source_files": 192,
+  "input_files": 7,
+  "archive_verified": true,
+  "train_development_site_hash_verified": true,
+  "probe_site_isolation": true,
+  "model_reloaded": true,
+  "model_hashes": {
+    "downloaded/run14/pilot/policy/adapter_model.safetensors": "a541ee3dcce8987b8f6dcc8f096dd65376821bb0a6587b834718ff6678d488ee"
+  },
+  "text_files_scanned": 223
+}

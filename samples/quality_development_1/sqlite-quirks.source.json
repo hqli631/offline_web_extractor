@@ -1,0 +1,13 @@
+{
+  "requested_url": "https://www.sqlite.org/quirks.html",
+  "final_url": "https://www.sqlite.org/quirks.html",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T11:17:47.411338+00:00",
+  "sha256": "33d31b632b4fd16e5b046edc14bedc14ccf7918352b4b7b7d5df79dcf8f9f563",
+  "bytes": 34659,
+  "family": "list",
+  "split": "development",
+  "source_kind": "real_complete_response"
+}

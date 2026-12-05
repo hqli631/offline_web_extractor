@@ -1,0 +1,13 @@
+{
+  "requested_url": "https://www.postgresql.org/about/news/postgresql-17-released-2936/",
+  "final_url": "https://www.postgresql.org/about/news/postgresql-17-released-2936/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T11:17:41.358907+00:00",
+  "sha256": "66ac23d03d5e033b24ddeb6b901cf63838bca338f53936f184160171b7a45043",
+  "bytes": 20214,
+  "family": "news",
+  "split": "development",
+  "source_kind": "real_complete_response"
+}

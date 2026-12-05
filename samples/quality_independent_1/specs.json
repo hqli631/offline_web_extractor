@@ -1,0 +1,48 @@
+{
+  "specs": [
+    [
+      "flask-database",
+      "documentation-code",
+      "//section[@id=\"turning-on-leds-and-basic-python-concepts\"]",
+      "//h1",
+      ""
+    ],
+    [
+      "postgres",
+      "news",
+      "//div[contains(@class,\"blog-post-content\")]",
+      "//h1",
+      ""
+    ],
+    [
+      "putty",
+      "help",
+      "//main",
+      "//main/h1[@class=\"title\"]",
+      ""
+    ],
+    [
+      "cern",
+      "bare-body",
+      "//body",
+      "//h1[2]",
+      "./h1[1]|./h2|./p[position()<3]|./hr[2]/following-sibling::*"
+    ],
+    [
+      "sqlite-quirks",
+      "list",
+      "//main",
+      "//h1",
+      ""
+    ],
+    [
+      "markdown",
+      "table-footnote",
+      "//section[@id=\"main_content\"]",
+      "//h1",
+      ""
+    ]
+  ],
+  "split": "development",
+  "label_origin": "Assistant source-only transcription with controlled mutations, no independent human gold"
+}

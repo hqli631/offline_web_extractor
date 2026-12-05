@@ -1,0 +1,2049 @@
+<!DOCTYPE html>
+
+
+
+<html lang="en">
+
+
+
+
+
+
+<head>
+  <script type="text/javascript">
+    
+    const currentTheme = localStorage.getItem("theme")
+    if (currentTheme) {
+      
+      const prefersDarkScheme = window.matchMedia("(prefers-color-scheme: dark)").matches
+      if (prefersDarkScheme === (currentTheme === "dark")) localStorage.removeItem("theme")
+      else if ((prefersDarkScheme && currentTheme === "light")
+        || (!prefersDarkScheme && currentTheme === "dark")) {
+	document.documentElement.dataset.theme = currentTheme
+      }
+    }
+  </script>
+
+  <meta charset='utf-8'>
+  <meta content='IE=edge,chrome=1' http-equiv='X-UA-Compatible'>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Git - git-restore Documentation</title>
+
+  <link href="/favicon.ico" rel='shortcut icon' type='image/x-icon'>
+
+  
+  <link rel="stylesheet" href="/application.min.887b0f83a7c3f3e469c22eff4460ad75d6cc9968427876fe99af3578a85e4670.css">
+  <script src="/js/modernizr.js"></script>
+  
+
+</head>
+
+<body id="documentation">
+
+  <div class="inner">
+    <header>
+  <a id="logo" href="/"><img src="/images/logo@2x.png" width="110" height="46" alt="Git" class="no-filter" /></a>
+  <span id="tagline"></span>
+  <script type="text/javascript">
+   const taglines = [
+     "fast-version-control",
+     "everything-is-local",
+     "distributed-even-if-your-workflow-isnt",
+     "local-branching-on-the-cheap",
+     "distributed-is-the-new-centralized"
+   ];
+   var tagline = taglines[Math.floor(Math.random() * taglines.length)];
+   document.getElementById('tagline').innerHTML = '--' + tagline;
+  </script>
+
+  
+  <div id="search-container">
+    <form id="search" action="/search/results">
+      <input id="search-text" name="search" placeholder="Type / to search entire site…" autocomplete="off" type="text" />
+    </form>
+    <div id="search-results"></div>
+  </div>
+  
+  <img src="/images/dark-mode.svg" id="dark-mode-button" />
+</header>
+
+  </div> 
+
+  
+    <div class="inner">
+      <div id="content-wrapper">
+        
+<div tabindex="1" class="sidebar-btn"></div>
+<aside class="sidebar" id="sidebar">
+  <nav>
+    <ul>
+      <li>
+        <a href="/about">About</a>
+        <ul >
+          <li>
+            <a href="/about/trademark">Trademark</a>
+          </li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="/learn">Learn</a>
+        <ul >
+          <li>
+            <a href="/book">Book</a>
+          </li>
+          <li>
+            <a href="/cheat-sheet">Cheat Sheet</a>
+          </li>
+          <li>
+            <a href="/videos">Videos</a>
+          </li>
+          <li>
+            <a href="/doc/ext">External Links</a>
+          </li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="/tools">Tools</a>
+        <ul >
+          <li>
+            <a href="/tools/command-line">Command Line</a>
+          </li>
+          <li>
+            <a href="/tools/guis">GUIs</a>
+          </li>
+          <li>
+            <a href="/tools/hosting">Hosting</a>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <a href="/docs" class="active">Reference</a>
+      </li>
+      <li>
+        <a href="/install" class="install-link">Install</a>
+      </li>
+      <li>
+        <a href="/community">Community</a>
+        <ul>
+          
+        </ul>
+      </li>
+    </ul>
+
+    
+    
+    <ul id="toc">
+      <li> Table of Contents
+        <ul class="expanded">
+          
+            <li><a href="#_name">NAME</a> </li>
+          
+            <li><a href="#_synopsis">SYNOPSIS</a> </li>
+          
+            <li><a href="#_description">DESCRIPTION</a> </li>
+          
+            <li><a href="#_options">OPTIONS</a> </li>
+          
+            <li><a href="#_examples">EXAMPLES</a> </li>
+          
+            <li><a href="#_see_also">SEE ALSO</a> </li>
+          
+            <li><a href="#_git">GIT</a> </li>
+          
+        </ul>
+      </li>
+    </ul>
+    
+
+    
+  </nav>
+</aside>
+
+        <div id="content">
+          <div id='reference-version'>
+            
+<a class="dropdown-trigger" id="reference-languages-trigger" data-panel-id="l10n-versions-dropdown" href="#"> English ▾</a>
+<div class='dropdown-panel right' id='l10n-versions-dropdown'>
+  <header>Localized versions of <strong>git-restore</strong> manual</header>
+  <ol class='reference-previous-versions'>
+    
+    <li>
+      <a href="/docs/git-restore"><span class="version">English</span>
+      </a>
+      </li>
+    
+    
+    <li>
+        <a href="/docs/git-restore/es"><span class="version">Español</span>
+        </a>
+        </li>
+    
+    <li>
+        <a href="/docs/git-restore/fr"><span class="version">Français</span>
+        </a>
+        </li>
+    
+    <li>
+        <a href="/docs/git-restore/ru"><span class="version">Русский</span>
+        </a>
+        </li>
+    
+    <li>
+        <a href="/docs/git-restore/sv"><span class="version">Svenska</span>
+        </a>
+        </li>
+    
+    <li>
+        <a href="/docs/git-restore/uk"><span class="version">українська мова</span>
+        </a>
+        </li>
+    
+    <li>
+        <a href="/docs/git-restore/zh_HANS-CN"><span class="version">简体中文</span>
+        </a>
+        </li>
+    
+  </ol>
+  <footer>
+    Want to read in your language or fix typos?<br/> <a href="https://github.com/jnavila/git-manpages-l10n">You can help translate this page</a>.
+  </footer>
+</div>
+
+            
+<a class="dropdown-trigger" id="reference-topics-trigger" data-panel-id="topics-dropdown" href="#">Topics ▾</a>
+<div class='dropdown-panel right' id='topics-dropdown'>
+  <div class='three-column'>
+    <div class='column-left'>
+      
+      
+      
+
+<h3 class='setup'>Setup and Config</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git">
+    
+      
+        git
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-config">
+    
+      
+        config
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-help">
+    
+      
+        help
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-bugreport">
+    
+      
+        bugreport
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/doc/credential-helpers">
+    
+      
+        Credential helpers
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='projects'>Getting and Creating Projects</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-init">
+    
+      
+        init
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-clone">
+    
+      
+        clone
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='snapshotting'>Basic Snapshotting</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-add">
+    
+      
+        add
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-status">
+    
+      
+        status
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-diff">
+    
+      
+        diff
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-commit">
+    
+      
+        commit
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-notes">
+    
+      
+        notes
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-restore">
+    
+      
+        restore
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-reset">
+    
+      
+        reset
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-rm">
+    
+      
+        rm
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-mv">
+    
+      
+        mv
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='branching'>Branching and Merging</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-branch">
+    
+      
+        branch
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-checkout">
+    
+      
+        checkout
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-switch">
+    
+      
+        switch
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-merge">
+    
+      
+        merge
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-mergetool">
+    
+      
+        mergetool
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-log">
+    
+      
+        log
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-stash">
+    
+      
+        stash
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-tag">
+    
+      
+        tag
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-worktree">
+    
+      
+        worktree
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='sharing'>Sharing and Updating Projects</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-fetch">
+    
+      
+        fetch
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-pull">
+    
+      
+        pull
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-push">
+    
+      
+        push
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-remote">
+    
+      
+        remote
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-submodule">
+    
+      
+        submodule
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+    </div>
+    <div class='column-middle'>
+      
+      
+      
+
+<h3 class='inspection'>Inspection and Comparison</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-show">
+    
+      
+        show
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-log">
+    
+      
+        log
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-diff">
+    
+      
+        diff
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-difftool">
+    
+      
+        difftool
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-range-diff">
+    
+      
+        range-diff
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-shortlog">
+    
+      
+        shortlog
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-describe">
+    
+      
+        describe
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='patching'>Patching</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-apply">
+    
+      
+        apply
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-cherry-pick">
+    
+      
+        cherry-pick
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-diff">
+    
+      
+        diff
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-rebase">
+    
+      
+        rebase
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-revert">
+    
+      
+        revert
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='debugging'>Debugging</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-bisect">
+    
+      
+        bisect
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-blame">
+    
+      
+        blame
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-grep">
+    
+      
+        grep
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='email'>Email</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-am">
+    
+      
+        am
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-apply">
+    
+      
+        apply
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-imap-send">
+    
+      
+        imap-send
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-format-patch">
+    
+      
+        format-patch
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-send-email">
+    
+      
+        send-email
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-request-pull">
+    
+      
+        request-pull
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='external'>External Systems</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-svn">
+    
+      
+        svn
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-fast-import">
+    
+      
+        fast-import
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='server-admin'>Server Admin</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-daemon">
+    
+      
+        daemon
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-update-server-info">
+    
+      
+        update-server-info
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+    </div>
+    <div class='column-right'>
+      
+      
+      
+
+<h3 class='guides'>Guides</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/gitattributes">
+    
+      
+        gitattributes
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gitcli">
+    
+      
+        Command-line interface conventions
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/giteveryday">
+    
+      
+        Everyday Git
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gitfaq">
+    
+      
+        Frequently Asked Questions (FAQ)
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gitglossary">
+    
+      
+        Glossary
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/githooks">
+    
+      
+        Hooks
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gitignore">
+    
+      
+        gitignore
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gitmodules">
+    
+      
+        gitmodules
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gitrevisions">
+    
+      
+        Revisions
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gitsubmodules">
+    
+      
+        Submodules
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gittutorial">
+    
+      
+        Tutorial
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/gitworkflows">
+    
+      
+        Workflows
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git#_guides">
+    
+      
+        All guides...
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='admin'>Administration</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-clean">
+    
+      
+        clean
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-gc">
+    
+      
+        gc
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-fsck">
+    
+      
+        fsck
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-reflog">
+    
+      
+        reflog
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-filter-branch">
+    
+      
+        filter-branch
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-instaweb">
+    
+      
+        instaweb
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-archive">
+    
+      
+        archive
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-bundle">
+    
+      
+        bundle
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+      
+      
+
+<h3 class='plumbing'>Plumbing Commands</h3>
+<ul class='unstyled'>
+  
+  <li>
+    
+      <a href="/docs/git-cat-file">
+    
+      
+        cat-file
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-check-ignore">
+    
+      
+        check-ignore
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-checkout-index">
+    
+      
+        checkout-index
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-commit-tree">
+    
+      
+        commit-tree
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-count-objects">
+    
+      
+        count-objects
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-diff-index">
+    
+      
+        diff-index
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-for-each-ref">
+    
+      
+        for-each-ref
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-hash-object">
+    
+      
+        hash-object
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-ls-files">
+    
+      
+        ls-files
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-ls-tree">
+    
+      
+        ls-tree
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-merge-base">
+    
+      
+        merge-base
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-read-tree">
+    
+      
+        read-tree
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-rev-list">
+    
+      
+        rev-list
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-rev-parse">
+    
+      
+        rev-parse
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-show-ref">
+    
+      
+        show-ref
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-symbolic-ref">
+    
+      
+        symbolic-ref
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-update-index">
+    
+      
+        update-index
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-update-ref">
+    
+      
+        update-ref
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-verify-pack">
+    
+      
+        verify-pack
+      
+    </a>
+  </li>
+  
+  <li>
+    
+      <a href="/docs/git-write-tree">
+    
+      
+        write-tree
+      
+    </a>
+  </li>
+  
+</ul>
+
+      
+    </div>
+  </div>
+</div>
+
+            
+<a class="dropdown-trigger" id="reference-versions-trigger" data-panel-id="previous-versions-dropdown" href="#">
+  
+    Latest version
+   ▾ </a>
+<span class="light d-flex">git-restore last updated in 2.55.0</span>
+<div class='dropdown-panel left' id='previous-versions-dropdown'>
+  <header>Changes in the <strong>git-restore</strong> manual</header>
+  <ol class='reference-previous-versions'>
+    
+      
+        <li class="no-change"><span>2.55.1 → 2.56.1 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.55.0"><span class="version">2.55.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2026-06-29</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.54.1 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.54.0"><span class="version">2.54.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2026-04-20</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.51.1 → 2.53.1 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.51.0"><span class="version">2.51.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2025-08-18</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.50.1 → 2.50.2 no changes</span></li>
+      
+    
+      
+        <li class="no-change"><span>2.50.0 no changes</span></li>
+      
+    
+      
+        <li class="no-change"><span>2.49.1 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.49.0"><span class="version">2.49.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2025-03-14</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.43.1 → 2.48.2 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.43.0"><span class="version">2.43.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2023-11-20</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.35.1 → 2.42.4 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.35.0"><span class="version">2.35.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2022-01-24</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.30.1 → 2.34.8 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.30.0"><span class="version">2.30.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2020-12-27</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.27.1 → 2.29.3 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.27.0"><span class="version">2.27.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2020-06-01</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.25.1 → 2.26.3 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.25.0"><span class="version">2.25.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2020-01-13</em>
+        </a>
+        </li>
+      
+    
+      
+        <li class="no-change"><span>2.23.1 → 2.24.4 no changes</span></li>
+      
+    
+      
+        <li>
+        <a href="/docs/git-restore/2.23.0"><span class="version">2.23.0</span>
+          <span class="diff">
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+              <img src="/images/icons/green-dot.png" />
+            
+            
+              <img src="/images/icons/red-dot.png" />
+            
+              <img src="/images/icons/red-dot.png" />
+            
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+              <img src="/images/icons/grey-dot.png" />
+            
+          </span>
+          <em class="date">2019-08-16</em>
+        </a>
+        </li>
+      
+    
+    <li>&nbsp;</li>
+    
+  </ol>
+  <footer>
+    <p>Check your version of git by running</p>
+    <code class="command">git --version</code>
+  </footer>
+</div>
+
+          </div>
+
+          
+          
+          <div id="main" data-pagefind-filter="category:reference" data-pagefind-meta="category:Reference" data-pagefind-weight="0.05" data-pagefind-body>
+	    
+            <div class="sect1">
+<h2 id="_name"><a class="anchor" href="#_name"></a>NAME</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>git-restore - Restore working tree files</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_synopsis"><a class="anchor" href="#_synopsis"></a>SYNOPSIS</h2>
+<div class="sectionbody">
+<div class="verseblock">
+<pre class="content"><span class='synopsis'><code>git</code></span> <span class='synopsis'><code>restore</code></span> [<em>&lt;options&gt;</em>] [<span class='synopsis'><code>--source=</code></span><em><span class="hover-term" data-term="tree">&lt;tree&gt;</span></em>] [<span class='synopsis'><code>--staged</code></span>] [<span class='synopsis'><code>--worktree</code></span>] [<span class='synopsis'><code>--</code></span>] <em><span class="hover-term" data-term="pathspec">&lt;pathspec&gt;</span></em>&#8230;&#8203;
+<span class='synopsis'><code>git</code></span> <span class='synopsis'><code>restore</code></span> [<em>&lt;options&gt;</em>] [<span class='synopsis'><code>--source=</code></span><em><span class="hover-term" data-term="tree">&lt;tree&gt;</span></em>] [<span class='synopsis'><code>--staged</code></span>] [<span class='synopsis'><code>--worktree</code></span>] <span class='synopsis'><code>--pathspec-from-file=</code></span><em>&lt;file&gt;</em> [<span class='synopsis'><code>--pathspec-file-nul</code></span>]
+<span class='synopsis'><code>git</code></span> <span class='synopsis'><code>restore</code></span> (<span class='synopsis'><code>-p</code></span>|<span class='synopsis'><code>--patch</code></span>) [<em>&lt;options&gt;</em>] [<span class='synopsis'><code>--source=</code></span><em><span class="hover-term" data-term="tree">&lt;tree&gt;</span></em>] [<span class='synopsis'><code>--staged</code></span>] [<span class='synopsis'><code>--worktree</code></span>] [<span class='synopsis'><code>--</code></span>] [<em><span class="hover-term" data-term="pathspec">&lt;pathspec&gt;</span></em>&#8230;&#8203;]</pre>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_description"><a class="anchor" href="#_description"></a>DESCRIPTION</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Restore specified paths in the working tree with some contents from a
+restore source. If a path is tracked but does not exist in the restore
+source, it will be removed to match the source.</p>
+</div>
+<div class="paragraph">
+<p>The command can also be used to restore the content in the index with
+<span class='synopsis'><code>--staged</code></span>, or restore both the working tree and the index with
+<span class='synopsis'><code>--staged</code> <code>--worktree</code></span>.</p>
+</div>
+<div class="paragraph">
+<p>By default, if <span class='synopsis'><code>--staged</code></span> is given, the contents are restored from <span class='synopsis'><code>HEAD</code></span>,
+otherwise from the index. Use <span class='synopsis'><code>--source</code></span> to restore from a different commit.</p>
+</div>
+<div class="paragraph">
+<p>See "Reset, restore and revert" in <a href='/docs/git'>git[1]</a> for the differences
+between the three commands.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_options"><a class="anchor" href="#_options"></a>OPTIONS</h2>
+<div class="sectionbody">
+<div class="dlist">
+<dl>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode-scodeemlttreegtemspan"><a id="Documentation/git-restore.txt--stree" class="anchor" href="#Documentation/git-restore.txt--stree"></a><span class='synopsis'><code>-s</code> <em><span class="hover-term" data-term="tree">&lt;tree&gt;</span></em></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--sourcecodeemlttreegtemspan"><a id="Documentation/git-restore.txt---sourcetree" class="anchor" href="#Documentation/git-restore.txt---sourcetree"></a><span class='synopsis'><code>--source=</code><em><span class="hover-term" data-term="tree">&lt;tree&gt;</span></em></span> </dt>
+<dd>
+<p>Restore the working tree files with the content from the given
+tree. It is common to specify the source tree by naming a
+commit, branch or tag associated with it.</p>
+<div class="paragraph">
+<p>If not specified, the contents are restored from <span class='synopsis'><code>HEAD</code></span> if <span class='synopsis'><code>--staged</code></span> is
+given, otherwise from the index.</p>
+</div>
+<div class="paragraph">
+<p>As a special case, you may use <span class='synopsis'><code>"</code><em>&lt;rev-A&gt;</em><code>...</code><em>&lt;rev-B&gt;</em><code>"</code></span> as a shortcut for the
+merge base of <em>&lt;rev-A&gt;</em> and <em>&lt;rev-B&gt;</em> if there is exactly one merge base. You can
+leave out at most one of <em>&lt;rev-A&gt;</em> and <em>&lt;rev-B&gt;</em>, in which case it defaults to <span class='synopsis'><code>HEAD</code></span>.</p>
+</div>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode-pcodespan"><a id="Documentation/git-restore.txt--p" class="anchor" href="#Documentation/git-restore.txt--p"></a><span class='synopsis'><code>-p</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--patchcodespan"><a id="Documentation/git-restore.txt---patch" class="anchor" href="#Documentation/git-restore.txt---patch"></a><span class='synopsis'><code>--patch</code></span> </dt>
+<dd>
+<p>Interactively select hunks in the difference between the
+restore source and the restore location. See the "Interactive
+Mode" section of <a href='/docs/git-add'>git-add[1]</a> to learn how to operate
+the <span class='synopsis'><code>--patch</code></span> mode.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode-Ucodeemltngtemspan"><a id="Documentation/git-restore.txt--Un" class="anchor" href="#Documentation/git-restore.txt--Un"></a><span class='synopsis'><code>-U</code><em>&lt;n&gt;</em></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--unifiedcodeemltngtemspan"><a id="Documentation/git-restore.txt---unifiedn" class="anchor" href="#Documentation/git-restore.txt---unifiedn"></a><span class='synopsis'><code>--unified=</code><em>&lt;n&gt;</em></span> </dt>
+<dd>
+<p>Generate diffs with <em>&lt;n&gt;</em> lines of context. The number of context
+lines defaults to <span class='synopsis'><code>diff.context</code></span> or 3 if the configuration variable
+is unset. (<span class='synopsis'><code>-U</code></span> without <span class='synopsis'><em>&lt;n&gt;</em></span> is silently accepted as a synonym for
+<span class='synopsis'><code>-p</code></span> due to a historical accident).</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--inter-hunk-contextcodeemltngtemspan"><a id="Documentation/git-restore.txt---inter-hunk-contextn" class="anchor" href="#Documentation/git-restore.txt---inter-hunk-contextn"></a><span class='synopsis'><code>--inter-hunk-context=</code><em>&lt;n&gt;</em></span> </dt>
+<dd>
+<p>Show the context between diff hunks, up to the specified <em>&lt;number&gt;</em>
+of lines, thereby fusing hunks that are close to each other.
+Defaults to <span class='synopsis'><code>diff.interHunkContext</code></span> or 0 if the config option
+is unset.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode-Wcodespan"><a id="Documentation/git-restore.txt--W" class="anchor" href="#Documentation/git-restore.txt--W"></a><span class='synopsis'><code>-W</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--worktreecodespan"><a id="Documentation/git-restore.txt---worktree" class="anchor" href="#Documentation/git-restore.txt---worktree"></a><span class='synopsis'><code>--worktree</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode-Scodespan"><a id="Documentation/git-restore.txt--S" class="anchor" href="#Documentation/git-restore.txt--S"></a><span class='synopsis'><code>-S</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--stagedcodespan"><a id="Documentation/git-restore.txt---staged" class="anchor" href="#Documentation/git-restore.txt---staged"></a><span class='synopsis'><code>--staged</code></span> </dt>
+<dd>
+<p>Specify the restore location. If neither option is specified,
+by default the working tree is restored. Specifying <span class='synopsis'><code>--staged</code></span>
+will only restore the index. Specifying both restores both.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode-qcodespan"><a id="Documentation/git-restore.txt--q" class="anchor" href="#Documentation/git-restore.txt--q"></a><span class='synopsis'><code>-q</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--quietcodespan"><a id="Documentation/git-restore.txt---quiet" class="anchor" href="#Documentation/git-restore.txt---quiet"></a><span class='synopsis'><code>--quiet</code></span> </dt>
+<dd>
+<p>Quiet, suppress feedback messages. Implies <span class='synopsis'><code>--no-progress</code></span>.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--progresscodespan"><a id="Documentation/git-restore.txt---progress" class="anchor" href="#Documentation/git-restore.txt---progress"></a><span class='synopsis'><code>--progress</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--no-progresscodespan"><a id="Documentation/git-restore.txt---no-progress" class="anchor" href="#Documentation/git-restore.txt---no-progress"></a><span class='synopsis'><code>--no-progress</code></span> </dt>
+<dd>
+<p>Progress status is reported on the standard error stream
+by default when it is attached to a terminal, unless <span class='synopsis'><code>--quiet</code></span>
+is specified. This flag enables progress reporting even if not
+attached to a terminal, regardless of <span class='synopsis'><code>--quiet</code></span>.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--ourscodespan"><a id="Documentation/git-restore.txt---ours" class="anchor" href="#Documentation/git-restore.txt---ours"></a><span class='synopsis'><code>--ours</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--theirscodespan"><a id="Documentation/git-restore.txt---theirs" class="anchor" href="#Documentation/git-restore.txt---theirs"></a><span class='synopsis'><code>--theirs</code></span> </dt>
+<dd>
+<p>When restoring files in the working tree from the index, use
+stage #2 (<span class='synopsis'><code>ours</code></span>) or #3 (<span class='synopsis'><code>theirs</code></span>) for unmerged paths.
+This option cannot be used when checking out paths from a
+tree-ish (i.e. with the <span class='synopsis'><code>--source</code></span> option).</p>
+<div class="paragraph">
+<p>Note that during <span class='synopsis'><code>git</code> <code>rebase</code></span> and <span class='synopsis'><code>git</code> <code>pull</code> <code>--rebase</code></span>, <span class='synopsis'><code>ours</code></span> and
+<span class='synopsis'><code>theirs</code></span> may appear swapped. See the explanation of the same options
+in <a href='/docs/git-checkout'>git-checkout[1]</a> for details.</p>
+</div>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode-mcodespan"><a id="Documentation/git-restore.txt--m" class="anchor" href="#Documentation/git-restore.txt--m"></a><span class='synopsis'><code>-m</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--mergecodespan"><a id="Documentation/git-restore.txt---merge" class="anchor" href="#Documentation/git-restore.txt---merge"></a><span class='synopsis'><code>--merge</code></span> </dt>
+<dd>
+<p>When restoring files on the working tree from the index,
+recreate the conflicted merge in the unmerged paths.
+This option cannot be used when checking out paths from a
+tree-ish (i.e. with the <span class='synopsis'><code>--source</code></span> option).</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--conflictcodeemltstylegtemspan"><a id="Documentation/git-restore.txt---conflictstyle" class="anchor" href="#Documentation/git-restore.txt---conflictstyle"></a><span class='synopsis'><code>--conflict=</code><em>&lt;style&gt;</em></span> </dt>
+<dd>
+<p>The same as <span class='synopsis'><code>--merge</code></span> option above, but changes the way the
+conflicting hunks are presented, overriding the
+<span class='synopsis'><code>merge.conflictStyle</code></span> configuration variable.  Possible values
+are <span class='synopsis'><code>merge</code></span> (default), <span class='synopsis'><code>diff3</code></span>, and <span class='synopsis'><code>zdiff3</code></span>.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--ignore-unmergedcodespan"><a id="Documentation/git-restore.txt---ignore-unmerged" class="anchor" href="#Documentation/git-restore.txt---ignore-unmerged"></a><span class='synopsis'><code>--ignore-unmerged</code></span> </dt>
+<dd>
+<p>When restoring files on the working tree from the index, do
+not abort the operation if there are unmerged entries and
+neither <span class='synopsis'><code>--ours</code></span>, <span class='synopsis'><code>--theirs</code></span>, <span class='synopsis'><code>--merge</code></span> or <span class='synopsis'><code>--conflict</code></span> is
+specified. Unmerged paths on the working tree are left alone.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--ignore-skip-worktree-bitscodespan"><a id="Documentation/git-restore.txt---ignore-skip-worktree-bits" class="anchor" href="#Documentation/git-restore.txt---ignore-skip-worktree-bits"></a><span class='synopsis'><code>--ignore-skip-worktree-bits</code></span> </dt>
+<dd>
+<p>In sparse checkout mode, the default is to only update entries
+matched by <em><span class="hover-term" data-term="pathspec">&lt;pathspec&gt;</span></em> and sparse patterns in
+<span class='synopsis'><code>$GIT_DIR/info/sparse-checkout</code></span>. This option ignores the sparse
+patterns and unconditionally restores any files in
+<em><span class="hover-term" data-term="pathspec">&lt;pathspec&gt;</span></em>.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--recurse-submodulescodespan"><a id="Documentation/git-restore.txt---recurse-submodules" class="anchor" href="#Documentation/git-restore.txt---recurse-submodules"></a><span class='synopsis'><code>--recurse-submodules</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--no-recurse-submodulescodespan"><a id="Documentation/git-restore.txt---no-recurse-submodules" class="anchor" href="#Documentation/git-restore.txt---no-recurse-submodules"></a><span class='synopsis'><code>--no-recurse-submodules</code></span> </dt>
+<dd>
+<p>If <em><span class="hover-term" data-term="pathspec">&lt;pathspec&gt;</span></em> names an active submodule and the restore location
+includes the working tree, the submodule will only be updated if
+this option is given, in which case its working tree will be
+restored to the commit recorded in the superproject, and any local
+modifications overwritten. If nothing (or
+<span class='synopsis'><code>--no-recurse-submodules</code></span>) is used, submodules working trees will
+not be updated. Just like <a href='/docs/git-checkout'>git-checkout[1]</a>, this will detach
+<span class='synopsis'><code>HEAD</code></span> of the submodule.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--overlaycodespan"><a id="Documentation/git-restore.txt---overlay" class="anchor" href="#Documentation/git-restore.txt---overlay"></a><span class='synopsis'><code>--overlay</code></span> </dt>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--no-overlaycodespan"><a id="Documentation/git-restore.txt---no-overlay" class="anchor" href="#Documentation/git-restore.txt---no-overlay"></a><span class='synopsis'><code>--no-overlay</code></span> </dt>
+<dd>
+<p>In overlay mode, never remove files when restoring. In no-overlay mode,
+remove tracked files that do not appear in the <em><span class="hover-term" data-term="tree">&lt;tree&gt;</span></em> of
+<span class='synopsis'><code>--source=</code><em><span class="hover-term" data-term="tree">&lt;tree&gt;</span></em></span>, to make them match <em><span class="hover-term" data-term="tree">&lt;tree&gt;</span></em> exactly. The default
+is no-overlay mode.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--pathspec-from-filecodeemltfilegtemspan"><a id="Documentation/git-restore.txt---pathspec-from-filefile" class="anchor" href="#Documentation/git-restore.txt---pathspec-from-filefile"></a><span class='synopsis'><code>--pathspec-from-file=</code><em>&lt;file&gt;</em></span> </dt>
+<dd>
+<p>Pathspec is passed in <em>&lt;file&gt;</em> instead of commandline args. If
+<em>&lt;file&gt;</em> is exactly <span class='synopsis'><code>-</code></span> then standard input is used. Pathspec
+elements are separated by <em>LF</em> or <em>CR</em>/<em>LF</em>. Pathspec elements can be
+quoted as explained for the configuration variable <span class='synopsis'><code>core.quotePath</code></span>
+(see <a href='/docs/git-config'>git-config[1]</a>). See also <span class='synopsis'><code>--pathspec-file-nul</code></span> and
+global <span class='synopsis'><code>--literal-pathspecs</code></span>.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--pathspec-file-nulcodespan"><a id="Documentation/git-restore.txt---pathspec-file-nul" class="anchor" href="#Documentation/git-restore.txt---pathspec-file-nul"></a><span class='synopsis'><code>--pathspec-file-nul</code></span> </dt>
+<dd>
+<p>Only meaningful with <span class='synopsis'><code>--pathspec-from-file</code></span>. Pathspec elements are
+separated with <em>NUL</em> character and all other characters are taken
+literally (including newlines and quotes).</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsiscode--codespan"><a id="Documentation/git-restore.txt---" class="anchor" href="#Documentation/git-restore.txt---"></a><span class='synopsis'><code>--</code></span> </dt>
+<dd>
+<p>Do not interpret any more arguments as options.</p>
+</dd>
+<dt class="hdlist1" id="Documentation/git-restore.txt-spanclasssynopsisemltpathspecgtemspan"><a id="Documentation/git-restore.txt-pathspec" class="anchor" href="#Documentation/git-restore.txt-pathspec"></a><span class='synopsis'><em><span class="hover-term" data-term="pathspec">&lt;pathspec&gt;</span></em>...</span> </dt>
+<dd>
+<p>Limits the paths affected by the operation.</p>
+<div class="paragraph">
+<p>For more details, see the <em>pathspec</em> entry in <a href='/docs/gitglossary'>gitglossary[7]</a>.</p>
+</div>
+</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_examples"><a class="anchor" href="#_examples"></a>EXAMPLES</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The following sequence switches to the <span class='synopsis'><code>master</code></span> branch, reverts the
+<span class='synopsis'><code>Makefile</code></span> to two revisions back, deletes <span class='synopsis'><code>hello.c</code></span> by mistake, and gets
+it back from the index.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre>$ git switch master
+$ git restore --source master~2 Makefile  <b class="conum">(1)</b>
+$ rm -f hello.c
+$ git restore hello.c                     <b class="conum">(2)</b></pre>
+</div>
+</div>
+<div class="colist arabic">
+<ol>
+<li>
+<p>take a file out of another commit</p>
+</li>
+<li>
+<p>restore <span class='synopsis'><code>hello.c</code></span> from the index</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>If you want to restore <em>all</em> C source files to match the version in
+the index, you can say</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre>$ git restore '*.c'</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>Note the quotes around <span class='synopsis'><code>*.c</code></span>.  The file <span class='synopsis'><code>hello.c</code></span> will also be
+restored, even though it is no longer in the working tree, because the
+file globbing is used to match entries in the index (not in the
+working tree by the shell).</p>
+</div>
+<div class="paragraph">
+<p>To restore all files in the current directory</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre>$ git restore .</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>or to restore all working tree files with <em>top</em> pathspec magic (see
+<a href='/docs/gitglossary'>gitglossary[7]</a>)</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre>$ git restore :/</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>To restore a file in the index to match the version in <span class='synopsis'><code>HEAD</code></span> (this is
+the same as using <a href='/docs/git-reset'>git-reset[1]</a>)</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre>$ git restore --staged hello.c</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>or you can restore both the index and the working tree (this is the same
+as using <a href='/docs/git-checkout'>git-checkout[1]</a>)</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre>$ git restore --source=HEAD --staged --worktree hello.c</pre>
+</div>
+</div>
+<div class="paragraph">
+<p>or the short form which is more practical but less readable:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre>$ git restore -s@ -SW hello.c</pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_see_also"><a class="anchor" href="#_see_also"></a>SEE ALSO</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p><a href='/docs/git-checkout'>git-checkout[1]</a>,
+<a href='/docs/git-reset'>git-reset[1]</a></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_git"><a class="anchor" href="#_git"></a>GIT</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Part of the <a href='/docs/git'>git[1]</a> suite</p>
+</div>
+</div>
+</div>
+            
+            
+              
+              
+              
+              <h3 hidden="true" data-pagefind-weight="10">restore</h3>
+            
+          </div>
+        </div>
+      </div>
+      <footer>
+  <div class="site-source">
+    <a href="/site">About this site</a><br>
+    Patches, suggestions, and comments are welcome.
+  </div>
+  <div class="sfc-member">
+    Git is a member of <a href="/sfc">Software Freedom Conservancy</a>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/ui/1.14.1/jquery-ui.min.js"></script>
+<script src="/js/jquery.defaultvalue.js"></script>
+<script src="/js/session.min.js"></script>
+
+<script src="/js/application.min.78fad6bf1eec4bc02fd5d1ed8d54d2029a80a077dbb14b47a9136901f2219686.js"></script>
+
+      <script src="/js/nanopop.umd.js"></script>
+      <script src="/js/glossary.js"></script>
+    </div>
+  
+
+</body>
+</html>
+

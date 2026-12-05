@@ -1,0 +1,48 @@
+{
+  "specs": [
+    [
+      "flask-database",
+      "documentation-code",
+      "//div[@role=\"main\"]",
+      "//h1",
+      ""
+    ],
+    [
+      "postgres",
+      "news",
+      "//body",
+      "//h2",
+      "./div[@class=\"nosearch\"]|./hr/following-sibling::*"
+    ],
+    [
+      "putty",
+      "help",
+      "//div[@id=\"content\"]",
+      "//h1",
+      "./ul[@class=\"toc\"]"
+    ],
+    [
+      "cern",
+      "bare-body",
+      "//body",
+      "//h1",
+      ""
+    ],
+    [
+      "sqlite-quirks",
+      "list",
+      "//article",
+      "//article/header/h1",
+      "./header/p|./footer"
+    ],
+    [
+      "markdown",
+      "table-footnote",
+      "//div[@class=\"article\"]",
+      "//h1",
+      "./ul[@id=\"ProjectSubmenu\"]"
+    ]
+  ],
+  "split": "development",
+  "provenance": "New source pages, source-only assistant transcriptions and controlled mutations; no human accuracy claim"
+}

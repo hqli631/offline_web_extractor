@@ -49,9 +49,26 @@ def main() -> int:
     agent.add_argument('--total-timeout', type=float, default=60.0)
     agent.add_argument('--max-output-tokens', type=int, default=1024)
     commands.add_parser("test", help="run the regression suite")
+    stage3 = commands.add_parser('stage3-rules', help='offline cluster rule registration and rollback demonstration')
+    stage3.add_argument('operation', choices=('prepare', 'run', 'finish-lifecycle'))
+    stage3.add_argument('--directory', default='outputs/stage3_rules.v2')
+    release = commands.add_parser('cluster-release', help='offline multi-page cluster releases and monitoring')
+    release.add_argument('operation', choices=('plan','run','lifecycle','monitor'))
+    release.add_argument('--directory', default='outputs/stage3_multi.v1')
+    release.add_argument('--manifest')
+    episode = commands.add_parser('cluster-episode', help='offline cluster role trajectories and replay')
+    episode.add_argument('operation', choices=('prepare','regression','run','replay'))
+    episode.add_argument('--directory', default='outputs/stage4_episodes.v2')
     args = parser.parse_args()
 
-    if args.action == "test":
+    if args.action == 'cluster-episode':
+        arguments = ['-m','tools.stage4_episodes',args.operation,'--directory',args.directory]
+    elif args.action == 'cluster-release':
+        arguments = ['-m','tools.stage3_multi',args.operation,'--directory',args.directory]
+        if args.manifest:arguments.extend(['--manifest',args.manifest])
+    elif args.action == 'stage3-rules':
+        arguments = ['-m', 'tools.stage3_rules', args.operation, '--directory', args.directory]
+    elif args.action == "test":
         arguments = ["-m", "unittest", "discover", "-s", "tests", "-v"]
     elif args.action == 'agent':
         arguments = ['-m', 'src.webextractor.agent_cli', args.manifest,

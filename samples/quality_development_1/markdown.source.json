@@ -1,0 +1,10 @@
+{
+  "requested_url": "https://www.markdownguide.org/extended-syntax/",
+  "final_url": "https://www.markdownguide.org/extended-syntax/",
+  "sha256": "c3031926ddc1125e9e83e7efe8912b93e4cccfeb23fe7f73b4d7e2e1109590b2",
+  "bytes": 29208,
+  "source_kind": "real_complete_response",
+  "split": "development",
+  "retrieval": "PowerShell Invoke-WebRequest with TLS verification; status receipt not separately captured",
+  "http_status": null
+}

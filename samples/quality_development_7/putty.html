@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Getting Started &mdash; Caddy Documentation</title>
+		
+		
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="/resources/images/favicon.png?v=fef9d0c">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gantari:wght@400..800&family=Figtree:wght@300..900&&family=JetBrains+Mono:wght@400..600&family=Inter:wght@400..600&family=Poppins:wght@400;500;600;700;800&family=Albert+Sans:wght@400..600&display=swap" rel="stylesheet">
+
+<!-- Algolia DocSearch -->
+<link rel="preconnect" href="https://BH4D9OD16A-dsn.algolia.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+
+<link rel="stylesheet" href="/resources/css/common.css?v=fef9d0c">
+<link rel="stylesheet" href="/resources/css/chroma.css?v=fef9d0c">
+
+<script src="/resources/js/lib.js?v=fef9d0c"></script>
+<script src="/resources/js/common.js?v=fef9d0c"></script>
+
+<!-- General metatags -->
+<meta name="author" content="Caddy Web Server">
+<meta name="description" content="Caddy is a powerful, enterprise-ready, open source web server with automatic HTTPS written in Go">
+<meta name="theme-color" content="#1b3143">
+
+<!-- Open Graph tags -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Caddy - The Ultimate Server with Automatic HTTPS">
+<meta property="og:site_name" content="Caddy Web Server">
+<meta property="og:url" content="https://caddyserver.com/docs/getting-started">
+<meta property="og:description" content="Caddy is a powerful, enterprise-ready, open source web server with automatic HTTPS written in Go">
+<meta property="og:image" content="https://caddyserver.com/resources/images/open-graph-square.png?v=fef9d0c">
+
+<!-- Global site tag (gtag.js) - Google Analytics (ZeroSSL) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2DLB04LK4P"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-2DLB04LK4P');
+</script>
+
+		<meta property="og:title" content="Getting Started - Caddy Documentation">
+		<meta name="twitter:title" value="Getting Started - Caddy Documentation">
+
+		<link rel="stylesheet" href="/resources/css/docs.css?v=fef9d0c">
+
+		<script src="/resources/js/vendor/marked-16.4.1.min.js?v=fef9d0c"></script>
+		<script src="/resources/js/docs.js?v=fef9d0c"></script>
+		<script src="/resources/js/docs-api.js?v=fef9d0c"></script>
+		<script src="/resources/js/json-docs.js?v=fef9d0c"></script>
+		<script src="/resources/js/module-docs.js?v=fef9d0c"></script>
+
+		
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+			
+		
+		<script type="text/javascript">window.CaddyfileDirectives = ["reverse_proxy","handle","uri","file_server","acme_server","import","vars","log_append","log_level","method","tracing","rewrite","intercept","handle_path","forward_auth","log_skip","redir","invoke","root","handle_errors","push","log_name","timeouts","metrics","abort","basic_auth","bind","templates","respond","php_fastcgi","log","error","request_header","tls","request_body","encode","header","route","fs","map","try_files"];</script>
+	</head>
+	<body class="docs-body">
+		<header class="">
+	<div class="topbar">
+		<div class="wrapper">
+			<a href="https://zerossl.com" id="zerossl-link">
+				 A <img src="/old/resources/images/zerossl-logo.svg" alt="ZeroSSL" id="zerossl-logo"> Project
+			</a>
+			<a href="https://store.caddyserver.com">
+				<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-building-store" width="24"
+					height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+					stroke-linecap="round" stroke-linejoin="round">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+					<path d="M3 21l18 0" />
+					<path d="M3 7v1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1h-18l2 -4h14l2 4" />
+					<path d="M5 21l0 -10.15" />
+					<path d="M19 21l0 -10.15" />
+					<path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" />
+				</svg>
+				Store
+			</a>
+			<a href="https://caddy.community">
+				<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-messages" width="24"
+					height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+					stroke-linecap="round" stroke-linejoin="round">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+					<path d="M21 14l-3 -3h-7a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1h9a1 1 0 0 1 1 1v10" />
+					<path d="M14 15v2a1 1 0 0 1 -1 1h-7l-3 3v-10a1 1 0 0 1 1 -1h2" />
+				</svg>
+				Forum
+			</a>
+			<a href="https://github.com/caddyserver/caddy">
+				<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-github" width="24"
+					height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+					stroke-linecap="round" stroke-linejoin="round">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+					<path
+						d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5">
+					</path>
+				</svg>
+				GitHub
+			</a>
+			<a href="javascript:nextTheme();">
+				<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brightness-half" width="24"
+					height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+					stroke-linecap="round" stroke-linejoin="round">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+					<path d="M12 9a3 3 0 0 0 0 6v-6z"></path>
+					<path
+						d="M6 6h3.5l2.5 -2.5l2.5 2.5h3.5v3.5l2.5 2.5l-2.5 2.5v3.5h-3.5l-2.5 2.5l-2.5 -2.5h-3.5v-3.5l-2.5 -2.5l2.5 -2.5z">
+					</path>
+				</svg>
+				<span>Theme: <span id="current-theme">System</span></span>
+			</a>
+		</div>
+	</div>
+	<div class="navbar wrapper">
+		<a href="/" class="logo-link">
+			<img src="/resources/images/logo-light.svg" class="logo" id="logo-light" alt="Caddy web server">
+			<img src="/resources/images/logo-dark.svg" class="logo" id="logo-dark" alt="Caddy web server">
+		</a>
+
+
+		<nav role="navigation">
+			<ul>
+				<li class="dropdown-trigger">
+					<a href="/docs/">Documentation</a>
+					<div class="dropdown">
+						<div class="row flatlinks">
+							<a href="/docs/install">
+								<b>
+									<svg xmlns="http://www.w3.org/2000/svg"
+										class="icon icon-tabler icon-tabler-server-bolt" width="24" height="24"
+										viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+										stroke-linecap="round" stroke-linejoin="round">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+										<path
+											d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z">
+										</path>
+										<path d="M15 20h-9a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h12"></path>
+										<path d="M7 8v.01"></path>
+										<path d="M7 16v.01"></path>
+										<path d="M20 15l-2 3h3l-2 3"></path>
+									</svg>
+									Install
+								</b>
+								How to install Caddy on your computer or server
+							</a>
+							<a href="/docs/caddyfile">
+								<b>
+									<svg xmlns="http://www.w3.org/2000/svg"
+										class="icon icon-tabler icon-tabler-file-text" width="24" height="24"
+										viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+										stroke-linecap="round" stroke-linejoin="round">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+										<path d="M14 3v4a1 1 0 0 0 1 1h4"></path>
+										<path
+											d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z">
+										</path>
+										<path d="M9 9l1 0"></path>
+										<path d="M9 13l6 0"></path>
+										<path d="M9 17l6 0"></path>
+									</svg>
+									Caddyfile
+								</b>
+								A simplified, human-friendly configuration format
+							</a>
+							<a href="/docs/json">
+								<b>
+									<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+										fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+										stroke-linejoin="round"
+										class="icon icon-tabler icons-tabler-outline icon-tabler-braces">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+										<path d="M7 4a2 2 0 0 0 -2 2v3a2 3 0 0 1 -2 3a2 3 0 0 1 2 3v3a2 2 0 0 0 2 2" />
+										<path d="M17 4a2 2 0 0 1 2 2v3a2 3 0 0 0 2 3a2 3 0 0 0 -2 3v3a2 2 0 0 1 -2 2" />
+									</svg>
+									JSON
+								</b>
+								Powerful and programmable native config format
+							</a>
+						</div>
+						<div class="row">
+							<div class="linkbox">
+								<div class="col">
+									<div class="links-header">Tutorials</div>
+									<a href="/docs/getting-started">Caddy basics</a>
+									<a href="/docs/quick-starts/static-files">Static files</a>
+									<a href="/docs/quick-starts/reverse-proxy">Reverse proxy</a>
+									<a href="/docs/troubleshooting">Troubleshooting</a>
+								</div>
+								<div class="col">
+									<div class="links-header">Reference</div>
+									<a href="/docs/command-line">Command line</a>
+									<a href="/docs/caddyfile">Caddyfile</a>
+									<a href="/docs/api">API</a>
+									<a href="/docs/json">JSON Config</a>
+									<a href="/docs/automatic-https">Auto HTTPS</a>
+								</div>
+								<!-- <div class="col">
+									<div class="links-header">Caddyfile</div>
+									<a href="/docs/">Directives</a>
+									<a href="/docs/">Request matchers</a>
+									<a href="/docs/">Global options</a>
+								</div> -->
+								<div class="col">
+									<div class="links-header">Develop</div>
+									<a href="/docs/architecture">Architecture</a>
+									<a href="https://github.com/caddyserver/caddy/pulls">Contribute</a>
+									<a href="/docs/extending-caddy">Write a module</a>
+								</div>
+								<div class="col">
+									<div class="links-header">Articles</div>
+									<a href="/docs/logging">Logging</a>
+									<a href="/docs/metrics">Monitoring</a>
+									<a href="/docs/running">Run as service</a>
+									<a href="/docs/profiling">Profiling</a>
+									<!-- <a href="/docs/security">Security</a>
+									<a href="/docs/">Custom domains</a> -->
+									<a href="/docs/">All articles...</a>
+								</div>
+							</div>
+							<!-- Make a new linkbox div for a separate section. -->
+						</div>
+						<div class="row featured">
+							<a href="/docs/examples">
+								<b>
+									<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-atom-2"
+										width="24" height="24" viewBox="0 0 24 24" stroke-width="2"
+										stroke="currentColor" fill="none" stroke-linecap="round"
+										stroke-linejoin="round">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+										<path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"></path>
+										<path d="M12 21l0 .01"></path>
+										<path d="M3 9l0 .01"></path>
+										<path d="M21 9l0 .01"></path>
+										<path d="M8 20.1a9 9 0 0 1 -5 -7.1"></path>
+										<path d="M16 20.1a9 9 0 0 0 5 -7.1"></path>
+										<path d="M6.2 5a9 9 0 0 1 11.4 0"></path>
+									</svg>
+									Examples
+								</b>
+								Learn from examples contributed by the community
+							</a>
+							<a href="/docs/faq">
+								<b>
+									<svg xmlns="http://www.w3.org/2000/svg"
+										class="icon icon-tabler icon-tabler-message-circle-question" width="24"
+										height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+										fill="none" stroke-linecap="round" stroke-linejoin="round">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+										<path
+											d="M15.02 19.52c-2.341 .736 -5 .606 -7.32 -.52l-4.7 1l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c1.649 1.407 2.575 3.253 2.742 5.152">
+										</path>
+										<path d="M19 22v.01"></path>
+										<path d="M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483">
+										</path>
+									</svg>
+									<!-- <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-help-hexagon" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+										<path d="M19.875 6.27c.7 .398 1.13 1.143 1.125 1.948v7.284c0 .809 -.443 1.555 -1.158 1.948l-6.75 4.27a2.269 2.269 0 0 1 -2.184 0l-6.75 -4.27a2.225 2.225 0 0 1 -1.158 -1.948v-7.285c0 -.809 .443 -1.554 1.158 -1.947l6.75 -3.98a2.33 2.33 0 0 1 2.25 0l6.75 3.98h-.033z"></path>
+										<path d="M12 16v.01"></path>
+										<path d="M12 13a2 2 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483"></path>
+									</svg> -->
+									FAQ
+								</b>
+								Get fast answers to common questions
+							</a>
+							<a href="/docs/modules">
+								<b>
+									<svg xmlns="http://www.w3.org/2000/svg"
+										class="icon icon-tabler icon-tabler-hexagons" width="24" height="24"
+										viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+										stroke-linecap="round" stroke-linejoin="round">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+										<path d="M4 18v-5l4 -2l4 2v5l-4 2z"></path>
+										<path d="M8 11v-5l4 -2l4 2v5"></path>
+										<path d="M12 13l4 -2l4 2v5l-4 2l-4 -2"></path>
+									</svg>
+									Modules
+								</b>
+								The official list of registered Caddy plugins
+							</a>
+						</div>
+						<div class="row">
+							<div class="plainbox">
+								<a href="/docs/">Documentation index</a>
+								<a href="https://caddy.community/c/wiki/13">Community wiki</a>
+								<a href="https://github.com/caddyserver/website">Contribute to docs</a>
+							</div>
+						</div>
+					</div>
+				</li>
+				<li>
+					<a href="/features">Features</a>
+				</li>
+				<li>
+					<a href="/account">Account</a>
+				</li>
+				<li>
+					<a href="/support">Support</a>
+				</li>
+			</ul>
+		</nav>
+
+		<div class="actions">
+			<div id="search"></div>
+			
+			<a href="/download" class="button primary">
+				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+					stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+					class="icon icon-tabler icons-tabler-outline icon-tabler-download">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+					<path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" />
+					<path d="M7 11l5 5l5 -5" />
+					<path d="M12 4l0 12" />
+				</svg>
+				Download
+			</a>
+			<a href="/sponsor" class="button purple">
+				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+					stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+					class="icon icon-tabler icons-tabler-outline icon-tabler-heart-handshake">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+					<path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+					<path
+						d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25" />
+					<path d="M12.5 15.5l2 2" />
+					<path d="M15 13l2 2" />
+				</svg>
+				Sponsor
+			</a>
+		</div>
+	</div>
+</header>
+
+		<div id="autonav"></div>
+
+		<main>
+			<div class="docs wrapper">
+				<nav>
+					<div id="docs-menu">
+						<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-menu-2" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+							<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+							<path d="M4 6l16 0"></path>
+							<path d="M4 12l16 0"></path>
+							<path d="M4 18l16 0"></path>
+						</svg>
+						Pages
+					</div>
+					<div id="docs-menu-container">
+						<ul>
+							<li class="heading">Get Caddy</li>
+							<li><a href="/docs/install">Install</a></li>
+							<li><a href="/docs/build">Build from source</a></li>
+						</ul>
+						<ul>
+							<li class="heading">Tutorials</li>
+							<li><a href="/docs/getting-started">Getting Started</a></li>
+							<li>
+								<a href="/docs/quick-starts">Quick-starts</a>
+								<ul>
+									<li><a href="/docs/quick-starts/api">Using the API</a></li>
+									<li><a href="/docs/quick-starts/caddyfile">Using a Caddyfile</a></li>
+									<li><a href="/docs/quick-starts/static-files">Static files</a></li>
+									<li><a href="/docs/quick-starts/reverse-proxy">Reverse proxy</a></li>
+									<li><a href="/docs/quick-starts/https">HTTPS</a></li>
+									<li><a href="/docs/quick-starts/railway">Railway</a></li>
+								</ul>
+							</li>
+							<li><a href="/docs/api-tutorial">Caddy API</a></li>
+							<li><a href="/docs/caddyfile-tutorial">Caddyfile</a></li>
+						</ul>
+						<ul>
+							<li class="heading">Reference</li>
+							<li><a href="/docs/command-line">Command Line</a></li>
+							<li><a href="/docs/api">API</a></li>
+							<li>
+								<a href="/docs/caddyfile">Caddyfile</a>
+								<ul>
+									<li><a href="/docs/caddyfile/concepts">Concepts</a></li>
+									<li><a href="/docs/caddyfile/options">Global options</a></li>
+									<li><a href="/docs/caddyfile/directives">Directives</a></li>
+									<li><a href="/docs/caddyfile/matchers">Request matchers</a></li>
+									<li><a href="/docs/caddyfile/response-matchers">Response matchers</a></li>
+									<li><a href="/docs/caddyfile/patterns">Common patterns</a></li>
+								</ul>
+							</li>
+							<li><a href="/docs/modules">Modules</a></li>
+							<li><a href="/docs/json">JSON Config Structure</a></li>
+							<li><a href="/docs/automatic-https">Automatic HTTPS</a></li>
+						</ul>
+						<ul>
+							<li class="heading">Articles</li>
+							<li><a href="/docs/architecture">Caddy Architecture</a></li>
+							<li><a href="/docs/conventions">Conventions</a></li>
+							<li><a href="/docs/config-adapters">Config Adapters</a></li>
+							<li><a href="/docs/running">Keep Caddy Running</a></li>
+							<li><a href="/docs/logging">How Logging Works</a></li>
+							<li><a href="/docs/metrics">Monitoring Caddy</a></li>
+							<li><a href="/docs/profiling">Profiling Caddy</a></li>
+							<li><a href="/docs/signature-verification">Verifying Asset Signatures</a></li>
+							<li><a href="/docs/troubleshooting">Troubleshooting Strategies</a></li>
+					
+							<li class="heading">Developers</li>
+							<li>
+								<a href="/docs/extending-caddy">Extending Caddy</a>
+								<ul>
+									<li><a href="/docs/extending-caddy/caddyfile">Caddyfile Support</a></li>
+									<li><a href="/docs/extending-caddy/config-adapters">Config Adapters</a></li>
+									<li><a href="/docs/extending-caddy/placeholders">Placeholders</a></li>
+								</ul>
+							</li>
+							<li><a href="/docs/extending-caddy/namespaces">Module Namespaces</a></li>
+						</ul>
+
+						<!-- <ul>
+							<li class="heading">Get Caddy</li>
+							<li><a href="/docs/install">Install</a></li>
+							<li><a href="/docs/build">Build from source</a></li>
+						</ul>
+						
+						<ul>
+							<li class="heading">Tutorials</li>
+							<li><a href="/docs/basics">Caddy basics</a></li>
+							<li><a href="/docs/troubleshooting">How to fix problems</a></li>
+							<li><a href="/docs/static-files">Static files</a></li>
+							<li><a href="/docs/reverse-proxy">Reverse proxy</a></li>
+							<li><a href="/docs/reverse-proxy">Custom domains</a></li>
+							<li><a href="/docs/reverse-proxy">Automate mTLS</a></li>
+						</ul>
+
+						<ul>
+							<li class="heading">Reference</li>
+							<li><a href="/docs/command-line">Command line</a></li>
+							<li><a href="/docs/api">API</a></li>
+							<li><a href="/docs/json">JSON config</a></li>
+							<li>
+								<a href="/docs/caddyfile">Caddyfile</a>
+								<ul>
+									<li><a href="/docs/caddyfile/concepts">Concepts</a></li>
+									<li><a href="/docs/caddyfile/directives">Directives</a></li>
+									<li><a href="/docs/caddyfile/matchers">Request matchers</a></li>
+									<li><a href="/docs/caddyfile/options">Global options</a></li>
+									<li><a href="/docs/caddyfile/patterns">Common patterns</a></li>
+								</ul>
+							</li>
+							<li><a href="/docs/automatic-https">Automatic HTTPS</a></li>
+							<li><a href="/docs/automatic-https">Modules</a></li>
+						</ul>
+
+						<ul>
+							<li class="heading">Articles</li>
+							<li><a href="/docs/conventions">Conventions</a></li>
+							<li><a href="/docs/config-adapters">Config Adapters</a></li>
+							<li><a href="/docs/logging">How Logging Works</a></li>
+							<li><a href="/docs/metrics">Monitoring Caddy</a></li>
+							<li><a href="/docs/architecture">Caddy Architecture</a></li>
+							<li><a href="/docs/running">Keep Caddy Running</a></li>
+							<li><a href="/docs/signature-verification">Verifying Asset Signatures</a></li>
+						</ul>
+
+						<ul>
+							<li class="heading">Develop</li>
+							<li><a href="/docs/architecture">Caddy architecture</a></li>
+							<li><a href="/docs/contribute">Contribute</a></li>
+							<li><a href="/docs/extend">Write a module</a></li>
+						</ul>
+					</ul> -->
+				</nav>
+
+				<article>
+					<h1 id="getting-started">Getting Started</h1>
+<p>Welcome to Caddy! This tutorial will explore the basics of using Caddy and help you get familiar with it at a high level.</p>
+<p><strong>Objectives:</strong></p>
+<ul>
+<li>🔲 Run the daemon</li>
+<li>🔲 Try the API</li>
+<li>🔲 Give Caddy a config</li>
+<li>🔲 Test config</li>
+<li>🔲 Make a Caddyfile</li>
+<li>🔲 Use the config adapter</li>
+<li>🔲 Start with an initial config</li>
+<li>🔲 Compare JSON and Caddyfile</li>
+<li>🔲 Compare API and config files</li>
+<li>🔲 Run in the background</li>
+<li>🔲 Zero-downtime config reload</li>
+</ul>
+<p><strong>Prerequisites:</strong></p>
+<ul>
+<li>Basic terminal / command line skills</li>
+<li>Basic text editor skills</li>
+<li><code>caddy</code> and <code>curl</code> in your PATH</li>
+</ul>
+<hr>
+<p><strong>If you <a href="/docs/install">installed Caddy</a> from a package manager, Caddy might already be running as a service. If so, please stop the service before doing this tutorial.</strong></p>
+<p>Let's start by running it:</p>
+<pre><code class="cmd bash">caddy</code></pre>
+<p>Oops; without a subcommand, the <code>caddy</code> command only displays help text. You can use this any time you forget what to do.</p>
+<p>To start Caddy as a daemon, use the <code>run</code> subcommand:</p>
+<pre><code class="cmd bash">caddy run</code></pre>
+<aside class="complete">Run the daemon</aside>
+<p>This blocks forever, but what is it doing? At the moment... nothing. By default, Caddy's configuration (&quot;config&quot;) is blank. We can verify this using the <a href="/docs/api">admin API</a> in another terminal:</p>
+<pre><code class="cmd bash">curl localhost:2019/config/</code></pre>
+<aside class="tip">
+<p>This is <strong>not</strong> your website: the administration endpoint at localhost:2019 is used for controlling Caddy and is restricted to localhost by default.</p>
+</aside>
+<aside class="complete">Try the API</aside>
+<p>We can make Caddy useful by giving it a config. This can be done many ways, but we'll start by making a POST request to the <a href="/docs/api#post-load">/load</a> endpoint using <code>curl</code> in the next section.</p>
+<h2 id="your-first-config">Your first config</h2>
+<p>To prepare our request, we need to make a config. At its core, Caddy's configuration is simply a <a href="/docs/json/">JSON document</a>.</p>
+<p>Save this to a JSON file (e.g. <code>caddy.json</code>):</p>
+<pre class="chroma"><code><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">	<span class="nt">&#34;apps&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">		<span class="nt">&#34;http&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">			<span class="nt">&#34;servers&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">				<span class="nt">&#34;example&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">					<span class="nt">&#34;listen&#34;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&#34;:2015&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">					<span class="nt">&#34;routes&#34;</span><span class="p">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">						<span class="p">{</span>
+</span></span><span class="line"><span class="cl">							<span class="nt">&#34;handle&#34;</span><span class="p">:</span> <span class="p">[{</span>
+</span></span><span class="line"><span class="cl">								<span class="nt">&#34;handler&#34;</span><span class="p">:</span> <span class="s2">&#34;static_response&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">								<span class="nt">&#34;body&#34;</span><span class="p">:</span> <span class="s2">&#34;Hello, world!&#34;</span>
+</span></span><span class="line"><span class="cl">							<span class="p">}]</span>
+</span></span><span class="line"><span class="cl">						<span class="p">}</span>
+</span></span><span class="line"><span class="cl">					<span class="p">]</span>
+</span></span><span class="line"><span class="cl">				<span class="p">}</span>
+</span></span><span class="line"><span class="cl">			<span class="p">}</span>
+</span></span><span class="line"><span class="cl">		<span class="p">}</span>
+</span></span><span class="line"><span class="cl">	<span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre><aside class="tip">
+<p>You do not have to use config files, but we are for this tutorial. Caddy's <a href="/docs/api">admin API</a> is designed for use by other programs or scripts.</p>
+</aside>
+<p>Then upload it:</p>
+<pre><code class="cmd bash">curl localhost:2019/load \
+	-H "Content-Type: application/json" \
+	-d @caddy.json
+</code></pre>
+<aside class="complete">Give Caddy a config</aside>
+<p>We can verify that Caddy applied our new config with another GET request:</p>
+<pre><code class="cmd bash">curl localhost:2019/config/</code></pre>
+<p>Test that it works by going to <a href="http://localhost:2015">localhost:2015</a> in your browser or use <code>curl</code>:</p>
+<pre><code class="cmd"><span class="bash">curl localhost:2015</span>
+Hello, world!</code></pre>
+<p>If you see <em>Hello, world!</em>, then congrats -- it's working! It's always a good idea to make sure your config works as you expect, especially before deploying into production.</p>
+<aside class="complete">Test config</aside>
+<h2 id="your-first-caddyfile">Your first Caddyfile</h2>
+<p>That was <em>kind of a lot of work</em> just for Hello World.</p>
+<p>Another way to configure Caddy is with the <a href="/docs/caddyfile"><strong>Caddyfile</strong></a>. The same config we wrote in JSON above can be expressed simply as:</p>
+<pre class="chroma"><code><span class="line"><span class="cl"><span class="gh">:2015</span><span class="p">
+</span></span></span><span class="line"><span class="cl"><span class="p"></span>
+</span></span><span class="line"><span class="cl"><span class="k">respond</span> <span class="s2">&#34;Hello, world!&#34;</span>
+</span></span></code></pre><p>Save that to a file named <code>Caddyfile</code> (no extension) in the current directory.</p>
+<aside class="complete">Make a Caddyfile</aside>
+<p>Stop Caddy if it is already running (<kbd>Ctrl</kbd>+<kbd>C</kbd>), then run:</p>
+<pre><code class="cmd bash">caddy adapt</code></pre>
+<p>Or if you stored the Caddyfile somewhere else or named it something other than <code>Caddyfile</code>:</p>
+<pre><code class="cmd bash">caddy adapt --config /path/to/Caddyfile</code></pre>
+<p>You will see JSON output! What happened here?</p>
+<p>We just used a <a href="/docs/config-adapters"><em>config adapter</em></a> to convert our Caddyfile to Caddy's native JSON structure.</p>
+<aside class="complete">Use the config adapter</aside>
+<p>While we could take that output and make another API request, we can skip all those steps because the <code>caddy</code> command can do it for us. If there is a file called Caddyfile in the current directory and no other config is specified, Caddy will load the Caddyfile, adapt it for us, and run it right away.</p>
+<p>Now that there is a Caddyfile in the current folder, let's do <code>caddy run</code> again:</p>
+<pre><code class="cmd bash">caddy run</code></pre>
+<p>Or if your Caddyfile is somewhere else:</p>
+<pre><code class="cmd bash">caddy run --config /path/to/Caddyfile</code></pre>
+<p>(If it is called something else that doesn't start with &quot;Caddyfile&quot;, you will need to specify <code>--adapter caddyfile</code>.)</p>
+<p>You can now try loading your site again and you will see that it is working!</p>
+<aside class="complete">Start with an initial config</aside>
+<p>As you can see, there are several ways you can start Caddy with an initial config:</p>
+<ul>
+<li>A file named Caddyfile in the current directory</li>
+<li>The <code>--config</code> flag (optionally with the <code>--adapter</code> flag)</li>
+<li>The <code>--resume</code> flag (if a config was loaded previously)</li>
+</ul>
+<h2 id="json-vs-caddyfile">JSON vs. Caddyfile</h2>
+<p>Now you know that the Caddyfile is just converted to JSON for you.</p>
+<p>The Caddyfile seems easier than JSON, but should you always use it? There are pros and cons to each approach. The answer depends on your requirements and use case.</p>
+<table>
+<thead>
+<tr>
+<th>JSON</th>
+<th>Caddyfile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Easy to generate</td>
+<td>Easy to craft by hand</td>
+</tr>
+<tr>
+<td>Easily programmable</td>
+<td>Awkward to automate</td>
+</tr>
+<tr>
+<td>Extremely expressive</td>
+<td>Moderately expressive</td>
+</tr>
+<tr>
+<td>Full range of Caddy functionality</td>
+<td>Most of Caddy functionality</td>
+</tr>
+<tr>
+<td>Allows config traversal</td>
+<td>Cannot traverse within Caddyfile</td>
+</tr>
+<tr>
+<td>Partial config changes</td>
+<td>Whole config changes only</td>
+</tr>
+<tr>
+<td>Can be exported</td>
+<td>Cannot be exported</td>
+</tr>
+<tr>
+<td>Compatible with all API endpoints</td>
+<td>Compatible with some API endpoints</td>
+</tr>
+<tr>
+<td>Documentation generated automatically</td>
+<td>Documentation is hand-written</td>
+</tr>
+<tr>
+<td>Ubiquitous</td>
+<td>Niche</td>
+</tr>
+<tr>
+<td>More efficient</td>
+<td>More computational</td>
+</tr>
+<tr>
+<td>Kind of boring</td>
+<td>Kind of fun</td>
+</tr>
+<tr>
+<td><strong>Learn more: <a href="/docs/json/">JSON structure</a></strong></td>
+<td><strong>Learn more: <a href="/docs/caddyfile">Caddyfile docs</a></strong></td>
+</tr>
+</tbody>
+</table>
+<p>You will need to decide which is best for your use case.</p>
+<p>It is important to note that both JSON and the Caddyfile (and <a href="/docs/config-adapters">any other supported config adapter</a>) can be used with <a href="/docs/api">Caddy's API</a>. However, you get the full range of Caddy's functionality and API features if you use JSON. If using a config adapter, the only way to load or change the config with the API is the <a href="/docs/api#post-load">/load endpoint</a>.</p>
+<aside class="complete">Compare JSON and Caddyfile</aside>
+<h2 id="api-vs-config-files">API vs. Config files</h2>
+<aside class="tip">
+<p>Under the hood, even config files go through Caddy's API endpoints; the <code>caddy</code> command just wraps up those API calls for you.</p>
+</aside>
+<p>You will also want to decide whether your workflow is API-based or CLI-based. (You <em>can</em> use both the API and config files on the same server, but we don't recommend it: best to have one source of truth.)</p>
+<table>
+<thead>
+<tr>
+<th>API</th>
+<th>Config files</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Make config changes with HTTP requests</td>
+<td>Make config changes with shell commands</td>
+</tr>
+<tr>
+<td>Easy to scale</td>
+<td>Difficult to scale</td>
+</tr>
+<tr>
+<td>Difficult to manage by hand</td>
+<td>Easy to manage by hand</td>
+</tr>
+<tr>
+<td>Really fun</td>
+<td>Also fun</td>
+</tr>
+<tr>
+<td><strong>Learn more: <a href="/docs/api-tutorial">API tutorial</a></strong></td>
+<td><strong>Learn more: <a href="/docs/caddyfile-tutorial">Caddyfile tutorial</a></strong></td>
+</tr>
+</tbody>
+</table>
+<aside class="tip">
+	Manually managing a server's configuration with the API is totally doable with proper tools, for example: any REST client application.
+</aside>
+<p>The choice of API or config file workflow is orthogonal to the use of config adapters: you can use JSON but store it in a file and use the command line interface; conversely, you can also use the Caddyfile with the API.</p>
+<p>But most people will use JSON+API or Caddyfile+CLI combinations.</p>
+<p>As you can see, Caddy is well-suited for a wide variety of use cases and deployments!</p>
+<aside class="complete">Compare API and config files</aside>
+<h2 id="start-stop-run">Start, stop, run</h2>
+<p>Since Caddy is a server, it runs indefinitely. That means your terminal won't unblock after you execute <code>caddy run</code> until the process is terminated (usually with <kbd>Ctrl</kbd>+<kbd>C</kbd>).</p>
+<p>Although <code>caddy run</code> is the most common and is usually recommended (especially when making a system service!), you can alternatively use <code>caddy start</code> to start Caddy and have it run in the background:</p>
+<pre><code class="cmd bash">caddy start</code></pre>
+<p>This will let you use your terminal again, which is convenient in some interactive headless environments.</p>
+<p>You will then have to stop the process yourself, since <kbd>Ctrl</kbd>+<kbd>C</kbd> won't stop it for you:</p>
+<pre><code class="cmd bash">caddy stop</code></pre>
+<p>Or use <a href="/docs/api#post-stop">the /stop endpoint</a> of the API.</p>
+<aside class="complete">Run in the background</aside>
+<h2 id="reloading-config">Reloading config</h2>
+<p>Your server can perform zero-downtime config reloads/changes.</p>
+<p>All <a href="/docs/api">API endpoints</a> that load or change config are graceful with zero downtime.</p>
+<p>When using the command line, however, it may be tempting to use <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop your server and then restart it again to pick up the new configuration. Don't do this: stopping and starting the server is orthogonal to config changes, and will result in downtime.</p>
+<aside class="tip">
+	Stopping your server will cause the server to go down.
+</aside>
+<p>Instead, use the <a href="/docs/command-line#caddy-reload"><code>caddy reload</code></a> command for a graceful config change:</p>
+<pre><code class="cmd bash">caddy reload</code></pre>
+<p>This actually just uses the API under the hood. It will load and, if necessary, adapt your config file to JSON, then gracefully replace the active configuration without downtime.</p>
+<p>If there are any errors loading the new config, Caddy rolls back to the last working config.</p>
+<aside class="tip">
+	Technically, the new config is started before the old config is stopped, so for a brief time, both configs are running! If the new config fails, it aborts with an error, while the old one is simply not stopped.
+</aside>
+<aside class="complete">Zero-downtime config reload</aside>
+
+
+					<!-- TODO: Playing with ideas for the new docs homepage -->
+					
+						<!-- <div class="box">
+							<h3>Getting Started</h3>
+							<p>
+								New here? Welcome! As usual, before running any server software, please make sure you:
+							</p>
+							<ul>
+								<li>know how to use your terminal / command line</li>
+								<li>are familiar with installing and using non-graphical software</li>
+								<li>can edit text files to configure programs</li>
+								<li>understand how your operating system's network stack and permissions model work</li>
+							</ul>
+							<p>
+								
+							</p>
+						</div>
+						<div class="box">
+							<h3>Caddyfile Directives</h3>
+							<p>
+								Quick access to all standard Caddyfile directives:
+							</p>
+							<ul>
+								<li><code><a href="/docs/caddyfile/directives/abort">abort</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/acme_server">acme_server</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/basicauth">basicauth</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/bind">bind</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/encode">encode</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/error">error</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/file_server">file_server</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/forward_auth">forward_auth</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/handle">handle</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/handle_errors">handle_errors</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/handle_path">handle_path</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/header">header</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/import">import</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/log">log</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/map">map</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/method">method</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/metrics">metrics</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/php_fastcgi">php_fastcgi</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/push">push</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/redir">redir</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/request_body">request_body</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/request_header">request_header</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/respond">respond</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/reverse_proxy">reverse_proxy</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/rewrite">rewrite</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/root">root</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/route">route</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/skip_log">skip_log</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/templates">templates</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/tls">tls</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/tracing">tracing</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/try_files">try_files</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/uri">uri</a></code></li>
+								<li><code><a href="/docs/caddyfile/directives/vars">vars</a></code></li>
+							</ul>
+						</div>
+						<div class="box">
+							<h3>Examples</h3>
+							<p>
+								
+							</p>
+						</div> -->
+					<!-- </div> -->
+				</article>
+
+				<nav id="pagenav">
+					<div class="heading">On this page</div>
+				</nav>
+			</div>
+		</main>
+
+		<footer>
+	<div class="wrapper">
+		<div class="logo-area">
+			<img src="/resources/images/logo-dark.svg" class="logo" alt="Caddy web server">
+			<p>
+				A free <a href="https://github.com/caddyserver/caddy">open source</a> project
+				that relies on <a href="/sponsor">sponsors</a>.
+			</p>
+			<p>
+				<a href="https://usefathom.com/ref/AUKNWU">Privacy-respecting analytics</a> by Fathom
+			</p>
+			<br>
+			<p>
+				&copy; 2026 ZeroSSL. All rights reserved.
+			</p>
+		</div>
+		<div class="link-col">
+			<div class="col-header">Project</div>
+			<a href="/features">Features</a>
+			<a href="/download">Download</a>
+			<a href="/docs">Documentation</a>
+		</div>
+		<div class="link-col">
+			<div class="col-header">Business services</div>
+			<a href="/support">Support</a>
+			<a href="/sponsor">Sponsorships</a>
+		</div>
+		<div class="link-col">
+			<div class="col-header">Community</div>
+			<a href="https://caddy.community">Forum</a>
+			<a href="https://github.com/caddyserver">GitHub</a>
+			<a href="https://twitter.com/caddyserver">Twitter / X</a>
+			<a href="https://scholar.google.com/scholar?q=caddy+web+server">Research</a>
+		</div>
+	</div>
+	<div class="wrapper nostalgia">
+		<p>Caddy supports an open Web that promotes privacy, preserves data ownership, fosters innovation, freely allows varieties of client software, and safeguards human sanctity.</p>
+		<div class="nostalgia-badges">
+			<img src="/resources/images/nostalgia/get.gif" alt="" title="Honoring early Web clients">
+			<img src="/resources/images/nostalgia/microsoft-ie.gif" alt="" title="Honoring early Web clients">
+			<img src="/resources/images/nostalgia/now_anim.gif" alt="" title="Honoring early Web clients">
+			<img src="/resources/images/nostalgia/caddy.png" alt="" title="Powered by Caddy!">
+			<div class="w3c">
+				<img src="/resources/images/nostalgia/valid_html5_yellow.png" alt="" title="This site uses HTML 5">
+				<img src="/resources/images/nostalgia/valid_css3_blue.png" alt="" title="This site uses CSS 3">
+			</div>
+			<div title="Don't forget to sign our guestbook!"><img alt="0" title="Hit counter" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAVCAIAAADAXPmFAAABf2lDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz8GESPKjywsJg2rIUZNbJSZhJI0RhlsZp55M2rezOu9kWSrbKcosfFrwV/AVlkrRaRky5rYoOdco0Yy93bv+dzvPed07rngiqQ1w67oASOTs8IjQc9MdNZT9UitzGZa8Mc02xyanByn5Hi7oUzZqy6Vq7Tfv6N2IWFrUFYtPKiZVk54VHh8OWcq3hRu0lKxBeFjYZ8lBQpfKz1e4CfFyQJ/KLYi4RC4GoQ9yV8c/8VayjKE5eV4jfSS9lOPeok7kZmeEtsuqw2bMCME8TDGMCEC9DIge4Au/HTLiRLxPd/xE2QlVpPdZAWLRZKkyOETdUmyJ8TqoidkpllR/f/bV1vv8xeyu4NQ+eA4Lx1QtQGfecd533eczwMov4ezTDE+uwf9r6Lni5p3F+rX4OS8qMW34HQdWu/MmBX7lspluXQdno+gLgqNl1AzV+jZzz2HtxBZla+6gO0d6BT/+vkvdv5n7QE3vncAAAAJcEhZcwAADsQAAA7EAZUrDhsAAABpSURBVDiN1VNJEsAgCAtOP9iX8kQ8dKxA7Hbg0JyEJGZkEKiGzKO9EraplistIMCejDYqzhHHAlvgljnxikb8A+oN8Q1uGqFpoXJg9QFlwzk49uhoKhsokqk/jPVml3LCUo28YJ//Qz067YITxllUaOsAAAAASUVORK5CYII="><img alt="0" title="Hit counter" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAVCAIAAADAXPmFAAABf2lDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz8GESPKjywsJg2rIUZNbJSZhJI0RhlsZp55M2rezOu9kWSrbKcosfFrwV/AVlkrRaRky5rYoOdco0Yy93bv+dzvPed07rngiqQ1w67oASOTs8IjQc9MdNZT9UitzGZa8Mc02xyanByn5Hi7oUzZqy6Vq7Tfv6N2IWFrUFYtPKiZVk54VHh8OWcq3hRu0lKxBeFjYZ8lBQpfKz1e4CfFyQJ/KLYi4RC4GoQ9yV8c/8VayjKE5eV4jfSS9lOPeok7kZmeEtsuqw2bMCME8TDGMCEC9DIge4Au/HTLiRLxPd/xE2QlVpPdZAWLRZKkyOETdUmyJ8TqoidkpllR/f/bV1vv8xeyu4NQ+eA4Lx1QtQGfecd533eczwMov4ezTDE+uwf9r6Lni5p3F+rX4OS8qMW34HQdWu/MmBX7lspluXQdno+gLgqNl1AzV+jZzz2HtxBZla+6gO0d6BT/+vkvdv5n7QE3vncAAAAJcEhZcwAADsQAAA7EAZUrDhsAAABpSURBVDiN1VNJEsAgCAtOP9iX8kQ8dKxA7Hbg0JyEJGZkEKiGzKO9EraplistIMCejDYqzhHHAlvgljnxikb8A+oN8Q1uGqFpoXJg9QFlwzk49uhoKhsokqk/jPVml3LCUo28YJ//Qz067YITxllUaOsAAAAASUVORK5CYII="><img alt="2" title="Hit counter" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAVCAIAAADAXPmFAAABf2lDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz8GESPKjywsJg2rIUZNbJSZhJI0RhlsZp55M2rezOu9kWSrbKcosfFrwV/AVlkrRaRky5rYoOdco0Yy93bv+dzvPed07rngiqQ1w67oASOTs8IjQc9MdNZT9UitzGZa8Mc02xyanByn5Hi7oUzZqy6Vq7Tfv6N2IWFrUFYtPKiZVk54VHh8OWcq3hRu0lKxBeFjYZ8lBQpfKz1e4CfFyQJ/KLYi4RC4GoQ9yV8c/8VayjKE5eV4jfSS9lOPeok7kZmeEtsuqw2bMCME8TDGMCEC9DIge4Au/HTLiRLxPd/xE2QlVpPdZAWLRZKkyOETdUmyJ8TqoidkpllR/f/bV1vv8xeyu4NQ+eA4Lx1QtQGfecd533eczwMov4ezTDE+uwf9r6Lni5p3F+rX4OS8qMW34HQdWu/MmBX7lspluXQdno+gLgqNl1AzV+jZzz2HtxBZla+6gO0d6BT/+vkvdv5n7QE3vncAAAAJcEhZcwAADsQAAA7EAZUrDhsAAABuSURBVDiNzVJJEsAgCEOmH+SlfSJetDQaaQ91plxcSIBERXZHia2/AmpbDbgE3ctp3K44BZofkKMcHFWn/EPsJ6CGk5mLolHj6inKvHVSLCDW+48jObPV4PR7W3PRYweKFhFv/lyoWyKJ5PN/HBVcRBIbb1m1OAAAAABJRU5ErkJggg=="><img alt="8" title="Hit counter" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAVCAIAAADAXPmFAAABf2lDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz8GESPKjywsJg2rIUZNbJSZhJI0RhlsZp55M2rezOu9kWSrbKcosfFrwV/AVlkrRaRky5rYoOdco0Yy93bv+dzvPed07rngiqQ1w67oASOTs8IjQc9MdNZT9UitzGZa8Mc02xyanByn5Hi7oUzZqy6Vq7Tfv6N2IWFrUFYtPKiZVk54VHh8OWcq3hRu0lKxBeFjYZ8lBQpfKz1e4CfFyQJ/KLYi4RC4GoQ9yV8c/8VayjKE5eV4jfSS9lOPeok7kZmeEtsuqw2bMCME8TDGMCEC9DIge4Au/HTLiRLxPd/xE2QlVpPdZAWLRZKkyOETdUmyJ8TqoidkpllR/f/bV1vv8xeyu4NQ+eA4Lx1QtQGfecd533eczwMov4ezTDE+uwf9r6Lni5p3F+rX4OS8qMW34HQdWu/MmBX7lspluXQdno+gLgqNl1AzV+jZzz2HtxBZla+6gO0d6BT/+vkvdv5n7QE3vncAAAAJcEhZcwAADsQAAA7EAZUrDhsAAABWSURBVDiN5VNBDgAgCALX/79cR0fqqoOnODmFVFxAN+jhvCKas1lxAfpz5tlKQ2k+pJZqdFQL9QP6BboDM3M1qTtWp2AM50UHxpE+sdUObOxOPP+Hfiyb7BQlYsbtmgAAAABJRU5ErkJggg=="><img alt="9" title="Hit counter" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAVCAIAAADAXPmFAAABf2lDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz8GESPKjywsJg2rIUZNbJSZhJI0RhlsZp55M2rezOu9kWSrbKcosfFrwV/AVlkrRaRky5rYoOdco0Yy93bv+dzvPed07rngiqQ1w67oASOTs8IjQc9MdNZT9UitzGZa8Mc02xyanByn5Hi7oUzZqy6Vq7Tfv6N2IWFrUFYtPKiZVk54VHh8OWcq3hRu0lKxBeFjYZ8lBQpfKz1e4CfFyQJ/KLYi4RC4GoQ9yV8c/8VayjKE5eV4jfSS9lOPeok7kZmeEtsuqw2bMCME8TDGMCEC9DIge4Au/HTLiRLxPd/xE2QlVpPdZAWLRZKkyOETdUmyJ8TqoidkpllR/f/bV1vv8xeyu4NQ+eA4Lx1QtQGfecd533eczwMov4ezTDE+uwf9r6Lni5p3F+rX4OS8qMW34HQdWu/MmBX7lspluXQdno+gLgqNl1AzV+jZzz2HtxBZla+6gO0d6BT/+vkvdv5n7QE3vncAAAAJcEhZcwAADsQAAA7EAZUrDhsAAABgSURBVDiNY2CgNWBEMP8TpZAJoZoRl1oGBkaEcUwIUVx6GFEsZ0GRw6oH1alMGPIEAO01oPqBEVvgogqi+hFXVCCpgtkQSIQNjJhOChwGwbqecLAyEVDNgJ7ASM4PtAcAUoUUKAw29gMAAAAASUVORK5CYII="><img alt="4" title="Hit counter" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAVCAIAAADAXPmFAAABf2lDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz8GESPKjywsJg2rIUZNbJSZhJI0RhlsZp55M2rezOu9kWSrbKcosfFrwV/AVlkrRaRky5rYoOdco0Yy93bv+dzvPed07rngiqQ1w67oASOTs8IjQc9MdNZT9UitzGZa8Mc02xyanByn5Hi7oUzZqy6Vq7Tfv6N2IWFrUFYtPKiZVk54VHh8OWcq3hRu0lKxBeFjYZ8lBQpfKz1e4CfFyQJ/KLYi4RC4GoQ9yV8c/8VayjKE5eV4jfSS9lOPeok7kZmeEtsuqw2bMCME8TDGMCEC9DIge4Au/HTLiRLxPd/xE2QlVpPdZAWLRZKkyOETdUmyJ8TqoidkpllR/f/bV1vv8xeyu4NQ+eA4Lx1QtQGfecd533eczwMov4ezTDE+uwf9r6Lni5p3F+rX4OS8qMW34HQdWu/MmBX7lspluXQdno+gLgqNl1AzV+jZzz2HtxBZla+6gO0d6BT/+vkvdv5n7QE3vncAAAAJcEhZcwAADsQAAA7EAZUrDhsAAABlSURBVDiN3VNBDsAgCCvED/JSn8guLggYnQcu6wUDbYAGgWqQPWVL7CPyiGqpNVuDYKOZ2ACaq6mb0ZITONUPqBf4HShOnJN+x8xOrLeDfOhAeST5ga19dbPeCT6wEZ24/g/1eAB+xBTWHvmTFwAAAABJRU5ErkJggg=="></div>
+		</div>
+	</div>
+</footer>
+
+<!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" site="GVMGKAKP" honor-dnt="true" defer></script>
+<!-- / Fathom -->
+ 
+<!-- Algolia DocSearch -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
+
+	</body>
+</html>

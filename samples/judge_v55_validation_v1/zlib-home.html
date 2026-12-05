@@ -1,0 +1,1121 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<META http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<TITLE>zlib Home Site</TITLE>
+<STYLE TYPE="text/css">
+  P { margin-bottom: 0em }	<!-- http://www.w3.org/TR/REC-CSS2/box.html -->
+</STYLE>
+<!--  Copyright (c) 1996-2023 Greg Roelofs, Mark Adler & Jean-loup Gailly.  -->
+</HEAD>
+
+
+<BODY BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#0000FF" VLINK="#00A000">
+<H1 ALIGN="center">
+ <IMG WIDTH=369 HEIGHT=204 ALIGN="middle" SRC="images/zlib3d-b1.png" 
+  ALT="zlib">
+</H1>
+<!-- 
+   H4 ALIGN="center"
+    IMG WIDTH=42 HEIGHT=44 ALIGN="middle" SRC="images/happyicon.png" 
+     ALT="[happy face, because it's so darned useful!]"
+   /H4 
+ -->
+<H3 ALIGN="center">
+ A Massively Spiffy Yet Delicately Unobtrusive Compression Library<BR>
+ (Also Free, Not to Mention Unencumbered by Patents)
+</H3>
+<H4 ALIGN="center">
+ (<I>Not</I> Related to the Linux zlibc Compressing File-I/O Library)
+</H4>
+
+<P>
+<HR>
+
+<P>
+Welcome to the <B>zlib</B> home page, web pages originally created by 
+Greg Roelofs
+and maintained by <a rel="me" href="https://fosstodon.org/@madler">Mark Adler</a>.
+If this page seems suspiciously similar to the 
+<A HREF="http://www.libpng.org/pub/png/">PNG Home Page</A>, rest assured
+that the similarity is <I>completely</I> coincidental.  No, really.
+<P>
+<B>zlib</B> was written by
+<A HREF="http://gailly.net/">Jean-loup Gailly</A> (compression) and
+<A HREF="http://en.wikipedia.org/wiki/Mark_Adler">Mark Adler</A>
+(decompression).
+<P>
+
+<CENTER>
+    Current release:
+
+    <P>
+    <FONT SIZE="+2"><B> zlib 1.4</B></FONT>
+    <p>November 4, 2026
+</CENTER>
+<p>
+
+<!-- <FONT COLOR="#cc0000"> -->
+Version 1.4 has these key updates from 1.3.2:
+
+<h3>Breaking changes</h3>
+
+<ul>
+  <li><b>CMake:</b>
+    <ul>
+      <li>The minimum CMake version is now 3.15, up from 3.12.
+      </li>
+      <li>Library file names changed on MSVC: <tt>z</tt> is now <tt>libz</tt>, as in <tt>libz.dll</tt>, <tt>libz.lib</tt>, and the static <tt>libzs.lib</tt>. minizip's libraries changed the same way.
+      </li>
+      <li>On Cygwin, the libraries now use the <tt>lib</tt> prefix.
+      </li>
+      <li>Contrib targets and tests built as part of zlib are now prefixed with <tt>zlib_</tt>. Several test targets were renamed to one scheme, for example <tt>zlib_examplestatic</tt> and <tt>minigzipstatic</tt>.
+      </li>
+      <li>The zlib1.dll option <tt>ENABLE_BZIP2</tt> is now <tt>ZLIB1_DLL_ENABLE_BZIP2</tt>.
+      </li>
+    </ul>
+  </li>
+  <li>When not otherwise determined, <tt>z_off_t</tt> is again <tt>long</tt>, as in 1.3.1, instead of 1.3.2's <tt>long long</tt>. Windows applications built with 1.3.2 headers should be recompiled; see Enhancements for 64-bit offsets.
+  </li>
+  <li><tt>deflateReset()</tt> now resets the gzip header set by <tt>deflateSetHeader()</tt>, as zlib.h has always said. Code relying on the header persisting must set it again.
+  </li>
+  <li>Raw deflate that completes exactly at the end of the output buffer now returns <tt>Z_STREAM_END</tt> instead of <tt>Z_OK</tt>, as documented.
+  </li>
+  <li><tt>gzopen()</tt> with <tt>"x"</tt> now fails where <tt>O_EXCL</tt> isn't available, instead of truncating an existing file (Trail of Bits TOB-ZLIB-009).
+  </li>
+  <li>gzip reading now delivers the data decompressed before a read error, and only then reports the error.
+  </li>
+</ul>
+
+<h3>Security fixes</h3>
+
+<ul>
+  <li>Non-blocking <tt>gzwrite()</tt> had a buffer overflow; CVE-2026-85091 (reported by mat-mo; also TOB-ZLIB-003).
+  </li>
+  <li><tt>inflateGetDictionary()</tt> could write up to 8 MB past the caller's 32K buffer (Theorem THM-ZLIB-001). This took a zlib header with an invalid window size, then <tt>inflateReset()</tt> or <tt>inflateSync()</tt>. Affects 1.2.8 through 1.3.2.
+  </li>
+  <li><tt>inflateSync()</tt> before the window size was known allocated a one-byte window that could later be overrun (TOB-ZLIB-004).
+  </li>
+  <li><tt>inflatePrime()</tt> could lead <tt>inflate()</tt> to read before the start of the input (TOB-ZLIB-014).
+  </li>
+  <li>Repeated <tt>deflatePrime()</tt> calls could write past the pending buffer (TOB-ZLIB-013).
+  </li>
+  <li><tt>inflateBack()</tt> failed to detect distances too far back, and copied uninitialized memory to the output (reported by Kornel Lesi&#324;ski).
+  </li>
+  <li><tt>gzseek()</tt> forward before any data was written could write uninitialized memory to the gzip output (found by Claude Opus 5.5).
+  </li>
+  <li><tt>deflateResetKeep()</tt> used mid-stream could read outside the window (reported by Jason Gross).
+  </li>
+  <li><tt>gzdopen()</tt> now sets close-on-exec with the correct flag (TOB-ZLIB-008).
+  </li>
+  <li><b>minizip:</b>
+    <ul>
+      <li>A double free in <tt>block_central_name()</tt> (reported by Oculytic), and a NULL dereference on repeated <tt>zipAlreadyThere()</tt> calls after a bad central directory (reported by Naveed Khan).
+      </li>
+      <li>Validation of extra-field sizes, plus portable, alignment-safe reading, in <tt>zipRemoveExtraInfoBlock()</tt> (reported by Naveed Khan and jmestwa-coder).
+      </li>
+      <li>unzip no longer reads Zip64 values from outside their extra-field record (reported by Mohamed Elnady). It also uses only the Zip64 locator immediately before the end of central directory record (reported by snajafov). Crafted archives could make minizip report different entries than other readers.
+      </li>
+      <li>miniunz could create directories outside the extraction directory (reported by Naveed Khan), and on Windows write files anywhere (reported by Trail of Bits). Fixed by Naveed Khan. Path names are now processed by component.
+      </li>
+    </ul>
+  </li>
+  <li>contrib/infback9: removed out-of-bounds pointer arithmetic in inftree9.c; CVE-2026-4738 (fix by npt-1707, submitted by CrossVR). The pointers return in bounds before use and no known compiler mishandles this, so the critical rating overstates it, though it could trap on capability hardware such as CHERI.
+  </li>
+</ul>
+
+<h3>Bug fixes</h3>
+
+<ul>
+  <li><b>gzip reading:</b>
+    <ul>
+      <li>Restored the detection of truncated gzip streams, part of which was lost in 1.3.2. Also fixed a complete stream being reported as truncated.
+      </li>
+      <li>An error in the first member is no longer treated as trailing garbage.
+      </li>
+      <li>Corrected pending-skip handling in <tt>gz_skip()</tt>, <tt>gzdirect()</tt> and forced seeks at EOF.
+      </li>
+      <li><tt>gzgets()</tt> now returns an empty string when promised.
+      </li>
+    </ul>
+  </li>
+  <li><b>gzip writing:</b>
+    <ul>
+      <li>Successive <tt>SEEK_CUR</tt> seeks no longer lose zero fill.
+      </li>
+      <li>Zero fill is now handled correctly after a write error.
+      </li>
+      <li><tt>gzprintf()</tt> is now all-or-nothing when blocked, and is no longer a stub when compiled as C++.
+      </li>
+      <li><tt>gzseek()</tt> leaves the position unchanged on failure.
+      </li>
+      <li><tt>gzopen_w()</tt> now works with paths not representable in the locale.
+      </li>
+    </ul>
+  </li>
+  <li><b>inflate:</b>
+    <ul>
+      <li><tt>total_in</tt> was short six bytes on <tt>Z_NEED_DICT</tt>.
+      </li>
+      <li><tt>inflateReset()</tt> now restores the requested window size, and the wrap after <tt>inflateSync()</tt>.
+      </li>
+      <li><tt>inflateSetDictionary()</tt> rejects a null dictionary.
+      </li>
+      <li>With <tt>PKZIP_BUG_WORKAROUND</tt>, the code tables were slightly too small.
+      </li>
+    </ul>
+  </li>
+  <li><b>deflate:</b>
+    <ul>
+      <li>A bad <tt>deflateSetDictionary()</tt> call is now detected as promised.
+      </li>
+      <li>A failed <tt>deflateCopy()</tt> or <tt>inflateCopy()</tt> leaves the destination safe to end.
+      </li>
+      <li>Removed a possible overflow in <tt>deflate_stored()</tt> comparisons.
+      </li>
+    </ul>
+  </li>
+  <li>Undefined behavior removed in gzwrite.c, gzseek, <tt>gz_vacate()</tt> and mztools.c.
+  </li>
+  <li><b>minizip:</b>
+    <ul>
+      <li>zip.c no longer writes corrupt headers when a Zip64 field overflows an extra field (reported by mzfr and itsgaldoron), or for Zip64 entries with file comments.
+      </li>
+      <li><tt>zipOpen3()</tt> no longer leaks memory or returns a freed comment pointer on failure.
+      </li>
+      <li>Added allocation checks.
+      </li>
+    </ul>
+  </li>
+  <li><b>Build:</b>
+    <ul>
+      <li><tt>configure</tt> now builds the shared library with linkers such as lld that reject undefined symbols in zlib.map, including for <tt>--solo</tt>.
+      </li>
+      <li>zlib.h no longer depends on <tt>NULL</tt> being defined.
+      </li>
+      <li>zip.c builds with <tt>NO_ADDFILEINEXISTINGZIP</tt>.
+      </li>
+      <li>The test programs use the generated zconf.h when building out of tree.
+      </li>
+    </ul>
+  </li>
+  <li>Many CMake fixes: pkg-config files, installation of headers and of minizip's configuration, symbol prefixing, assembler detection, and parallel testing. It also works with CMake 4.
+  </li>
+</ul>
+
+<h3>Enhancements</h3>
+
+<ul>
+  <li>64-bit offsets on Windows with MSVC or MinGW, by compiling the application with <tt>_FILE_OFFSET_BITS=64</tt> or <tt>_LARGEFILE64_SOURCE</tt>. The library itself needs no changes.
+  </li>
+  <li><b>Platforms:</b>
+    <ul>
+      <li>Android large file support.
+      </li>
+      <li>An export list on AIX.
+      </li>
+      <li><tt>-Wno-psabi</tt>, only where the PowerPC note would appear.
+      </li>
+      <li>s390x <tt>VGFMAFLAG</tt> in configure.
+      </li>
+      <li>Win32 Makefile.msc builds for ARM64.
+      </li>
+      <li>minigzip's mmap code uses POSIX types.
+      </li>
+    </ul>
+  </li>
+  <li><b>CMake:</b>
+    <ul>
+      <li>Package components, with <tt>_FOUND</tt> variables.
+      </li>
+      <li>Installation and export of zlib1.dll and zlibwapi.dll.
+      </li>
+      <li>Contribs build standalone, with zlib's defaults.
+      </li>
+      <li>Tests consolidated, and tests on Windows.
+      </li>
+    </ul>
+  </li>
+  <li><b>minizip:</b>
+    <ul>
+      <li>The traditional encryption header uses a PCG generator instead of <tt>rand()</tt>.
+      </li>
+      <li>Fewer compiler warnings.
+      </li>
+    </ul>
+  </li>
+  <li><b>Documentation:</b>
+    <ul>
+      <li>Clarified that undocumented functions are not part of the API.
+      </li>
+      <li><tt>inflateGetHeader()</tt> header reuse.
+      </li>
+      <li><tt>deflateBound()</tt> and <tt>deflateSetDictionary()</tt> ordering.
+      </li>
+      <li>The application's responsibilities in unzip.h.
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<h3>Known issues</h3>
+
+<ul>
+  <li>contrib/iostream2 is unsafe on untrusted input (reported by Trail of Bits). When reading a string, it uses the length stored in the compressed data without checking it, so a crafted file can write past the end of the destination buffer. Use contrib/iostream3 instead.
+  </li>
+</ul>
+
+<!-- <FONT COLOR="#cc0000"> -->
+Version 1.3.2 had these key updates from 1.3.1:
+<ul>
+<li>Address findings of the
+    <a href="https://7asecurity.com/blog/2026/02/zlib-7asecurity-audit/">
+    7ASecurity audit</a> of zlib.
+	<ul>
+	<li>Check for negative lengths in crc32_combine functions.
+	<li>Copy only the initialized window contents in inflateCopy.
+	<li>Prevent the use of insecure functions without an explicit request.
+	<li>Add compressBound_z and deflateBound_z functions for large values.
+	<li>Use atomics to build inflate fixed tables once.
+	<li>Add --undefined option to ./configure for UBSan checker.
+	<li>Copy only the initialized deflate state in deflateCopy.
+	<li>Zero inflate state on allocation.
+	<li>Add compress_z and uncompress_z functions.
+	</ul>
+<li>Complete rewrite of cmake support.
+<li>Remove untgz from contrib.
+<li>Vectorize the CRC-32 calculation on the s390x.
+<li>Remove vstudio projects in lieu of cmake-generated projects.
+<li>Add zipAlreadyThere() to minizip zip.c to help avoid duplicates.
+<li>Add deflateUsed() function to get the used bits in the last byte.
+<li>Fix bug in inflatePrime() for 16-bit ints.
+<li>Add a "G" option to force gzip, disabling transparency in gzread().
+<li>Return all available uncompressed data on error in gzread.c.
+<li>Support non-blocking devices in the gz* routines.
+</ul>
+<p>
+You can also look at the <a href="ChangeLog.txt">Change Log</a> or the
+<a href="https://github.com/madler/zlib/commits/master">commit history</a>.
+<P>
+
+<HR>
+
+<P>
+<DL>
+    <DD>
+    Canonical URL:
+    <A HREF="https://zlib.net/"><b>https://zlib.net/</b></A> (US)
+    </DD>
+</DL>
+
+<P>
+<HR>
+
+<P>
+<IMG WIDTH=159 HEIGHT=183 ALIGN="right" SRC="images/zlib_ddj.png" 
+ ALT="[DDJ's zlib image]">
+
+<B>zlib</B> is designed to be a <A HREF="zlib_license.html">free</A>,
+general-purpose, legally unencumbered -- that is, not covered by any patents
+-- lossless data-compression library for use on virtually any computer hardware
+and operating system.  The zlib data format is itself portable across
+platforms.  Unlike the LZW compression method used in Unix <I>compress</I>(1)
+and in the GIF image format, the compression method currently used in zlib
+essentially never expands the data.  (LZW can double or triple the file size in
+extreme cases.)  zlib's memory footprint is also independent of the input data
+and can be reduced, if necessary, at some cost in compression.  A more precise,
+technical discussion of both points is available on <A HREF="zlib_tech.html">
+another page</A>.
+
+<P>
+<B>zlib</B> was written by
+<!-- was "http://www.teaser.fr/~jlgailly/" -->
+<A HREF="http://gailly.net/">Jean-loup Gailly</A> (compression) and
+<A HREF="http://en.wikipedia.org/wiki/Mark_Adler">Mark Adler</A>
+(decompression).  Jean-loup is also the primary author of
+<A HREF="http://www.gzip.org/"><I>gzip</I></A>(1), the author of the <A HREF=
+"http://www.faqs.org/faqs/compression-faq/">comp.compression FAQ list</A> and
+the former maintainer of <A HREF="http://www.info-zip.org/pub/infozip/">
+Info-ZIP</A>'s <A HREF="http://www.info-zip.org/pub/infozip/Zip.html">Zip</A>;
+Mark is also the author of gzip's and
+<A HREF="http://www.info-zip.org/pub/infozip/UnZip.html">UnZip</A>'s main
+decompression routines and was the original author of Zip.  Not surprisingly,
+the compression algorithm used in zlib is essentially the same as that in
+gzip and Zip, namely, the `deflate' method that originated in
+<A HREF="http://www.pkware.com/">PKWARE</A>'s PKZIP 2.x.
+
+<P>
+Mark can be reached via e-mail at
+<img src="zlib-email.png" align="bottom" alt="zlib email address">.
+Please read the <a href="zlib_faq.html"><b>FAQ</b></a> and
+the <a href="manual.html"><b>manual</b></a> before asking for help.
+Nearly all of the questions we get already have an
+answer in the <i>zlib</i> documentation. Questions on the usage of zlib are
+best answered on <a href="https://stackoverflow.com">Stack Overflow</a>.
+zlib development contributions and issues are best addressed on
+<a href="https://github.com/madler/zlib">zlib's GitHub repository</a>.
+
+<P>
+The deflate and zlib specifications both achieved official Internet RFC status in May 1996,
+and zlib itself was adopted in version 1.1 of the Java Development Kit (JDK), both as a
+<A HREF=
+"https://docs.oracle.com/javase/8/docs/api/java/util/zip/package-summary.html">
+raw class</A> and as a component of the <A HREF=
+"https://docs.oracle.com/javase/8/docs/technotes/guides/jar/jarGuide.html">JAR archive
+format</A>.
+
+<P>
+The lovely zlib-vise image above was provided courtesy of Bruce Gardner, art
+director of <A HREF="http://www.ddj.com/">Dr. Dobb's Journal</A>.  It
+appears in Mark Nelson's article in the January 1997 issue (see below).
+
+<P>
+<HR>
+
+<P>
+The current release is publicly available here:
+
+<P>
+<DL>
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <B>zlib</B> source code, version 1.4, tar.gz format (1472K,
+    SHA-256 hash <tt>02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584</tt>):
+
+    <P>
+    <DL>
+        <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="zlib-1.4.tar.gz"
+        >US (zlib.net)</A> (<a href="zlib-1.4.tar.gz.asc">GPG signature</a>)
+        </DD>
+		
+        <!-- <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="http://prdownloads.sourceforge.net/libpng/zlib-1.3.tar.gz?download"
+        >Pick a mirror (prdownloads.sourceforge.net)</A>
+        </DD> -->
+    </DL>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <B>zlib</B> source code, version 1.4, tar.xz format (1289K,
+    SHA-256 hash <tt>4f11c512053d7bab8d9e9b89bde3575add3e4c50a383b42ef6cb837035fc5a7c</tt>):
+
+    <P>
+    <DL>
+        <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="zlib-1.4.tar.xz"
+        >US (zlib.net)</A> (<a href="zlib-1.4.tar.xz.asc">GPG signature</a>)
+        </DD>
+
+        <!-- <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="http://prdownloads.sourceforge.net/libpng/zlib-1.3.tar.xz?download"
+        >Pick a mirror (prdownloads.sourceforge.net)</A>
+        </DD> -->
+    </DL>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <B>zlib</B> source code, version 1.4, zipfile format (1585K,
+    SHA-256 hash <tt>38bc7ed1c8ac3c870a159623deacf74a46c393ae1ad23f1dca1ed8e272deb058</tt>):
+
+    <P>
+    <DL>
+        <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="zlib14.zip"
+        >US (zlib.net)</A> (<a href="zlib14.zip.asc">GPG signature</a>)
+        </DD>
+
+        <!-- <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="http://prdownloads.sourceforge.net/libpng/zlib13.zip?download"
+        >Pick a mirror (prdownloads.sourceforge.net)</A>
+        </DD> -->
+    </DL>
+    </DD>
+
+
+<!--
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <B>zlib</B> compiled DLL, version 1.2.11, zipfile format (xxK,
+    SHA256 checksum ):
+    <P>
+    <DL>
+        <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="http://zlib.net/zlib1211-dll.zip"
+        >US (zlib.net)</A>
+        </DD>
+
+        <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="http://prdownloads.sourceforge.net/libpng/zlib1211-dll.zip?download"
+        >Pick a mirror (prdownloads.sourceforge.net)</A>
+        </DD>
+    </DL>
+    </DD>
+-->
+
+</DL>
+
+<P>
+
+Permalink for the most recent release:
+
+<P>
+<DL>
+    <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+        <A HREF="current/zlib.tar.gz"
+        >https://zlib.net/current/zlib.tar.gz</A>
+    </DD>
+</DL>
+
+Note that zlib is an integral part of 
+<A HREF="http://www.libpng.org/pub/png/pngcode.html">libpng</A> and
+has been tested extensively as part of many
+<A HREF="http://www.libpng.org/pub/png/pngapps.html">PNG-supporting
+applications</A>.
+
+<P>
+<HR>
+
+<P>
+<H3>zlib Information</H3>
+
+<DL>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="zlib_faq.html"><b>zlib Frequently Asked Questions</b></A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="http://zlib.net/mailman/listinfo/zlib-announce_madler.net">
+       Zlib-announce mailing list</A>
+        <DL>
+            <DD>
+	    New versions of zlib are announced on this list.
+            </DD>
+        </DL>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="http://zlib.net/mailman/listinfo/zlib-devel_madler.net">
+       Zlib-devel mailing list</A>
+        <DL>
+            <DD>
+	    Please do not send questions or comments about zlib to
+	    this mailing list. Send those directly to the authors at
+		<img src="zlib-email.png" alt="zlib email address">
+	    after checking the <a
+	    href="zlib_faq.html">FAQ</a> and
+	    the <a
+	    href="manual.html">manual</a>, of course.  The zlib-devel list is for the development of
+	    zlib&mdash;members are contributors to and testers of new versions of zlib.
+            </DD>
+        </DL>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="manual.html">zlib Manual</A>
+    <!-- HTML'd by Francis S. Lin, b7506051 &#64; csie.ntu.edu.tw -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="zlib_how.html">zlib Usage Example</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="zlib_tech.html">zlib Technical Details</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    zlib-related specifications:
+    <ul>
+    <li><a href="http://tools.ietf.org/html/rfc1950">RFC 1950 ZLIB Compressed Data Format Specification version 3.3</a>
+    <li><a href="http://tools.ietf.org/html/rfc1951">RFC 1951 DEFLATE Compressed Data Format Specification version 1.3</a>
+    <li><a href="http://tools.ietf.org/html/rfc1952">RFC 1952 GZIP file format specification version 4.3</a>
+    </ul>
+    </DD>
+
+    <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+        <A HREF="https://github.com/madler/infgen/">Deflate stream disassembler.</A>
+        <tt>infgen.c</tt> produces a readable description of a gzip, zlib, or
+        raw deflate stream.
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="feldspar.html">zlib's Deflate Algorithm</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="http://www.bolet.org/~pornin/deflate-flush.html">zlib's deflate flush modes</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="zlib_license.html">zlib License</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="fossils">All released versions of zlib</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+    <A HREF="https://github.com/madler/zlib">zlib on github</A>
+    </DD>
+</DL>
+
+<H3>CRC (Cyclic Redundancy Check) Bonus Information</H3>
+
+<DL>
+
+    <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * ">
+        <A HREF="crc_v3.txt">Ross Williams' classic "A Painless Guide to CRC Error Detection Algorithms"</A>
+    </DD>
+
+    <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * "> <A
+        HREF="https://github.com/madler/crcany">Code to generate any CRC, with a list of CRC
+        descriptions.</A> <tt>crcany.c</tt> can take a description of a CRC and
+        compute that CRC efficiently.  It includes bit-wise, table-driven
+        byte-wise, and table-driven word-wise CRC algorithms.
+    </DD>
+
+    <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * "> <A
+        HREF="https://github.com/madler/spoof">Code to modify a message so that it generates the
+        desired CRC.</A> <tt>spoof.c</tt> takes an abbreviated description of
+        the CRC, the exclusive-or of the current CRC of the message and the
+        desired CRC, the length of the message, and a list of bit locations in
+        a message, and tells you which of those bits should be inverted in the
+        message to get the desired CRC.  Note that it does not need the message
+        itself, due to the linearity property of CRCs.
+    </DD>
+
+</DL>
+
+<H3>ZIP File Processing Bonus Software</H3>
+
+<DL>
+
+    <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * "> <A
+        HREF="https://github.com/madler/sunzip">Code to read a zip file as a stream and extract
+        its contents.</A>  <tt>sunzip.c</tt> will read a zip file from stdin
+        and extract the files therein that use compression methods 0, 8, 9, or
+        12 (stored, deflate, deflate64, or bzip2).  It accepts Zip64 input.
+    </DD>
+
+    <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_red.png" ALT=" * "> <A
+        HREF="zipknit17.tar.gz">Code to merge multiple zip files into a single
+        zip file.</A> <tt>zipknit.c</tt> accepts Zip64 input files, and will
+        create Zip64 output if the combined size of the merged zip file
+        warrants it. All compression formats are permitted, since no
+        decompression or recompression is performed.  Encrypted entries are
+        permitted, and pass through unscathed.
+    </DD>
+
+</DL>
+
+<P>
+<HR>
+
+<H3>Related External Links</H3>
+
+<DL>
+<!--
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_orange2.png" ALT=" * ">
+    <A HREF="contrib/index.html">unofficial (contributed) patches and binaries</A>
+    (not tested by zlib team)
+    </DD>
+-->
+
+<!--
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_orange2.png" ALT=" * ">
+    <A HREF="contrib/zlib113-masm6.1-match.asm">match.asm for i686 and
+    MASM 6.x</A> (port of <TT>contrib/asm686/match.S</TT>)
+     - - by Dan Higdon, hdan &#64; kinesoft.com, and Chuck Walbourn,
+         chuckw &#64; kinesoft.com; match.S by Brian Raiter - -
+    </DD>
+ -->
+
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    zlib for Linux, both <A HREF=
+    "http://rpmfind.net/linux/rpm2html/search.php?query=zlib">shared</A> and
+    <A HREF="http://rpmfind.net/linux/rpm2html/search.php?query=zlib-devel"
+    >static plus headers</A> (RPM format, many
+    architectures)
+    <!-- i386, SPARC, Alpha, PPC, MIPS, m68k, [CygWin32] -->
+    <!-- was "http://rufus.w3.org/linux/RPM/zlib.html"
+         and "http://rufus.w3.org/linux/RPM/zlib-devel.html" -->
+    <!-- UPDATED 20010421 -->
+    </DD>
+
+    <!-- out of date since using 1.2.3
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://hpux.connect.org.uk/hppd/hpux/Misc/zlib-1.2.3/">zlib for
+    HP-UX 10.20 and 11.00</A> (shared library and headers)
+        <DL>
+            <DD>
+            (alternatively here:  <A HREF="ftp://ftp.thewrittenword.com/packages/by-architecture/hppa1.1-hp-hpux10.20/zlib-1.2.3"
+            >HP-UX 10.20</A> and <A HREF="ftp://ftp.thewrittenword.com/packages/by-architecture/hppa1.1-hp-hpux11.00/zlib-1.2.3"
+            >HP-UX 11.00</A>)
+            </DD>
+        </DL>
+    </DD>
+    -->
+
+    <!-- really out of date since using 1.1.4
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://freeware.sgi.com/Installable/libz-1.1.4.html">zlib
+    for SGI Irix 6.x</A> (shared library and headers)
+        <DL>
+            <DD>
+            (alternatively <A HREF="ftp://ftp.thewrittenword.com/packages/free/by-architecture/mips-sgi-irix6.2/zlib-1.1.3/"
+            >Irix 6.2</A> and <A HREF="ftp://ftp.thewrittenword.com/packages/free/by-architecture/mips-sgi-irix6.5/zlib-1.1.3/"
+            >Irix 6.5</A> binaries)
+            </DD>
+        </DL>
+    </DD>
+    -->
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <a href="http://www.ibiblio.org/pub/packages/solaris/sparc/">
+    zlib for Solaris</a> (alternate)
+    </DD>
+
+    <!--
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="ftp://ftp.thewrittenword.com/packages/by-architecture/alpha-dec-osf4.0d/zlib-1.1.4/"
+    >zlib for Digital Unix 4.0</A>
+    </DD>
+    -->
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+     zlib for macOS (Mac OS X): zlib is already included as part of macOS
+    <!-- maintained by Chris Pepper, pepper &#64; mail.reppep.com -->
+    <!-- was "http://port.mosxsw.com/zlib/" -->
+    <!-- beta/etc info from Oliver Eikemeier, eikemeier &#64; secude.com, 20001120 -->
+    <!-- UPDATED 20001121 -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://palmzlib.sourceforge.net/">zlib for Palm Pilot</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.kallisys.com/newton/zlib/">zlib for Newton OS</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.tenik.co.jp/~adachi/wince/">zlib for Windows CE</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.winimage.com/zLibDll/">zlib for Windows
+    9x/NT/2000/XP/2003</A> (DLL version, plus related utilities)
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://gnuwin32.sourceforge.net/packages/zlib.htm">
+    zlib for Windows 9x/NT</A> (DLL and static version)
+    </DD>
+    
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.codeplex.com/DotNetZip">
+    DotNetZip</A> zip file manipulation for .NET, and more (including replacements for the
+    buggy Microsoft GZipStream and DeflateStream classes)
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.componentace.com/zlib_.NET.htm">
+    zlib for .NET in C#</A>
+    </DD>
+    <!-- link provided by kevin &#64; componentace.com -->
+
+    <DD>
+        <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+            <A HREF="http://zlibnet.codeplex.com/">
+                zlib DLL wrapper for .NET in C#</A>
+            </DD>
+    <!-- link provided by Gunnar Dalsnes, hardon &#64; online.no -->
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://xceed.com/Zip_Net_Intro.html?SrcUrl=zlib.net">
+    Zip for .NET</A>
+    </DD>
+    <!-- link provided by KosmatosO &#64; xceed.com -->
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    Mark Nelson's <A HREF="nelson/">ZlibTool article</A> (January 1997)
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.cs.unc.edu/Research/compgeom/gzstream/">
+    zlib C++ wrapper</a> for the <code>gz*</code> functions.
+    <!-- maintained by Lutz Kettner kettner &#64; cs.unc.edu -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.boost.org/libs/iostreams/doc/home.html">
+    C++ zlib and gzip filters</a> in an iostream framework.
+    <!-- maintained by Jonathan Turkanis turkanis &#64; kangaroologic.com -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="https://marknelson.us/posts/1997/01/01/zlib-engine.html">zlib
+    32-bit OCX</A>
+    (C++ source and binaries for use with Visual Basic&nbsp;4.x or
+    Delphi&nbsp;2.0)
+        <DL>
+            <DD>
+            (unsupported <A HREF="ZlibOCX2.dll"
+            >VB5 binary</A> also available)
+            </DD>
+        </DL>
+    <!-- written by Mark Nelson markn &#64; ieee.org -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.base2ti.com/zlib.htm"
+     >zlib Delphi 5 interface</A>
+        <DL>
+            <DD>
+            (includes compiled object files and corresponding C++ Builder 5
+            project files)
+            </DD>
+        </DL>
+    <!-- maintained by Brent Sherwood brent.sherwood &#64; base2ti.com -->
+    <!-- also in contrib/zlib113-delphi5.zip on zlib home site -->
+    <!-- was "http://www.base2ti.com/downloads/delphi-objects.shtm" -->
+    <!-- NEW 20000614 -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.cpan.org/modules/by-module/Compress/"
+     >zlib Perl interface</A> (source code; look for Compress-Zlib*.tar.gz)
+    <!-- maintained by Paul Marquess pmarquess  &#64; bfsec.bt.co.uk" -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://docs.python.org/library/zlib.html">zlib Python
+     interface</A> (online manual; part of the standard library as of
+     Python&nbsp;1.5)
+    <!-- info from Jeremy Hylton, jeremy &#64; cnri.reston.va.us -->
+    <!-- was ftp://ftp.python.org/pub/python/contrib/Encoding/ ,
+     maintained by Andrew M. Kuchling amk &#64; magnet.com -->
+    </DD>
+
+    <!--
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.westend.com/~kupries/doc/trf/">zlib Tcl
+     interface</A> (online manual; see the <A HREF=
+     "http://www.westend.com/~kupries/doc/trf/trf_where.html">Download</A> link)
+     maintained by Andreas Kupries a.kupries &#64; westend.com
+    </DD>
+     -->
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://mkextensions.sourceforge.net/">zlib Tcl
+     interface</A> mkZiplib
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://hackage.haskell.org/package/zlib/">zlib Haskell
+     interface</A>
+    <!-- Henk-Jan van Tuyl <hjgtuyl &#64; chello.nl> -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * "> <A HREF=
+  "https://docs.oracle.com/javase/8/docs/api/java/util/zip/package-summary.html"
+     >zlib Java interface</A> (see also <A HREF=
+     "https://docs.oracle.com/javase/8/docs/technotes/guides/jar/jarGuide.html">JAR format</A>)
+    <!-- maintained by David A. Connelly dac &#64; eng.sun.com -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.jcraft.com/jzlib/">zlib reimplementation in pure
+     Java</A>
+<!-- IMG WIDTH=36 HEIGHT=13 SRC="images/new-red.png" ALT="[New!]" ALIGN="bottom" -->
+        <DL>
+            <DD>
+            (not tested by us, but looks like a good alternative to
+            java.util.zip)
+            </DD>
+        </DL>
+    <!-- maintained by Atsuhiko Yamanaka/JCraft ymnk &#64; jcraft.com -->
+    </DD>
+
+    <!-- <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="https://marknelson.us/">Mark Nelson</A>'s
+    <A HREF="https://marknelson.us/posts/1997/12/01/cup-of-zip.html"
+    >JavaZip article</A> (with source code) (December 1997)
+    </DD>
+    -->
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://code.google.com/p/jzran">Random access for gzip archives, for Java</A>
+    <!-- Eugene Kirpichov < ekirpichov &#64; gmail.com> -->
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.winimage.com/">Gilles Vollant</A>'s zlib-based
+    <A HREF="http://www.winimage.com/zLibDll/unzip.html">mini-zip and
+    mini-unzip</A>
+    <!-- "info &#64; winimage.com" -->
+        <DL>
+            <DD>
+            (see also Info-ZIP's <A HREF=
+            "http://www.info-zip.org/pub/infozip/UnZip.html">UnZip</A>,
+            which optionally can be compiled with zlib)
+            </DD>
+        </DL>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.eskimo.com/~scottlu/">Scott Ludwig</A>'s zlib-based
+    <A HREF="http://www.eskimo.com/~scottlu/win/"
+    >CExe executable compressor</A> for Win32
+    </DD>
+
+<!-- missing in action ...
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_yellow.png" ALT=" * ">
+    <A HREF="http://www.uni-karlsruhe.de/~unk6/">Gilbert Baumann</A>'s <A HREF=
+    "http://www.uni-karlsruhe.de/~unk6/closure/">inflate implementation in
+    Common Lisp</A>
+        <DL>
+            <DD>
+            (file <TT>src/net/deflate.lisp</TT> in Closure source archive)
+            </DD>
+        </DL>
+    </DD>
+-->
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+    <A HREF="http://optipng.sourceforge.net/pngtech/"
+    >zlib technical issues, including spec errors</A>
+    <!-- NEW 20010420 -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+    <A HREF="https://www.hanshq.net/zip.html"
+    >Zip Files: History, Explanation and Implementation</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+    <A HREF="http://oku.edu.mie-u.ac.jp/~okumura/compression/zlib.html"
+    >zlib information in Japanese</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+    <A HREF="http://zlib.net.ru/"
+    >zlib information in Russian</A>
+    <!-- by Mykola Onyshchuk, onyshchuk &#64; gmail.com -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_green.png" ALT=" * ">
+    <A HREF="https://books.google.com/books/about/Real_World_Scanning_and_Halftones.html?id=Yr01lLfnQ54C"><I>Real World Scanning and Halftones</I></A>
+    (second edition includes a section on zlib)
+    <!-- from Glenn Fleishman, glenn&#64;popco.com; also:
+     "(Adobe uses zlib in their ZIP implementation in Acrobat 3.0)" -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    Markus Oberhumer's
+    <A HREF="http://www.oberhumer.com/opensource/lzo/"
+    >LZO `real-time' data compression library</A>
+        <DL>
+            <DD>
+            (not tested by us, but looks like a good alternative if you need
+            more speed and less compression)
+            </DD>
+        </DL>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://code.google.com/p/lz4/"
+    >lz4, a very fast compression algorithm</A>
+        <DL>
+            <DD>
+            (not tested by us, but looks like an even better alternative if you need
+            more speed and less compression)
+            </DD>
+        </DL>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="https://github.com/facebook/zstd"
+    >Zstandard, a better compression algorithm</A>
+        <DL>
+            <DD>
+            (not tested by us, but appears to be a better alternative to zlib
+             in both dimensions of compression and speed, as well as
+             decompression speed)
+            </DD>
+        </DL>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://sources.redhat.com/bzip2/"
+    >libbzip2</A>
+        <DL>
+            <DD>
+            (not tested by us, but looks like a good alternative if you need
+            more compression and less speed)
+            <!-- uses much more memory, too -->
+            </DD>
+        </DL>
+    <!-- NEW 20010131 -->
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://www.ietf.org/rfc/rfc1979.txt">PPP Deflate Protocol</A>
+    (RFC 1979)
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://www.info-zip.org/pub/infozip/">Info-ZIP Home Page</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://www.libpng.org/pub/png/">Portable Network Graphics (PNG)
+    Home Page</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://www.gzip.org/"><I>gzip</I> Home Page</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://zlib.net/pigz/"><I>pigz</I> (parallel gzip) Home Page</A>
+    </DD>
+
+<!-- gone
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://www.internz.com/compression-pointers.html">Compression
+    Pointers</A>
+    </DD>
+-->
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://datacompression.info">DataCompression.info</A>
+    </DD>
+
+    <DD>
+    <IMG WIDTH=10 HEIGHT=10 SRC="images/li_blue.png" ALT=" * ">
+    <A HREF="http://www.faqs.org/faqs/compression-faq/"
+    >comp.compression Frequently Asked Questions list</A>
+    </DD>
+
+    <!-- http://www.appwatch.com/Linux/App/73/data.html -->
+
+</DL>
+
+<P>
+<HR>
+<I>Send comments or questions about <B>zlib</B> to the authors at
+<img src="zlib-email.png" alt="zlib email address">&nbsp;
+after checking the <a href="zlib_faq.html"><b>FAQ</b></a> and the
+<a href="manual.html"><b>manual</b></a>.
+<BR>
+Please report broken links to
+<img src="madler-email.png" alt="Mark's email address">
+(<a href="https://madler.net/madler/pgp.html">PGP key</a>).</I>
+<p>
+<I>This page last updated <B>Nov 9<sup>th</sup>, 2026</B>.</I>
+<HR>
+
+<TABLE WIDTH="100%" BORDER=0 CELLPADDING=0>
+  <TR>
+    <TD ALIGN="left">
+      <FONT SIZE="-1">
+      Web page copyright &#169; 1996-2026
+      Greg Roelofs,
+      <A HREF="http://gailly.net">Jean-loup Gailly</A> and
+      <A HREF="http://en.wikipedia.org/wiki/Mark_Adler">Mark Adler</A>.<BR>
+      zlib software copyright &#169; 1995-2026
+      <A HREF="http://gailly.net/">Jean-loup Gailly</A> and
+      <A HREF="http://en.wikipedia.org/wiki/Mark_Adler">Mark Adler</A>.
+      </FONT>
+    </TD>
+    <TD ALIGN="right" VALIGN="top">
+      <FONT SIZE="-1">
+      <i>zlib.org</i> domain name donated by Andrew Green.
+      </FONT>
+    </TD>
+  </TR>
+</TABLE>
+
+</BODY>
+</HTML>

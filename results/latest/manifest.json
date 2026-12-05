@@ -1,0 +1,24 @@
+{
+  "version": "current-results-20261205",
+  "files": {
+    "comparison.csv": "28598a8c052466156c827788856f3de275ca6e1d1b1657aca1b024774cc2d779",
+    "comparison.json": "ea1267a494cf8a1864820d1b33b8a6212acc411cd21ad1c3441979045c784390",
+    "cost_summary.json": "d4117a59cf8e825f150dec8eb416f9e79e9871b0946a5090c861f3386e30020c",
+    "FINAL_REPORT.md": "9753a3e4beb68ab40737895073a1aae6b03fe7439d1fd8a51b755206102f7a60",
+    "grpo_training_receipt.json": "becee32b2b9a7903cd0e373a77a8aeabd72fd4bdcd0d37c2aea5b7888a1db4e6",
+    "index.html": "2f1f9c7a3f895ae006dac6cdfb95a9b4a21c447638097753d020235af33214be",
+    "opd_efficiency_loss.jsonl": "174a3bce45885bdcb74e5e8ae01e44235f98f9445643cc2b8c0f4266b6f9d895",
+    "OPD_EFFICIENCY_REPORT.md": "339887e5d1e24ae96c35f25be6feabfdfee43b5646c456b96c6e5f6292efcced",
+    "opd_efficiency_results.json": "1c0ad1b172f74d1e995905ec711cad4a8511f7155e7ce45ee3e3bb28a49f10a3",
+    "opd_training_receipt.json": "74fa9582da263c1d419cab618af9566280d478529dca54c03feed4eca2bb290a",
+    "quality_components.json": "b6faa04fc41a85a25e34f0c5ee9481435661bdfda903b5a6620de5c985effa92",
+    "quality_score_definition.json": "8989840e34767afec0776ac7958839b244d63e20f2cfd6ccb01bc7b6ea7dddeb",
+    "sft_training_receipt.json": "8c23d24acb925f898cb3d074509bf5bafc5b8e07d118d4e07473bc47da86fbbf",
+    "episodes/base.jsonl": "64f6f1ed08de186f625ceeadfe0f349785aa454ba35ad70fa71bc9e6347ffd55",
+    "episodes/grpo.jsonl": "687e10783849761bb025b63c7674394a295d0468ae0d9db72b8c41492fe2e49b",
+    "episodes/opd.jsonl": "e473e958ab4c34010d1cf2fa955f36f7e74a23d007573ea5872fe5a30171b205",
+    "episodes/sft.jsonl": "60d2b0be6fbb96c339117c7287bcc15032e535ddf86b68c2c46183681270b1d1"
+  },
+  "api_calls": 0,
+  "note": "Original evaluation data retained; model display name OPD; development silver, not human accuracy"
+}

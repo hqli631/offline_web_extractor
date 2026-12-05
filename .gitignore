@@ -5,3 +5,14 @@ __pycache__/
 .env
 .env.*
 env.local
+outputs/
+*.safetensors
+*.pt
+*.bin
+*.tar.gz
+*.part[0-9]
+.pytest_cache/
+html/
+model/
+run[0-9]*/
+experiment[0-9]*/

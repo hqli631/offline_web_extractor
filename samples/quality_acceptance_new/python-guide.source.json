@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://docs.python-guide.org/scenarios/scrape/",
+  "final_url": "https://docs.python-guide.org/scenarios/scrape/",
+  "http_status": 200,
+  "charset": "utf-8",
+  "bytes": 17645,
+  "sha256": "dacbb3fa75e718e34d467a4eb3d235f9ccd162927068d5d4a76730c921351eb5",
+  "fetched_at": "2026-11-26T13:20:44.077947+00:00"
+}

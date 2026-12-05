@@ -1,0 +1,46 @@
+"""Export compact, offline-verifiable current results; no network/GPU calls."""
+import json,shutil,hashlib
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'results/latest'
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+    OUT.mkdir(parents=True,exist_ok=True)
+    v11=ROOT/'outputs/realweb_training.v11';v12=ROOT/'outputs/realweb_training.v12.run'
+    if not v11.exists():
+        verify();return
+    for n in ('comparison.csv','comparison.json','quality_components.json','quality_score_definition.json','FINAL_REPORT.md','index.html'):
+        shutil.copy2(v11/n,OUT/n)
+    # No links into local-only outputs on the published page.
+    page=(OUT/'index.html').read_text(encoding='utf8');page=page.replace(' · <a href="full_experiment_archive/index.html">完整实验与失败记录</a>','')
+    (OUT/'index.html').write_text(page,encoding='utf8')
+    shutil.copy2(v12/'FINAL_REPORT.md',OUT/'OPD_EFFICIENCY_REPORT.md')
+    sources={
+        'base.jsonl':ROOT/'outputs/realweb_training.v10/downloaded/run10/development-base.jsonl',
+        'sft.jsonl':ROOT/'outputs/realweb_training.v10/downloaded/run10/development-SFT.jsonl',
+        'grpo.jsonl':ROOT/'outputs/realweb_training.v10/downloaded/run10/development-GRPO.jsonl',
+        'opd.jsonl':v11/'downloaded/run11/development-OPD-original-newtools.jsonl'}
+    (OUT/'episodes').mkdir(exist_ok=True)
+    for n,p in sources.items():shutil.copy2(p,OUT/'episodes'/n)
+    for name,path in {
+        'sft_training_receipt.json':'realweb_training.v9.run/downloaded/run9/sft/receipt.json',
+        'opd_training_receipt.json':'realweb_training.v9.run/downloaded/run9/opd/round-3/receipt.json',
+        'grpo_training_receipt.json':'realweb_training.v10/downloaded/run10/grpo/receipt.json',
+        'opd_efficiency_results.json':'realweb_training.v12.run/downloaded/run12/results.json',
+        'cost_summary.json':'realweb_training.v9.run/cost_summary.json',
+        'opd_efficiency_loss.jsonl':'realweb_training.v12.run/downloaded/run12/loss.jsonl'}.items():shutil.copy2(ROOT/'outputs'/path,OUT/name)
+    files={p.relative_to(OUT).as_posix():sha(p) for p in OUT.rglob('*') if p.is_file() and p.name!='manifest.json'}
+    (OUT/'manifest.json').write_text(json.dumps(dict(version='current-results-20261205',files=files,api_calls=0,
+        note='Original evaluation data retained; model display name OPD; development silver, not human accuracy'),indent=2),encoding='utf8')
+    verify()
+def verify():
+    manifest=json.loads((OUT/'manifest.json').read_bytes())
+    for n,h in manifest['files'].items():assert sha(OUT/n)==h,n
+    scores=json.loads((OUT/'comparison.json').read_bytes());assert scores[-1]['model']=='OPD'
+    for model,name in zip(scores,('base','sft','grpo','opd')):
+        rows=[json.loads(x) for x in (OUT/'episodes'/f'{name}.jsonl').read_text(encoding='utf8').splitlines()]
+        assert len(rows)==23 and sum(r['quality']['page_count'] for r in rows)==527
+        mean=sum(r['quality']['page_mean_score100'] for r in rows)/23
+        p10=sum(r['quality']['p10_score100'] for r in rows)/23
+        assert abs(.8*mean+.2*p10-model['quality_score'])<1e-8
+    print('CURRENT_RESULTS_VERIFIED',len(manifest['files']))
+if __name__=='__main__':main()

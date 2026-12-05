@@ -1,0 +1,49 @@
+{
+  "config_sha256": "867625999c26bdcf8732c3f032b26f4f085ac57c6786b76ef9b2c4cdf432c542",
+  "failed": 2,
+  "holdout_processed": false,
+  "model_calls": 0,
+  "saved": 1,
+  "sources": [
+    {
+      "attempts": 1,
+      "bytes": 12906,
+      "content_type": "text/html",
+      "decoded_with": "utf-8-sig strict",
+      "error_type": null,
+      "fetched_at": "2026-11-26T02:01:41.826642+00:00",
+      "final_url": "https://curl.se/docs/sslcerts.html",
+      "gold_status": "unannotated",
+      "host_seen_in_source_sidecars": false,
+      "http_status": 200,
+      "id": "curl-certificates",
+      "page_title": "curl - SSL CA Certificates",
+      "sha256": "30429de11e85e5bc3814837dc8657fc3d5941929ca6ccbe3687bdef7674c5be0",
+      "source": "curl-certificates.html",
+      "source_kind": "real",
+      "split": "validation",
+      "status": "saved",
+      "stratum": "documentation",
+      "template_family": "curl-docs",
+      "url": "https://curl.se/docs/sslcerts.html"
+    },
+    {
+      "attempts": 1,
+      "error_type": "URLError",
+      "id": "perl-about",
+      "status": "failed",
+      "stratum": "help",
+      "template_family": "perl-site",
+      "url": "https://www.perl.org/about.html"
+    },
+    {
+      "attempts": 1,
+      "error_type": "UnicodeDecodeError",
+      "id": "lua-news",
+      "status": "failed",
+      "stratum": "news",
+      "template_family": "lua-site",
+      "url": "https://www.lua.org/news.html"
+    }
+  ]
+}

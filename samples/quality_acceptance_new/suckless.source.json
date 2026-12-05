@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://suckless.org/philosophy/",
+  "final_url": "https://suckless.org/philosophy/",
+  "http_status": 200,
+  "charset": "utf8",
+  "bytes": 6130,
+  "sha256": "6162ac1becba91185c194d577fcca60fd3f38e42104584054a548f7e1ae2edfd",
+  "fetched_at": "2026-11-26T13:25:22.937767+00:00"
+}

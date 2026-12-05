@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://jsonlines.org/",
+  "final_url": "https://jsonlines.org/",
+  "http_status": 200,
+  "charset": "utf-8",
+  "bytes": 4877,
+  "sha256": "198e1cfe99bd89e7759da042168c89157de8ad1fccf7042d2bde326dc902a832",
+  "fetched_at": "2026-11-26T13:01:24.059345+00:00"
+}

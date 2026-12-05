@@ -1,0 +1,10 @@
+{
+  "requested_url": "https://tailscale.com/kb/1017/install",
+  "final_url": "https://tailscale.com/docs/how-to/quickstart",
+  "http_status": 200,
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T12:56:10.189451+00:00",
+  "bytes": 256765,
+  "sha256": "ef093ebc33711575658008d1141482df81ee5cb8d1988a077468a9325d0400ad",
+  "split": "unconsumed_candidate"
+}

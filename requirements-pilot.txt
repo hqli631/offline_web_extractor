@@ -1,0 +1,4 @@
+# Isolated tokenizer runtime. No model weights or training dependencies.
+tokenizers==0.22.1
+Jinja2==3.1.6
+MarkupSafe==3.0.3

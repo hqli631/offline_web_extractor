@@ -1,0 +1,10 @@
+{
+  "requested_url": "https://www.rust-lang.org/learn",
+  "final_url": "https://rust-lang.org/learn/",
+  "http_status": 200,
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T12:42:05.643304+00:00",
+  "bytes": 17594,
+  "sha256": "1e616cf429b83439b1c32db1ad6e7907abe2bc20fa998d87318cc1ded6ffcf77",
+  "split": "unassigned"
+}

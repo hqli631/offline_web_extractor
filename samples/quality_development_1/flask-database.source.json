@@ -1,0 +1,10 @@
+{
+  "requested_url": "https://flask.palletsprojects.com/en/stable/tutorial/database/",
+  "final_url": "https://flask.palletsprojects.com/en/stable/tutorial/database/",
+  "sha256": "cb67bd202a73123199a772222c3cbe2ad3d7fefdcc060df2f03b2392ef846772",
+  "bytes": 26175,
+  "source_kind": "real_complete_response",
+  "split": "development",
+  "retrieval": "PowerShell Invoke-WebRequest with TLS verification; status receipt not separately captured",
+  "http_status": null
+}

@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://www.lua.org/news.html",
+  "final_url": "https://www.lua.org/news.html",
+  "http_status": 200,
+  "charset": "utf8",
+  "bytes": 58451,
+  "sha256": "d009a806aa0e5b6d9ae4e4cb47016c346e6891683dc51c0aae0008d0534b59c8",
+  "fetched_at": "2026-11-26T12:58:32.849227+00:00"
+}

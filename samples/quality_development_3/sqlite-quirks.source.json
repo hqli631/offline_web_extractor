@@ -1,0 +1,10 @@
+{
+  "requested_url": "https://www.kernel.org/releases.html",
+  "final_url": "https://www.kernel.org/releases.html",
+  "http_status": 200,
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T12:42:09.724813+00:00",
+  "bytes": 15050,
+  "sha256": "74fbcc9e158fe0ef7be33853d2a6a968c3f3da6900d70feca778b087ca4ec375",
+  "split": "unassigned"
+}

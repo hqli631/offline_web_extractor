@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://www.iana.org/help/example-domains",
+  "final_url": "https://www.iana.org/help/example-domains",
+  "http_status": 200,
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T12:45:51.457038+00:00",
+  "sha256": "3b8669627aee51b99102e51348e1d9c0b17fe949a481f3272b8f350b2a075c5f",
+  "bytes": 6774
+}

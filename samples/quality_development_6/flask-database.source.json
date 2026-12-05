@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://docs.micropython.org/en/latest/pyboard/tutorial/leds.html",
+  "final_url": "https://docs.micropython.org/en/latest/pyboard/tutorial/leds.html",
+  "http_status": 200,
+  "charset": "utf8",
+  "bytes": 26130,
+  "sha256": "d55265b3dfc625725467544642e53653d5961755a0387dd5959ab0776836e9e8",
+  "fetched_at": "2026-11-26T13:06:13.421478+00:00"
+}

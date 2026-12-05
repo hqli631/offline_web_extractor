@@ -1,0 +1,13 @@
+{
+  "requested_url": "https://www.chiark.greenend.org.uk/~sgtatham/putty/download.html",
+  "final_url": "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html",
+  "http_status": 200,
+  "content_type": "text/html",
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T11:17:43.754112+00:00",
+  "sha256": "bb30aa42d69d9e11508455074f5780e277e2607c613cfeaeaac1d8893af2bde5",
+  "bytes": 22778,
+  "family": "help",
+  "split": "development",
+  "source_kind": "real_complete_response"
+}

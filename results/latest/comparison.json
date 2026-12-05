@@ -1,0 +1,58 @@
+[
+  {
+    "model": "Qwen3-8B 基础模型",
+    "quality_score": 87.37552520974826,
+    "original_quality": 87.37552520974826,
+    "mean_steps": 7.565217391304348,
+    "mean_seconds": 6.872699079498568,
+    "qualified_page_coverage": 0.5213954287678295,
+    "severe_rate": 0.13043478260869565,
+    "unsafe_publications": 1,
+    "cluster_mean_page_score": 88.54336046918533,
+    "cluster_mean_p10_score": 82.704184172,
+    "mean_weighted_contribution": 70.83468837534826,
+    "p10_weighted_contribution": 16.5408368344
+  },
+  {
+    "model": "SFT",
+    "quality_score": 87.57176133257919,
+    "original_quality": 87.57176133257919,
+    "mean_steps": 5.6521739130434785,
+    "mean_seconds": 5.030836509135754,
+    "qualified_page_coverage": 0.4947585495789654,
+    "severe_rate": 0.12854442344045366,
+    "unsafe_publications": 1,
+    "cluster_mean_page_score": 88.57026082043939,
+    "cluster_mean_p10_score": 83.57776338113828,
+    "mean_weighted_contribution": 70.85620865635151,
+    "p10_weighted_contribution": 16.715552676227656
+  },
+  {
+    "model": "SFT＋GRPO",
+    "quality_score": 88.15438968741917,
+    "original_quality": 88.15438968741917,
+    "mean_steps": 6.0,
+    "mean_seconds": 5.452232123433572,
+    "qualified_page_coverage": 0.5117717820931432,
+    "severe_rate": 0.13043478260869565,
+    "unsafe_publications": 1,
+    "cluster_mean_page_score": 89.07308271364866,
+    "cluster_mean_p10_score": 84.4796175825011,
+    "mean_weighted_contribution": 71.25846617091894,
+    "p10_weighted_contribution": 16.895923516500222
+  },
+  {
+    "model": "OPD",
+    "quality_score": 92.14133333517763,
+    "original_quality": 92.14133333517763,
+    "mean_steps": 8.521739130434783,
+    "mean_seconds": 7.787189420904843,
+    "qualified_page_coverage": 0.5994157071661798,
+    "severe_rate": 0.10396975425330812,
+    "unsafe_publications": 1,
+    "cluster_mean_page_score": 93.0412624409777,
+    "cluster_mean_p10_score": 88.54161691197726,
+    "mean_weighted_contribution": 74.43300995278217,
+    "p10_weighted_contribution": 17.708323382395452
+  }
+]

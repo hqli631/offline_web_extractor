@@ -1,0 +1,10 @@
+{
+  "requested_url": "https://flask.palletsprojects.com/en/stable/installation/",
+  "final_url": "https://flask.palletsprojects.com/en/stable/installation/",
+  "sha256": "680088d7ed0d4d7ed07e8d5089bebd1348d7ec1d7983451c03b0bfc0f472ad25",
+  "bytes": 12817,
+  "source_kind": "real_complete_response",
+  "split": "development",
+  "retrieval": "PowerShell Invoke-WebRequest with TLS verification; status receipt not separately captured",
+  "http_status": null
+}

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Configuration &#8212; Bottle 0.14-dev documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/bottle.css?v=ad6b7046" />
+    
+    <script src="_static/documentation_options.js?v=de32a5c4"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    
+    <link rel="icon" href="_static/favicon.ico"/>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="SimpleTemplate" href="stpl.html" />
+    <link rel="prev" title="Request Routing" href="routing.html" />
+    <link rel="shortcut icon" type="image/x-icon" href="_static/favicon.ico" />
+    <link rel="image_src" type="image/png" href="_static/logo_reddit.png" />
+    <script type="application/javascript" src="_static/default.js"></script>
+    
+     
+
+  </head><body>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <div></div>
+  
+  <section id="configuration">
+<h1>Configuration<a class="headerlink" href="#configuration" title="Link to this heading">¶</a></h1>
+<p>Bottle applications can store their configuration in <a class="reference internal" href="api.html#bottle.Bottle.config" title="bottle.Bottle.config"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Bottle.config</span></code></a>, a dict-like object and central place for application specific settings. This dictionary controls many aspects of the framework, tells (newer) plugins what to do, and can be used to store your own configuration as well.</p>
+<section id="configuration-basics">
+<h2>Configuration Basics<a class="headerlink" href="#configuration-basics" title="Link to this heading">¶</a></h2>
+<p>The <a class="reference internal" href="api.html#bottle.Bottle.config" title="bottle.Bottle.config"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Bottle.config</span></code></a> object behaves a lot like an ordinary dictionary. All the common dict methods work as expected. Let us start with some examples:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">bottle</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">bottle</span><span class="o">.</span><span class="n">default_app</span><span class="p">()</span>             <span class="c1"># or bottle.Bottle() if you prefer</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="p">[</span><span class="s1">'json.enable'</span><span class="p">]</span> <span class="o">=</span> <span class="kc">False</span>      <span class="c1"># Turns off the automatic json serialization feature</span>
+<span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="p">[</span><span class="s1">'sqlite.db'</span><span class="p">]</span>   <span class="o">=</span> <span class="s1">':memory:'</span> <span class="c1"># Tells the sqlite plugin which db to use</span>
+<span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="p">[</span><span class="s1">'myapp.param'</span><span class="p">]</span> <span class="o">=</span> <span class="s1">'value'</span>    <span class="c1"># Example for a custom config value.</span>
+
+<span class="c1"># Change many values at once</span>
+<span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
+    <span class="s1">'json.enable'</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="s1">'sqlite.db'</span><span class="p">:</span> <span class="s1">':memory:'</span><span class="p">,</span>
+    <span class="s1">'myapp.param'</span><span class="p">:</span> <span class="s1">'value'</span>
+<span class="p">})</span>
+
+<span class="c1"># Add default values</span>
+<span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">setdefault</span><span class="p">(</span><span class="s1">'myapp.param2'</span><span class="p">,</span> <span class="s1">'some default'</span><span class="p">)</span>
+
+<span class="c1"># Receive values</span>
+<span class="n">param</span>  <span class="o">=</span> <span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="p">[</span><span class="s1">'myapp.param'</span><span class="p">]</span>
+<span class="n">param2</span> <span class="o">=</span> <span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'myapp.param2'</span><span class="p">,</span> <span class="s1">'fallback value'</span><span class="p">)</span>
+
+<span class="c1"># An example route using configuration values</span>
+<span class="nd">@app</span><span class="o">.</span><span class="n">route</span><span class="p">(</span><span class="s1">'/about'</span><span class="p">,</span> <span class="n">view</span><span class="o">=</span><span class="s1">'about.rst'</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">about</span><span class="p">():</span>
+    <span class="n">email</span> <span class="o">=</span> <span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'my.email'</span><span class="p">,</span> <span class="s1">'nomail@example.com'</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s1">'email'</span><span class="p">:</span> <span class="n">email</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Helper functions can rely on <a class="reference internal" href="api.html#bottle.BaseRequest.app" title="bottle.BaseRequest.app"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Request.app</span></code></a> to get the application
+and configuration associated with the <em>current</em> request:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">bottle</span><span class="w"> </span><span class="kn">import</span> <span class="n">request</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">is_admin</span><span class="p">(</span><span class="n">user</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">user</span> <span class="o">==</span> <span class="n">request</span><span class="o">.</span><span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="p">[</span><span class="s1">'myapp.admin_user'</span><span class="p">]</span>
+</pre></div>
+</div>
+</section>
+<section id="naming-convention">
+<h2>Naming Convention<a class="headerlink" href="#naming-convention" title="Link to this heading">¶</a></h2>
+<p>To make life easier, plugins and applications should follow some simple rules when it comes to config parameter names:</p>
+<ul class="simple">
+<li><p>All keys should be lowercase strings and follow the rules for python identifiers (no special characters but the underscore).</p></li>
+<li><p>Namespaces are separated by dots (e.g. <code class="docutils literal notranslate"><span class="pre">namespace.field</span></code> or <code class="docutils literal notranslate"><span class="pre">namespace.subnamespace.field</span></code>).</p></li>
+<li><p>Bottle uses the root namespace for its own configuration. Plugins should store all their variables in their own namespace (e.g. <code class="docutils literal notranslate"><span class="pre">sqlite.db</span></code> or <code class="docutils literal notranslate"><span class="pre">werkzeug.use_debugger</span></code>).</p></li>
+<li><p>Your own application should use a separate namespace (e.g. <code class="docutils literal notranslate"><span class="pre">myapp.*</span></code>).</p></li>
+</ul>
+</section>
+<section id="load-configuration-from-a-file">
+<h2>Load configuration from a File<a class="headerlink" href="#load-configuration-from-a-file" title="Link to this heading">¶</a></h2>
+<p>Configuration files are useful if you want to enable non-programmers to configure your application,
+or just don’t want to hack python module files just to change the database port. A very common syntax for configuration files is shown here:</p>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[sqlite]</span>
+<span class="na">db</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/tmp/test.db</span>
+<span class="na">commit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">auto</span>
+
+<span class="k">[myapp]</span>
+<span class="na">admin_user</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">defnull</span>
+</pre></div>
+</div>
+<p>With <a class="reference internal" href="api.html#bottle.ConfigDict.load_config" title="bottle.ConfigDict.load_config"><code class="xref py py-meth docutils literal notranslate"><span class="pre">ConfigDict.load_config()</span></code></a> you can load these <code class="docutils literal notranslate"><span class="pre">*.ini</span></code> style configuration
+files from disk and import their values into your existing configuration:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">load_config</span><span class="p">(</span><span class="s1">'/etc/myapp.conf'</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="load-configuration-from-a-python-module">
+<h2>Load configuration from a python module<a class="headerlink" href="#load-configuration-from-a-python-module" title="Link to this heading">¶</a></h2>
+<p>Loading configuration from a Python module is a common pattern for Python
+programs and frameworks. <a class="reference internal" href="api.html#bottle.ConfigDict.load_module" title="bottle.ConfigDict.load_module"><code class="xref py py-meth docutils literal notranslate"><span class="pre">ConfigDict.load_module()</span></code></a> imports a python
+module by name and adds all upper-case variables to configuration.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">DEBUG</span> <span class="o">=</span> <span class="kc">True</span>
+<span class="n">SQLITE</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"db"</span><span class="p">:</span> <span class="s2">":memory:"</span><span class="p">}</span>
+</pre></div>
+</div>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">ConfigDict</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span><span class="o">.</span><span class="n">load_module</span><span class="p">(</span><span class="s1">'config'</span><span class="p">)</span>
+<span class="go">{'debug': True, 'sqlite.db': 'memory'}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span><span class="o">.</span><span class="n">load_module</span><span class="p">(</span><span class="s2">"config"</span><span class="p">,</span> <span class="n">squash</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="go">{'debug': True, 'sqlite': {'db': 'memory'}}</span>
+</pre></div>
+</div>
+<p>Configuration is flattened by default, similar to the behavior of <a class="reference internal" href="api.html#bottle.ConfigDict.load_dict" title="bottle.ConfigDict.load_dict"><code class="xref py py-meth docutils literal notranslate"><span class="pre">ConfigDict.load_dict()</span></code></a>. You can prevent that by passing <code class="docutils literal notranslate"><span class="pre">squash=False</span></code> as a parameter.</p>
+</section>
+<section id="loading-configuration-from-a-dict">
+<h2>Loading configuration from a <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#dict" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code></a><a class="headerlink" href="#loading-configuration-from-a-dict" title="Link to this heading">¶</a></h2>
+<p>Another useful method is <a class="reference internal" href="api.html#bottle.ConfigDict.load_dict" title="bottle.ConfigDict.load_dict"><code class="xref py py-meth docutils literal notranslate"><span class="pre">ConfigDict.load_dict()</span></code></a>. This method takes
+an entire structure of nested dictionaries and turns it into a flat list
+of keys and values with namespaced keys:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="c1"># Load an entire dict structure</span>
+<span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">load_dict</span><span class="p">({</span>
+    <span class="s1">'json.enable'</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="s1">'sqlite'</span><span class="p">:</span> <span class="p">{</span> <span class="s1">'db'</span><span class="p">:</span> <span class="s1">':memory:'</span> <span class="p">},</span>
+    <span class="s1">'myapp'</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s1">'param'</span><span class="p">:</span> <span class="s1">'value'</span><span class="p">,</span>
+        <span class="s1">'param2'</span><span class="p">:</span> <span class="s1">'value2'</span>
+    <span class="p">}</span>
+<span class="p">})</span>
+
+<span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="p">[</span><span class="s1">'myapp.param'</span><span class="p">]</span> <span class="o">==</span> <span class="s1">'value'</span>
+
+<span class="c1"># Load configuration from a json file</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'/etc/myapp.json'</span><span class="p">)</span> <span class="k">as</span> <span class="n">fp</span><span class="p">:</span>
+    <span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">load_dict</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">fp</span><span class="p">))</span>
+</pre></div>
+</div>
+</section>
+<section id="listening-to-configuration-changes">
+<span id="conf-hook"></span><h2>Listening to configuration changes<a class="headerlink" href="#listening-to-configuration-changes" title="Link to this heading">¶</a></h2>
+<p>Bottle triggers the <code class="docutils literal notranslate"><span class="pre">config</span></code> application hook each time a value in <a class="reference internal" href="api.html#bottle.Bottle.config" title="bottle.Bottle.config"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Bottle.config</span></code></a> is about to be changed.
+This hook can be used to dynamically re-configure plugins or parts of your application once configuration changes at runtime.
+For example:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Enable or disable maintenance or debug mode.</p></li>
+<li><p>Reconnect to a new database.</p></li>
+<li><p>Change the settings on a plugin or background service.</p></li>
+<li><p>Resize worker thread pools.</p></li>
+</ul>
+</div></blockquote>
+<p>The hook callback receives two arguments (key, new_value) and is called before the value is actually changed in the dictionary.
+Raising an exception from this callback will prevent the change and preserve the old value.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@app</span><span class="o">.</span><span class="n">hook</span><span class="p">(</span><span class="s1">'config'</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">on_config_change</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+  <span class="k">if</span> <span class="n">key</span> <span class="o">==</span> <span class="s1">'debug'</span><span class="p">:</span>
+      <span class="n">switch_own_debug_mode_to</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The hook callbacks cannot <em>change</em> the value that is to be stored to the dictionary. That is what filters are for.</p>
+</section>
+<section id="filters-and-other-meta-data">
+<span id="conf-meta"></span><h2>Filters and other Meta Data<a class="headerlink" href="#filters-and-other-meta-data" title="Link to this heading">¶</a></h2>
+<p><a class="reference internal" href="api.html#bottle.ConfigDict" title="bottle.ConfigDict"><code class="xref py py-class docutils literal notranslate"><span class="pre">ConfigDict</span></code></a> allows you to store meta data along with configuration keys. Two meta fields are currently defined:</p>
+<dl class="simple">
+<dt><code class="docutils literal notranslate"><span class="pre">help</span></code></dt><dd><p>A help or description string. May be used by debugging, introspection or
+admin tools to help the site maintainer configuring their application.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">filter</span></code></dt><dd><p>A callable that accepts and returns a single value. If a filter is defined for a key, any new value stored to that key is first passed through the filter callback. The filter can be used to cast the value to a different type, check for invalid values (throw a ValueError) or trigger side effects.</p>
+</dd>
+</dl>
+<p>This feature is most useful for plugins. They can validate their config parameters or trigger side effects using filters and document their configuration via <code class="docutils literal notranslate"><span class="pre">help</span></code> fields:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">SomePlugin</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">setup</span><span class="p">(</span><span class="n">app</span><span class="p">):</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">meta_set</span><span class="p">(</span><span class="s1">'some.int'</span><span class="p">,</span> <span class="s1">'filter'</span><span class="p">,</span> <span class="nb">int</span><span class="p">)</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">meta_set</span><span class="p">(</span><span class="s1">'some.list'</span><span class="p">,</span> <span class="s1">'filter'</span><span class="p">,</span>
+            <span class="k">lambda</span> <span class="n">val</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">val</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">';'</span><span class="p">))</span>
+        <span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">meta_set</span><span class="p">(</span><span class="s1">'some.list'</span><span class="p">,</span> <span class="s1">'help'</span><span class="p">,</span>
+            <span class="s1">'A semicolon separated list.'</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">callback</span><span class="p">,</span> <span class="n">route</span><span class="p">):</span>
+        <span class="o">...</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">bottle</span>
+<span class="n">app</span> <span class="o">=</span> <span class="n">bottle</span><span class="o">.</span><span class="n">default_app</span><span class="p">()</span>
+<span class="n">app</span><span class="o">.</span><span class="n">install</span><span class="p">(</span><span class="n">SomePlugin</span><span class="p">())</span>
+
+<span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="p">[</span><span class="s1">'some.list'</span><span class="p">]</span> <span class="o">=</span> <span class="s1">'a;b;c'</span>     <span class="c1"># Actually stores ['a', 'b', 'c']</span>
+<span class="n">app</span><span class="o">.</span><span class="n">config</span><span class="p">[</span><span class="s1">'some.int'</span><span class="p">]</span> <span class="o">=</span> <span class="s1">'not an int'</span> <span class="c1"># raises ValueError</span>
+</pre></div>
+</div>
+</section>
+<section id="api-documentation">
+<h2>API Documentation<a class="headerlink" href="#api-documentation" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ConfigDict</span></span><a class="reference internal" href="_modules/bottle.html#ConfigDict"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>A dict-like configuration storage with additional support for
+namespaces, validators, meta-data and overlays.</p>
+<p>This dict-like class is heavily optimized for read access.
+Read-only methods and item access should be as fast as a native dict.</p>
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.__init__"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">load_module</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">squash</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.load_module"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>Load values from a Python module.</p>
+<p>Import a python module by name and add all upper-case module-level
+variables to this config dict.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>name</strong> – Module name to import and load.</p></li>
+<li><p><strong>squash</strong> – If true (default), nested dicts are assumed to
+represent namespaces and flattened (see <a class="reference internal" href="api.html#bottle.ConfigDict.load_dict" title="bottle.ConfigDict.load_dict"><code class="xref py py-meth docutils literal notranslate"><span class="pre">load_dict()</span></code></a>).</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">load_config</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filename</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">options</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.load_config"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>Load values from <code class="docutils literal notranslate"><span class="pre">*.ini</span></code> style config files using configparser.</p>
+<p>INI style sections (e.g. <code class="docutils literal notranslate"><span class="pre">[section]</span></code>) are used as namespace for
+all keys within that section. Both section and key names may contain
+dots as namespace separators and are converted to lower-case.</p>
+<p>The special sections <code class="docutils literal notranslate"><span class="pre">[bottle]</span></code> and <code class="docutils literal notranslate"><span class="pre">[ROOT]</span></code> refer to the root
+namespace and the <code class="docutils literal notranslate"><span class="pre">[DEFAULT]</span></code> section defines default values for all
+other sections.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>filename</strong> – The path of a config file, or a list of paths.</p></li>
+<li><p><strong>options</strong> – All keyword parameters are passed to the underlying
+<a class="reference external" href="https://docs.python.org/3/library/configparser.html#configparser.ConfigParser" title="(in Python v3.15)"><code class="docutils literal notranslate"><span class="pre">configparser.ConfigParser</span></code></a> constructor call.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">load_dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">namespace</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.load_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>Load values from a dictionary structure. Nesting can be used to
+represent namespaces.</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">ConfigDict</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span><span class="o">.</span><span class="n">load_dict</span><span class="p">({</span><span class="s1">'some'</span><span class="p">:</span> <span class="p">{</span><span class="s1">'namespace'</span><span class="p">:</span> <span class="p">{</span><span class="s1">'key'</span><span class="p">:</span> <span class="s1">'value'</span><span class="p">}</span> <span class="p">}</span> <span class="p">})</span>
+<span class="go">{'some.namespace.key': 'value'}</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">update</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">a</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">ka</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.update"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>If the first parameter is a string, all keys are prefixed with this
+namespace. Apart from that it works just as the usual dict.update().</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">c</span> <span class="o">=</span> <span class="n">ConfigDict</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">c</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="s1">'some.namespace'</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">'value'</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">setdefault</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.setdefault"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>Insert key with a value of default if key is not in the dictionary.</p>
+<p>Return the value for key if key is in the dictionary, else default.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">meta_get</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metafield</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">default</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.meta_get"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>Return the value of a meta field for a key.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">meta_set</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metafield</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.meta_set"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>Set the meta field for a key to a new value.</p>
+<p>Meta-fields are shared between all members of an overlay tree.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">meta_list</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bottle.html#ConfigDict.meta_list"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
+<dd><p>Return an iterable of meta field names defined for a key.</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+</section>
+
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+            <p class="logo"><a href="index.html">
+              <img class="logo" src="_static/logo_nav.png" alt="Logo of Bottle"/>
+            </a></p><p>
+   Bottle is a fast, simple and lightweight WSGI micro web-framework for Python.
+</p>
+
+  <div>
+    <h3><a href="index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Configuration</a><ul>
+<li><a class="reference internal" href="#configuration-basics">Configuration Basics</a></li>
+<li><a class="reference internal" href="#naming-convention">Naming Convention</a></li>
+<li><a class="reference internal" href="#load-configuration-from-a-file">Load configuration from a File</a></li>
+<li><a class="reference internal" href="#load-configuration-from-a-python-module">Load configuration from a python module</a></li>
+<li><a class="reference internal" href="#loading-configuration-from-a-dict">Loading configuration from a <code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code></a></li>
+<li><a class="reference internal" href="#listening-to-configuration-changes">Listening to configuration changes</a></li>
+<li><a class="reference internal" href="#filters-and-other-meta-data">Filters and other Meta Data</a></li>
+<li><a class="reference internal" href="#api-documentation">API Documentation</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="routing.html"
+                          title="previous chapter">Request Routing</a></p>
+  </div>
+  <div>
+    <h4>Next topic</h4>
+    <p class="topless"><a href="stpl.html"
+                          title="next chapter">SimpleTemplate</a></p>
+  </div><h3>Releases</h3>
+  
+  <p style='font-size: 0.75em; color: darkred'>This is the documentation for <b>Bottle-0.14-dev</b>, which is
+    not released yet.</p>
+  
+<ul>
+  
+    
+      <li><a href="/docs/dev/">Bottle dev</a> (next)</li>
+  
+  
+    
+      <li><a href="/docs/0.13/">Bottle 0.13</a> (stable)</li>
+  
+  
+    
+      <li><a href="/docs/0.12/">Bottle 0.12</a> (LTS)</li>
+  
+  
+</ul><h3>Links</h3>
+<ul>
+  <li><a target="_blank" href="https://bottlepy.org">Documentation</a></li>
+  <li><a target="_blank" href="https://pypi.python.org/pypi/bottle">Python Package Index</a></li>
+  <li><a target="_blank" href="https://github.com/bottlepy/bottle">Sources at GitHub</a></li>
+  <li><a target="_blank" href="https://groups.google.de/group/bottlepy">Mailing list</a></li>
+</ul>
+
+
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="footer">
+    &copy; <a href="index.html#license">Copyright</a> 2009-2026, Marcel Hellkamp<br />
+    </div>
+
+  </body>
+</html>

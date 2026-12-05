@@ -1,0 +1,31 @@
+{
+  "config_sha256": "d1094ea74f869ea685404e943a82ceedbfeeafee55d3852c63cc6512b6be7003",
+  "failed": 0,
+  "holdout_processed": false,
+  "model_calls": 0,
+  "saved": 1,
+  "sources": [
+    {
+      "attempts": 1,
+      "bytes": 6870,
+      "content_type": "text/html; charset=utf-8",
+      "decoded_with": "utf-8-sig strict",
+      "error_type": null,
+      "fetched_at": "2026-11-25T13:38:59.416640+00:00",
+      "final_url": "https://www.sqlite.org/releaselog/3_49_0.html",
+      "gold_status": "unannotated",
+      "host_seen_in_source_sidecars": false,
+      "http_status": 200,
+      "id": "sqlite-3490-release",
+      "page_title": "SQLite Release 3.49.0 On 2025-02-06",
+      "sha256": "c4acad01172b6f5da918fe308162043ac34f732c8a0c83aab37bff858e0f4628",
+      "source": "sqlite-3490-release.html",
+      "source_kind": "real",
+      "split": "validation",
+      "status": "saved",
+      "stratum": "news",
+      "template_family": "sqlite-release",
+      "url": "https://www.sqlite.org/releaselog/3_49_0.html"
+    }
+  ]
+}

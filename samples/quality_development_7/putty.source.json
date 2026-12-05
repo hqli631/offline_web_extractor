@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://caddyserver.com/docs/getting-started",
+  "final_url": "https://caddyserver.com/docs/getting-started",
+  "http_status": 200,
+  "charset": "utf-8",
+  "bytes": 47285,
+  "sha256": "1994c3df43b3d59a0f0924080c0c5f8b5a69a1bd511822ed81bf78c7bccc9d88",
+  "fetched_at": "2026-11-26T13:25:19.901876+00:00"
+}

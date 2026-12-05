@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://nginx.org/en/docs/http/ngx_http_empty_gif_module.html",
+  "final_url": "https://nginx.org/en/docs/http/ngx_http_empty_gif_module.html",
+  "http_status": 200,
+  "charset": "utf-8",
+  "bytes": 3576,
+  "sha256": "547c0ed840130a0d41bd331ca3cbc8a2fe13a4ce5f6b23473c148b2ce0419a8d",
+  "fetched_at": "2026-11-26T13:20:52.768350+00:00"
+}

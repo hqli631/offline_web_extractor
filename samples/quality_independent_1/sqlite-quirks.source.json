@@ -1,0 +1,10 @@
+{
+  "requested_url": "https://jqlang.org/download/",
+  "final_url": "https://jqlang.org/download/",
+  "http_status": 200,
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T12:56:20.772089+00:00",
+  "bytes": 20854,
+  "sha256": "78f3d7a195930ca662edb6674eae9c2ab4802019d083a6c42166e149752fce1d",
+  "split": "unconsumed_candidate"
+}

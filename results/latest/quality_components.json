@@ -1,0 +1,690 @@
+[
+  {
+    "model": "Qwen3-8B 基础模型",
+    "source": "outputs/realweb_training.v10/downloaded/run10/development-base.jsonl",
+    "sha256": "64f6f1ed08de186f625ceeadfe0f349785aa454ba35ad70fa71bc9e6347ffd55",
+    "cluster_mean_page_score": 88.54336046918533,
+    "cluster_mean_p10_score": 82.704184172,
+    "mean_weighted_contribution": 70.83468837534826,
+    "p10_weighted_contribution": 16.5408368344,
+    "clusters": [
+      {
+        "cluster_id": "berkeley-template-001",
+        "page_count": 23,
+        "page_mean_score": 97.3083300433724,
+        "p10_score": 93.57429718875501,
+        "quality_score": 96.56152347244893
+      },
+      {
+        "cluster_id": "wordpress-template-001",
+        "page_count": 23,
+        "page_mean_score": 94.8987554453836,
+        "p10_score": 90.94911937377691,
+        "quality_score": 94.10882823106226
+      },
+      {
+        "cluster_id": "numpy-template-002",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      },
+      {
+        "cluster_id": "wordpress-template-002",
+        "page_count": 23,
+        "page_mean_score": 97.78659386418049,
+        "p10_score": 95.03826530612245,
+        "quality_score": 97.23692815256886
+      },
+      {
+        "cluster_id": "sympy-template-001",
+        "page_count": 23,
+        "page_mean_score": 98.56528697232561,
+        "p10_score": 97.15568862275448,
+        "quality_score": 98.28336730241139
+      },
+      {
+        "cluster_id": "debian-template-001",
+        "page_count": 23,
+        "page_mean_score": 78.05275471437685,
+        "p10_score": 52.55157285088908,
+        "quality_score": 72.9525183416793
+      },
+      {
+        "cluster_id": "cambridge-template-002",
+        "page_count": 23,
+        "page_mean_score": 85.7932174246141,
+        "p10_score": 69.82463507535073,
+        "quality_score": 82.59950095476144
+      },
+      {
+        "cluster_id": "nginx-template-001",
+        "page_count": 23,
+        "page_mean_score": 84.56137232395217,
+        "p10_score": 78.91618497109826,
+        "quality_score": 83.43233485338139
+      },
+      {
+        "cluster_id": "nginx-template-002",
+        "page_count": 23,
+        "page_mean_score": 10.715906270415804,
+        "p10_score": 8.896940418679549,
+        "quality_score": 10.352113100068554
+      },
+      {
+        "cluster_id": "sympy-template-002",
+        "page_count": 22,
+        "page_mean_score": 96.88763527692028,
+        "p10_score": 88.69047619047619,
+        "quality_score": 95.24820345963148
+      },
+      {
+        "cluster_id": "react-template-001",
+        "page_count": 23,
+        "page_mean_score": 96.74658153364221,
+        "p10_score": 96.58403869407496,
+        "quality_score": 96.71407296572877
+      },
+      {
+        "cluster_id": "extra-python-0933a87f79",
+        "page_count": 23,
+        "page_mean_score": 95.65217391304348,
+        "p10_score": 100.0,
+        "quality_score": 96.52173913043478
+      },
+      {
+        "cluster_id": "extra-sympy-71f25575b3",
+        "page_count": 23,
+        "page_mean_score": 99.66225961981668,
+        "p10_score": 99.10194683520183,
+        "quality_score": 99.55019706289372
+      },
+      {
+        "cluster_id": "numpy-template-001-refined-2cbeabcd",
+        "page_count": 23,
+        "page_mean_score": 71.2839751293142,
+        "p10_score": 57.40984743411928,
+        "quality_score": 68.50914959027521
+      },
+      {
+        "cluster_id": "numpy-template-001-refined-cac0bdd9",
+        "page_count": 23,
+        "page_mean_score": 98.82275092665371,
+        "p10_score": 98.03449219819326,
+        "quality_score": 98.66509918096163
+      },
+      {
+        "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+        "page_count": 23,
+        "page_mean_score": 87.26065267652514,
+        "p10_score": 72.816091954023,
+        "quality_score": 84.37174053202472
+      },
+      {
+        "cluster_id": "cambridge-template-001-refined-40e6987a",
+        "page_count": 23,
+        "page_mean_score": 94.91727254374618,
+        "p10_score": 91.08527131782945,
+        "quality_score": 94.15087229856283
+      },
+      {
+        "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+        "page_count": 22,
+        "page_mean_score": 95.6182777398642,
+        "p10_score": 93.09978768577494,
+        "quality_score": 95.11457972904637
+      },
+      {
+        "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+        "page_count": 23,
+        "page_mean_score": 95.66376646576576,
+        "p10_score": 92.98780487804878,
+        "quality_score": 95.12857414822237
+      },
+      {
+        "cluster_id": "debian-zh-template-001",
+        "page_count": 23,
+        "page_mean_score": 64.93219918400425,
+        "p10_score": 69.92857142857142,
+        "quality_score": 65.93147363291769
+      },
+      {
+        "cluster_id": "python-template-001",
+        "page_count": 23,
+        "page_mean_score": 91.40688123238483,
+        "p10_score": 55.67226890756303,
+        "quality_score": 84.25995876742047
+      },
+      {
+        "cluster_id": "python-zh-template-001",
+        "page_count": 23,
+        "page_mean_score": 99.96064749096054,
+        "p10_score": 99.87893462469734,
+        "quality_score": 99.94430491770791
+      },
+      {
+        "cluster_id": "extra-python-52593369a2",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      }
+    ]
+  },
+  {
+    "model": "SFT",
+    "source": "outputs/realweb_training.v10/downloaded/run10/development-SFT.jsonl",
+    "sha256": "60d2b0be6fbb96c339117c7287bcc15032e535ddf86b68c2c46183681270b1d1",
+    "cluster_mean_page_score": 88.57026082043939,
+    "cluster_mean_p10_score": 83.57776338113828,
+    "mean_weighted_contribution": 70.85620865635151,
+    "p10_weighted_contribution": 16.715552676227656,
+    "clusters": [
+      {
+        "cluster_id": "berkeley-template-001",
+        "page_count": 23,
+        "page_mean_score": 96.57302178820278,
+        "p10_score": 93.5609756097561,
+        "quality_score": 95.97061255251346
+      },
+      {
+        "cluster_id": "wordpress-template-001",
+        "page_count": 23,
+        "page_mean_score": 91.04298024759585,
+        "p10_score": 87.03905540417803,
+        "quality_score": 90.2421952789123
+      },
+      {
+        "cluster_id": "numpy-template-002",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      },
+      {
+        "cluster_id": "wordpress-template-002",
+        "page_count": 23,
+        "page_mean_score": 97.78659386418049,
+        "p10_score": 95.03826530612245,
+        "quality_score": 97.23692815256888
+      },
+      {
+        "cluster_id": "sympy-template-001",
+        "page_count": 23,
+        "page_mean_score": 98.56528697232561,
+        "p10_score": 97.15568862275448,
+        "quality_score": 98.28336730241139
+      },
+      {
+        "cluster_id": "debian-template-001",
+        "page_count": 23,
+        "page_mean_score": 73.60270388827756,
+        "p10_score": 46.98756720430107,
+        "quality_score": 68.27967655148227
+      },
+      {
+        "cluster_id": "cambridge-template-002",
+        "page_count": 23,
+        "page_mean_score": 96.79469683760968,
+        "p10_score": 92.21529745042491,
+        "quality_score": 95.87881696017274
+      },
+      {
+        "cluster_id": "nginx-template-001",
+        "page_count": 23,
+        "page_mean_score": 75.93235681125415,
+        "p10_score": 70.84782608695652,
+        "quality_score": 74.91545066639463
+      },
+      {
+        "cluster_id": "nginx-template-002",
+        "page_count": 23,
+        "page_mean_score": 91.26484477998106,
+        "p10_score": 89.78296703296704,
+        "quality_score": 90.96846923057826
+      },
+      {
+        "cluster_id": "sympy-template-002",
+        "page_count": 22,
+        "page_mean_score": 98.02650712336408,
+        "p10_score": 95.662100456621,
+        "quality_score": 97.55362579001547
+      },
+      {
+        "cluster_id": "react-template-001",
+        "page_count": 23,
+        "page_mean_score": 96.74658153364221,
+        "p10_score": 96.58403869407496,
+        "quality_score": 96.71407296572877
+      },
+      {
+        "cluster_id": "extra-python-0933a87f79",
+        "page_count": 23,
+        "page_mean_score": 99.36094732864508,
+        "p10_score": 97.82004555808655,
+        "quality_score": 99.05276697453338
+      },
+      {
+        "cluster_id": "extra-sympy-71f25575b3",
+        "page_count": 23,
+        "page_mean_score": 99.66225961981668,
+        "p10_score": 99.10194683520183,
+        "quality_score": 99.55019706289372
+      },
+      {
+        "cluster_id": "numpy-template-001-refined-2cbeabcd",
+        "page_count": 23,
+        "page_mean_score": 71.2839751293142,
+        "p10_score": 57.40984743411928,
+        "quality_score": 68.50914959027521
+      },
+      {
+        "cluster_id": "numpy-template-001-refined-cac0bdd9",
+        "page_count": 23,
+        "page_mean_score": 98.82275092665371,
+        "p10_score": 98.03449219819326,
+        "quality_score": 98.66509918096163
+      },
+      {
+        "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+        "page_count": 23,
+        "page_mean_score": 87.26065267652514,
+        "p10_score": 72.816091954023,
+        "quality_score": 84.37174053202472
+      },
+      {
+        "cluster_id": "cambridge-template-001-refined-40e6987a",
+        "page_count": 23,
+        "page_mean_score": 94.91727254374618,
+        "p10_score": 91.08527131782945,
+        "quality_score": 94.15087229856283
+      },
+      {
+        "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+        "page_count": 22,
+        "page_mean_score": 90.06784240919272,
+        "p10_score": 83.30071911091741,
+        "quality_score": 88.71441774953767
+      },
+      {
+        "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+        "page_count": 23,
+        "page_mean_score": 89.74362243954272,
+        "p10_score": 78.55314009661836,
+        "quality_score": 87.50552597095785
+      },
+      {
+        "cluster_id": "debian-zh-template-001",
+        "page_count": 23,
+        "page_mean_score": 67.81656594384013,
+        "p10_score": 62.83333333333333,
+        "quality_score": 66.81991942173877
+      },
+      {
+        "cluster_id": "python-template-001",
+        "page_count": 23,
+        "page_mean_score": 21.84453600639591,
+        "p10_score": 16.45988805970149,
+        "quality_score": 20.767606417057024
+      },
+      {
+        "cluster_id": "python-zh-template-001",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      },
+      {
+        "cluster_id": "extra-python-52593369a2",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      }
+    ]
+  },
+  {
+    "model": "SFT＋GRPO",
+    "source": "outputs/realweb_training.v10/downloaded/run10/development-GRPO.jsonl",
+    "sha256": "687e10783849761bb025b63c7674394a295d0468ae0d9db72b8c41492fe2e49b",
+    "cluster_mean_page_score": 89.07308271364866,
+    "cluster_mean_p10_score": 84.4796175825011,
+    "mean_weighted_contribution": 71.25846617091894,
+    "p10_weighted_contribution": 16.895923516500222,
+    "clusters": [
+      {
+        "cluster_id": "berkeley-template-001",
+        "page_count": 23,
+        "page_mean_score": 96.57302178820278,
+        "p10_score": 93.5609756097561,
+        "quality_score": 95.97061255251346
+      },
+      {
+        "cluster_id": "wordpress-template-001",
+        "page_count": 23,
+        "page_mean_score": 91.04298024759585,
+        "p10_score": 87.03905540417803,
+        "quality_score": 90.2421952789123
+      },
+      {
+        "cluster_id": "numpy-template-002",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      },
+      {
+        "cluster_id": "wordpress-template-002",
+        "page_count": 23,
+        "page_mean_score": 99.98120448479827,
+        "p10_score": 99.96859296482413,
+        "quality_score": 99.97868218080343
+      },
+      {
+        "cluster_id": "sympy-template-001",
+        "page_count": 23,
+        "page_mean_score": 98.56528697232561,
+        "p10_score": 97.15568862275448,
+        "quality_score": 98.28336730241139
+      },
+      {
+        "cluster_id": "debian-template-001",
+        "page_count": 23,
+        "page_mean_score": 78.05275471437685,
+        "p10_score": 52.55157285088908,
+        "quality_score": 72.9525183416793
+      },
+      {
+        "cluster_id": "cambridge-template-002",
+        "page_count": 23,
+        "page_mean_score": 96.79469683760968,
+        "p10_score": 92.21529745042491,
+        "quality_score": 95.87881696017274
+      },
+      {
+        "cluster_id": "nginx-template-001",
+        "page_count": 23,
+        "page_mean_score": 84.56137232395217,
+        "p10_score": 78.91618497109826,
+        "quality_score": 83.43233485338139
+      },
+      {
+        "cluster_id": "nginx-template-002",
+        "page_count": 23,
+        "page_mean_score": 91.26484477998106,
+        "p10_score": 89.78296703296704,
+        "quality_score": 90.96846923057826
+      },
+      {
+        "cluster_id": "sympy-template-002",
+        "page_count": 22,
+        "page_mean_score": 98.02650712336408,
+        "p10_score": 95.662100456621,
+        "quality_score": 97.55362579001547
+      },
+      {
+        "cluster_id": "react-template-001",
+        "page_count": 23,
+        "page_mean_score": 96.74658153364221,
+        "p10_score": 96.58403869407496,
+        "quality_score": 96.71407296572877
+      },
+      {
+        "cluster_id": "extra-python-0933a87f79",
+        "page_count": 23,
+        "page_mean_score": 95.65217391304348,
+        "p10_score": 100.0,
+        "quality_score": 96.52173913043478
+      },
+      {
+        "cluster_id": "extra-sympy-71f25575b3",
+        "page_count": 23,
+        "page_mean_score": 99.66225961981668,
+        "p10_score": 99.10194683520183,
+        "quality_score": 99.55019706289372
+      },
+      {
+        "cluster_id": "numpy-template-001-refined-2cbeabcd",
+        "page_count": 23,
+        "page_mean_score": 71.2839751293142,
+        "p10_score": 57.40984743411928,
+        "quality_score": 68.50914959027521
+      },
+      {
+        "cluster_id": "numpy-template-001-refined-cac0bdd9",
+        "page_count": 23,
+        "page_mean_score": 98.82275092665371,
+        "p10_score": 98.03449219819326,
+        "quality_score": 98.66509918096163
+      },
+      {
+        "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+        "page_count": 23,
+        "page_mean_score": 87.26065267652514,
+        "p10_score": 72.816091954023,
+        "quality_score": 84.37174053202472
+      },
+      {
+        "cluster_id": "cambridge-template-001-refined-40e6987a",
+        "page_count": 23,
+        "page_mean_score": 94.91727254374618,
+        "p10_score": 91.08527131782945,
+        "quality_score": 94.15087229856283
+      },
+      {
+        "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+        "page_count": 22,
+        "page_mean_score": 90.06784240919272,
+        "p10_score": 83.30071911091741,
+        "quality_score": 88.71441774953767
+      },
+      {
+        "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+        "page_count": 23,
+        "page_mean_score": 89.74362243954272,
+        "p10_score": 78.55314009661836,
+        "quality_score": 87.50552597095785
+      },
+      {
+        "cluster_id": "debian-zh-template-001",
+        "page_count": 23,
+        "page_mean_score": 67.81656594384013,
+        "p10_score": 62.83333333333333,
+        "quality_score": 66.81991942173877
+      },
+      {
+        "cluster_id": "python-template-001",
+        "page_count": 23,
+        "page_mean_score": 21.84453600639591,
+        "p10_score": 16.45988805970149,
+        "quality_score": 20.767606417057024
+      },
+      {
+        "cluster_id": "python-zh-template-001",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      },
+      {
+        "cluster_id": "extra-python-52593369a2",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      }
+    ]
+  },
+  {
+    "model": "OPD",
+    "source": "outputs/realweb_training.v11/downloaded/run11/development-OPD-original-newtools.jsonl",
+    "sha256": "e473e958ab4c34010d1cf2fa955f36f7e74a23d007573ea5872fe5a30171b205",
+    "cluster_mean_page_score": 93.0412624409777,
+    "cluster_mean_p10_score": 88.54161691197726,
+    "mean_weighted_contribution": 74.43300995278217,
+    "p10_weighted_contribution": 17.708323382395452,
+    "clusters": [
+      {
+        "cluster_id": "berkeley-template-001",
+        "page_count": 23,
+        "page_mean_score": 97.3083300433724,
+        "p10_score": 93.57429718875501,
+        "quality_score": 96.56152347244893
+      },
+      {
+        "cluster_id": "wordpress-template-001",
+        "page_count": 23,
+        "page_mean_score": 91.04298024759585,
+        "p10_score": 87.03905540417803,
+        "quality_score": 90.2421952789123
+      },
+      {
+        "cluster_id": "numpy-template-002",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      },
+      {
+        "cluster_id": "wordpress-template-002",
+        "page_count": 23,
+        "page_mean_score": 99.98120448479827,
+        "p10_score": 99.96859296482413,
+        "quality_score": 99.97868218080343
+      },
+      {
+        "cluster_id": "sympy-template-001",
+        "page_count": 23,
+        "page_mean_score": 99.96579039657385,
+        "p10_score": 99.92380371837855,
+        "quality_score": 99.9573930609348
+      },
+      {
+        "cluster_id": "debian-template-001",
+        "page_count": 23,
+        "page_mean_score": 78.05275471437685,
+        "p10_score": 52.55157285088908,
+        "quality_score": 72.9525183416793
+      },
+      {
+        "cluster_id": "cambridge-template-002",
+        "page_count": 23,
+        "page_mean_score": 97.47121869512078,
+        "p10_score": 92.21529745042491,
+        "quality_score": 96.42003444618163
+      },
+      {
+        "cluster_id": "nginx-template-001",
+        "page_count": 23,
+        "page_mean_score": 88.77370478187552,
+        "p10_score": 85.63186813186813,
+        "quality_score": 88.14533745187404
+      },
+      {
+        "cluster_id": "nginx-template-002",
+        "page_count": 23,
+        "page_mean_score": 99.73041487845913,
+        "p10_score": 99.25293586269196,
+        "quality_score": 99.63491907530572
+      },
+      {
+        "cluster_id": "sympy-template-002",
+        "page_count": 22,
+        "page_mean_score": 99.95015799585603,
+        "p10_score": 100.0,
+        "quality_score": 99.96012639668483
+      },
+      {
+        "cluster_id": "react-template-001",
+        "page_count": 23,
+        "page_mean_score": 96.85925454060917,
+        "p10_score": 96.8104495747266,
+        "quality_score": 96.84949354743267
+      },
+      {
+        "cluster_id": "extra-python-0933a87f79",
+        "page_count": 23,
+        "page_mean_score": 95.65217391304348,
+        "p10_score": 100.0,
+        "quality_score": 96.52173913043478
+      },
+      {
+        "cluster_id": "extra-sympy-71f25575b3",
+        "page_count": 23,
+        "page_mean_score": 99.83894227791563,
+        "p10_score": 99.40402794903412,
+        "quality_score": 99.75195941213934
+      },
+      {
+        "cluster_id": "numpy-template-001-refined-2cbeabcd",
+        "page_count": 23,
+        "page_mean_score": 71.2839751293142,
+        "p10_score": 57.40984743411928,
+        "quality_score": 68.50914959027521
+      },
+      {
+        "cluster_id": "numpy-template-001-refined-cac0bdd9",
+        "page_count": 23,
+        "page_mean_score": 98.8227509266537,
+        "p10_score": 98.03449219819326,
+        "quality_score": 98.66509918096163
+      },
+      {
+        "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+        "page_count": 23,
+        "page_mean_score": 82.74686100582359,
+        "p10_score": 72.28915662650603,
+        "quality_score": 80.65532012996007
+      },
+      {
+        "cluster_id": "cambridge-template-001-refined-40e6987a",
+        "page_count": 23,
+        "page_mean_score": 94.91727254374618,
+        "p10_score": 91.08527131782945,
+        "quality_score": 94.15087229856283
+      },
+      {
+        "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+        "page_count": 22,
+        "page_mean_score": 95.58775519423747,
+        "p10_score": 92.79894046417759,
+        "quality_score": 95.0299922482255
+      },
+      {
+        "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+        "page_count": 23,
+        "page_mean_score": 95.66376646576579,
+        "p10_score": 92.98780487804879,
+        "quality_score": 95.12857414822238
+      },
+      {
+        "cluster_id": "debian-zh-template-001",
+        "page_count": 23,
+        "page_mean_score": 64.93219918400425,
+        "p10_score": 69.92857142857142,
+        "quality_score": 65.93147363291769
+      },
+      {
+        "cluster_id": "python-template-001",
+        "page_count": 23,
+        "page_mean_score": 91.40688123238483,
+        "p10_score": 55.67226890756303,
+        "quality_score": 84.25995876742047
+      },
+      {
+        "cluster_id": "python-zh-template-001",
+        "page_count": 23,
+        "page_mean_score": 99.96064749096054,
+        "p10_score": 99.87893462469734,
+        "quality_score": 99.94430491770791
+      },
+      {
+        "cluster_id": "extra-python-52593369a2",
+        "page_count": 23,
+        "page_mean_score": 100.0,
+        "p10_score": 100.0,
+        "quality_score": 100.0
+      }
+    ]
+  }
+]

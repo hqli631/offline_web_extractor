@@ -1,0 +1,62 @@
+{
+  "config_sha256": "d249a41ca778796df1225be09c1febd19c7ac501c25908d3605b4b69147462bc",
+  "failed": 1,
+  "holdout_processed": false,
+  "model_calls": 0,
+  "saved": 2,
+  "sources": [
+    {
+      "attempts": 1,
+      "bytes": 35396,
+      "content_type": "text/html; charset=utf-8",
+      "decoded_with": "utf-8-sig strict",
+      "error_type": null,
+      "fetched_at": "2026-11-25T13:36:44.645663+00:00",
+      "final_url": "https://go.dev/doc/tutorial/getting-started",
+      "gold_status": "unannotated",
+      "host_seen_in_source_sidecars": false,
+      "http_status": 200,
+      "id": "go-getting-started",
+      "page_title": "Tutorial: Get started with Go - The Go Programming Language",
+      "sha256": "d1ffacbb46505bd21495eedceb66f034d446afcc7fd8549d1f816082ce7c2780",
+      "source": "go-getting-started.html",
+      "source_kind": "real",
+      "split": "validation",
+      "status": "saved",
+      "stratum": "documentation",
+      "template_family": "go-doc",
+      "url": "https://go.dev/doc/tutorial/getting-started"
+    },
+    {
+      "attempts": 1,
+      "bytes": 14455,
+      "content_type": "text/html; charset=UTF-8",
+      "decoded_with": "utf-8-sig strict",
+      "error_type": null,
+      "fetched_at": "2026-11-25T13:36:47.372091+00:00",
+      "final_url": "https://www.gimp.org/about/",
+      "gold_status": "unannotated",
+      "host_seen_in_source_sidecars": false,
+      "http_status": 200,
+      "id": "gimp-about",
+      "page_title": "GIMP - About GIMP",
+      "sha256": "0051cf0dacf467dd446e2d5485e7bde2581433564fa38a995d14cb118bcbf52f",
+      "source": "gimp-about.html",
+      "source_kind": "real",
+      "split": "validation",
+      "status": "saved",
+      "stratum": "help",
+      "template_family": "gimp-content",
+      "url": "https://www.gimp.org/about/"
+    },
+    {
+      "attempts": 1,
+      "error_type": "HTTPError",
+      "id": "ruby-release",
+      "status": "failed",
+      "stratum": "news",
+      "template_family": "ruby-news",
+      "url": "https://www.ruby-lang.org/en/news/2025/03/26/ruby-3-4-2-released/"
+    }
+  ]
+}

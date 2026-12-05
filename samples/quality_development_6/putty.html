@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pandoc - Getting started with pandoc</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pandoc">
+  <meta property="og:title" content="Pandoc - Getting started with pandoc">
+  <meta property="og:description" content="A universal document converter">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Pandoc - Getting started with pandoc">
+  <meta name="twitter:description" content="A universal document converter">
+  <link rel="icon" href="pandoc-icon.svg?v=20261111201213">
+  <link rel="stylesheet" href="css/site.css?v=20261111201213" />
+</head>
+<body>
+  <header>
+    <div id="ukraine">
+      <a href="https://novaukraine.org">Please help Ukraine!</a>
+    </div>
+    <div id="github-sponsors">
+      <a href="https://github.com/users/jgm/sponsorship">Sponsor</a>
+    </div>
+    <div id="paypal">
+      <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+        <input type="hidden" name="cmd" value="_s-xclick">
+        <input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----
+        ">
+        <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" name="submit" alt="PayPal - The safer, easier way to pay online!">
+        <img alt="" style="border:0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+      </form>
+    </div>
+    <span class="big">Pandoc</span>
+    &nbsp;
+    <span class="small">a universal document converter</span>
+  </header>
+  <nav class="navbar">
+    <ul class="navbar">
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html">About</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="installing.html">Installing</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="demos.html">Demos</a>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-expanded="false">
+          Documentation
+        </a>
+        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <li class="nav-item"><a class="dropdown-item" href="getting-started.html">Getting started</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="MANUAL.html">User's Guide</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="MANUAL.pdf">User's Guide (PDF)</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="CONTRIBUTING.html">Contributing</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="faqs.html">FAQ</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="filters.html">Filters</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="lua-filters.html">Lua filters</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="custom-readers.html">Custom readers</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="custom-writers.html">Custom writers</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="pandoc-server.html">pandoc-server</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="epub.html">Making an ebook</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="org.html">Emacs Org mode support</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="jats.html">JATS support</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="typst-property-output.html">Typst property attributes</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="using-the-pandoc-api.html">Using the Pandoc API</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="https://hackage.haskell.org/package/pandoc">API documentation</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="twenty-years-of-pandoc.html">Twenty Years of Pandoc</a></li>
+          <li class="nav-item"><a class="dropdown-item" href="press.html">Press</a></li>
+        </ul>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="help.html">Help</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="extras.html">Extras</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="releases.html">Releases</a>
+      </li>
+      <li>
+      <form action="https://duckduckgo.com/" method="get" id="form-search">
+	<input aria-label="Search" type="text" name="q" id="input-search">
+	<input type="hidden" name="sites" value="pandoc.org">
+	<button id="submit-search">Search</button>
+      </form>
+      </li>
+    </ul>
+  </nav>
+  <div class="container">
+    <main>
+      <h1 class="title">Getting started with pandoc</h1>
+      <p>This document is for people who are unfamiliar with command
+      line tools. Command-line experts can go straight to the <a
+      href="https://pandoc.org/MANUAL.html">User’s Guide</a> or the
+      pandoc man page.</p>
+      <section id="step-1-install-pandoc" class="level1">
+      <h1><a href="#step-1-install-pandoc" class="anchor"
+      aria-hidden="true"></a>Step 1: Install pandoc</h1>
+      <p>First, install pandoc, following the <a
+      href="https://pandoc.org/installing.html">instructions for your
+      platform</a>.</p>
+      </section>
+      <section id="step-2-open-a-terminal" class="level1">
+      <h1><a href="#step-2-open-a-terminal" class="anchor"
+      aria-hidden="true"></a>Step 2: Open a terminal</h1>
+      <p>Pandoc is a command-line tool. There is no graphic user
+      interface. So, to use it, you’ll need to open a terminal
+      window:</p>
+      <ul>
+      <li><p>On OS X, the Terminal application can be found in
+      <code>/Applications/Utilities</code>. Open a Finder window and go
+      to <code>Applications</code>, then <code>Utilities</code>. Then
+      double click on <code>Terminal</code>. (Or, click the spotlight
+      icon in the upper right hand corner of your screen and type
+      <code>Terminal</code> – you should see <code>Terminal</code> under
+      <code>Applications</code>.)</p></li>
+      <li><p>On Windows, you can use either the classic command prompt
+      or the more modern PowerShell terminal. If you use Windows in
+      desktop mode, run the <code>cmd</code> or <code>powershell</code>
+      command from the Start menu. If you use the Windows 8 start screen
+      instead, simply type <code>cmd</code> or <code>powershell</code>,
+      and then run either the “Command Prompt” or “Windows Powershell”
+      application. If you are using <code>cmd</code>, type
+      <code>chcp 65001</code> before using pandoc, to set the encoding
+      to UTF-8.</p></li>
+      <li><p>On Linux, there are many possible configurations, depending
+      on what desktop environment you’re using:</p>
+      <ul>
+      <li>In Unity, use the search function on the <code>Dash</code>,
+      and search for <code>Terminal</code>. Or, use the keyboard
+      shortcut <code>Ctrl-Alt-T</code>.</li>
+      <li>In Gnome, go to <code>Applications</code>, then
+      <code>Accessories</code>, and select <code>Terminal</code>, or use
+      <code>Ctrl-Alt-T</code>.</li>
+      <li>In XFCE, go to <code>Applications</code>, then
+      <code>System</code>, then <code>Terminal</code>, or use
+      <code>Super-T</code>.</li>
+      <li>In KDE, go to <code>KMenu</code>, then <code>System</code>,
+      then <code>Terminal Program (Konsole)</code>.</li>
+      </ul></li>
+      </ul>
+      <p>You should now see a rectangle with a “prompt” (possibly just a
+      symbol like <code>%</code>, but probably including more
+      information, such as your username and directory), and a blinking
+      cursor.</p>
+      <p>Let’s verify that pandoc is installed. Type</p>
+      <pre><code>pandoc --version</code></pre>
+      <p>and hit enter. You should see a message telling you which
+      version of pandoc is installed, and giving you some additional
+      information.</p>
+      </section>
+      <section id="step-3-changing-directories" class="level1">
+      <h1><a href="#step-3-changing-directories" class="anchor"
+      aria-hidden="true"></a>Step 3: Changing directories</h1>
+      <p>First, let’s see where we are. Type</p>
+      <pre><code>pwd</code></pre>
+      <p>on Linux or OSX, or</p>
+      <pre><code>echo %cd%</code></pre>
+      <p>on Windows, and hit enter. Your terminal should print your
+      current working directory. (Guess what <code>pwd</code> stands
+      for?) This should be your home directory.</p>
+      <p>Let’s navigate now to our <code>Documents</code> directory:
+      type</p>
+      <pre><code>cd Documents</code></pre>
+      <p>and hit enter. Now type</p>
+      <pre><code>pwd</code></pre>
+      <p>(or <code>echo %cd%</code> on Windows) again. You should be in
+      the <code>Documents</code> subdirectory of your home directory. To
+      go back to your home directory, you could type</p>
+      <pre><code>cd ..</code></pre>
+      <p>The <code>..</code> means “one level up.”</p>
+      <p>Go back to your <code>Documents</code> directory if you’re not
+      there already. Let’s try creating a subdirectory called
+      <code>pandoc-test</code>:</p>
+      <pre><code>mkdir pandoc-test</code></pre>
+      <p>Now change to the <code>pandoc-test</code> directory:</p>
+      <pre><code>cd pandoc-test</code></pre>
+      <p>If the prompt doesn’t tell you what directory you’re in, you
+      can confirm that you’re there by doing</p>
+      <pre><code>pwd</code></pre>
+      <p>(or <code>echo %cd%</code>) again.</p>
+      <p>OK, that’s all you need to know for now about using the
+      terminal. But here’s a secret that will save you a lot of typing.
+      You can always type the up-arrow key to go back through your
+      history of commands. So if you want to use a command you typed
+      earlier, you don’t need to type it again: just use up-arrow until
+      it comes up. Try this. (You can use down-arrow as well, to go the
+      other direction.) Once you have the command, you can also use the
+      left and right arrows and the backspace/delete key to edit it.</p>
+      <p>Most terminals also support tab completion of directories and
+      filenames. To try this, let’s first go back up to our
+      <code>Documents</code> directory:</p>
+      <pre><code>cd ..</code></pre>
+      <p>Now, type</p>
+      <pre><code>cd pandoc-</code></pre>
+      <p>and hit the tab key instead of enter. Your terminal should fill
+      in the rest (<code>test</code>), and then you can hit enter.</p>
+      <p>To review:</p>
+      <ul>
+      <li><code>pwd</code> (or <code>echo %cd%</code> on Windows) to see
+      what the current working directory is.</li>
+      <li><code>cd foo</code> to change to the <code>foo</code>
+      subdirectory of your working directory.</li>
+      <li><code>cd ..</code> to move up to the parent of the working
+      directory.</li>
+      <li><code>mkdir foo</code> to create a subdirectory called
+      <code>foo</code> in the working directory.</li>
+      <li>up-arrow to go back through your command history.</li>
+      <li>tab to complete directories and file names.</li>
+      </ul>
+      </section>
+      <section id="step-4-using-pandoc-as-a-filter" class="level1">
+      <h1><a href="#step-4-using-pandoc-as-a-filter" class="anchor"
+      aria-hidden="true"></a>Step 4: Using pandoc as a filter</h1>
+      <p>Type</p>
+      <pre><code>pandoc</code></pre>
+      <p>and hit enter. You should see the cursor just sitting there,
+      waiting for you to type something. Type this:</p>
+      <pre><code>Hello *pandoc*!
+
+- one
+- two</code></pre>
+      <p>When you’re finished (the cursor should be at the beginning of
+      the line), type <code>Ctrl-D</code> on OS X or Linux, or
+      <code>Ctrl-Z</code> followed by <code>Enter</code> on Windows. You
+      should now see your text converted to HTML!</p>
+      <pre><code>&lt;p&gt;Hello &lt;em&gt;pandoc&lt;/em&gt;!&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;one&lt;/li&gt;
+&lt;li&gt;two&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      <p>What just happened? When pandoc is invoked without specifying
+      any input files, it operates as a “filter,” taking input from the
+      terminal and sending its output back to the terminal. You can use
+      this feature to play around with pandoc.</p>
+      <p>By default, input is interpreted as pandoc markdown, and output
+      is HTML. But we can change that. Let’s try converting
+      <em>from</em> HTML <em>to</em> markdown:</p>
+      <pre><code>pandoc -f html -t markdown</code></pre>
+      <p>Now type:</p>
+      <pre><code>&lt;p&gt;Hello &lt;em&gt;pandoc&lt;/em&gt;!&lt;/p&gt;</code></pre>
+      <p>and hit <code>Ctrl-D</code> (or <code>Ctrl-Z</code> followed by
+      <code>Enter</code> on Windows). You should see:</p>
+      <pre><code>Hello *pandoc*!</code></pre>
+      <p>Now try converting something from markdown to LaTeX. What
+      command do you think you should use?</p>
+      </section>
+      <section id="step-5-text-editor-basics" class="level1">
+      <h1><a href="#step-5-text-editor-basics" class="anchor"
+      aria-hidden="true"></a>Step 5: Text editor basics</h1>
+      <p>You’ll probably want to use pandoc to convert a file, not to
+      read text from the terminal. That’s easy, but first we need to
+      create a text file in our <code>pandoc-test</code>
+      subdirectory.</p>
+      <p><strong>Important:</strong> To create a text file, you’ll need
+      to use a text editor, <em>not</em> a word processor like Microsoft
+      Word. On Windows, you can use Notepad (in
+      <code>Accessories</code>). On OS X, you can use
+      <code>TextEdit</code> (in <code>Applications</code>). On Linux,
+      different platforms come with different text editors: Gnome has
+      <code>GEdit</code>, and KDE has <code>Kate</code>.</p>
+      <p>Start up your text editor. Type the following:</p>
+      <pre><code>---
+title: Test
+...
+
+# Test!
+
+This is a test of *pandoc*.
+
+- list one
+- list two</code></pre>
+      <p>Now save your file as <code>test1.md</code> in the directory
+      <code>Documents/pandoc-test</code>.</p>
+      <p>Note: If you use plain text a lot, you’ll want a better editor
+      than <code>Notepad</code> or <code>TextEdit</code>. You might want
+      to look at <a href="https://code.visualstudio.com/">Visual Studio
+      Code</a> or <a href="https://www.sublimetext.com/">Sublime
+      Text</a> or (if you’re willing to put in some time learning an
+      unfamiliar interface) <a href="https://www.vim.org">Vim</a> or <a
+      href="https://www.gnu.org/software/emacs">Emacs</a>.</p>
+      </section>
+      <section id="step-6-converting-a-file" class="level1">
+      <h1><a href="#step-6-converting-a-file" class="anchor"
+      aria-hidden="true"></a>Step 6: Converting a file</h1>
+      <p>Go back to your terminal. We should still be in the
+      <code>Documents/pandoc-test</code> directory. Verify that with
+      <code>pwd</code>.</p>
+      <p>Now type</p>
+      <pre><code>ls</code></pre>
+      <p>(or <code>dir</code> if you’re on Windows). This will list the
+      files in the current directory. You should see the file you
+      created, <code>test1.md</code>.</p>
+      <p>To convert it to HTML, use this command:</p>
+      <pre><code>pandoc test1.md -f markdown -t html -s -o test1.html</code></pre>
+      <p>The filename <code>test1.md</code> tells pandoc which file to
+      convert. The <code>-s</code> option says to create a “standalone”
+      file, with a header and footer, not just a fragment. And the
+      <code>-o test1.html</code> says to put the output in the file
+      <code>test1.html</code>. Note that we could have omitted
+      <code>-f markdown</code> and <code>-t html</code>, since the
+      default is to convert from markdown to HTML, but it doesn’t hurt
+      to include them.</p>
+      <p>Check that the file was created by typing <code>ls</code>
+      again. You should see <code>test1.html</code>. Now open this in a
+      browser. On OS X, you can type</p>
+      <pre><code>open test1.html</code></pre>
+      <p>On Windows, type</p>
+      <pre><code>.\test1.html</code></pre>
+      <p>You should see a browser window with your document.</p>
+      <p>To create a LaTeX document, you just need to change the command
+      slightly:</p>
+      <pre><code>pandoc test1.md -f markdown -t latex -s -o test1.tex</code></pre>
+      <p>Try opening <code>test1.tex</code> in your text editor.</p>
+      <p>Pandoc can often figure out the input and output formats from
+      the filename extensions. So, you could have just used:</p>
+      <pre><code>pandoc test1.md -s -o test1.tex</code></pre>
+      <p>Pandoc knows you’re trying to create a LaTeX document, because
+      of the <code>.tex</code> extension.</p>
+      <p>Now try creating a Word document (with extension
+      <code>docx</code>).</p>
+      <p>If you want to create a PDF, you’ll need to have LaTeX
+      installed. (See <a href="https://tug.org/mactex/">MacTeX</a> on OS
+      X, <a href="https://miktex.org">MiKTeX</a> on Windows, or install
+      the texlive package on Linux.) Then do</p>
+      <pre><code>pandoc test1.md -s -o test1.pdf</code></pre>
+      </section>
+      <section id="step-7-command-line-options" class="level1">
+      <h1><a href="#step-7-command-line-options" class="anchor"
+      aria-hidden="true"></a>Step 7: Command-line options</h1>
+      <p>You now know the basics. Pandoc has a lot of options. At this
+      point you can start to learn more about them by reading the <a
+      href="https://pandoc.org/MANUAL.html">User’s Guide</a>.</p>
+      <p>Here’s an example. The <code>--mathml</code> option causes
+      pandoc to convert TeX math into MathML. Type</p>
+      <pre><code>pandoc --mathml</code></pre>
+      <p>then enter this text, followed by <code>Ctrl-D</code>
+      (<code>Ctrl-Z</code> followed by <code>Enter</code> on
+      Windows):</p>
+      <pre><code>$x = y^2$</code></pre>
+      <p>Now try the same thing without <code>--mathml</code>. See the
+      difference in output?</p>
+      <p>If you forget an option, or forget which formats are supported,
+      you can always do</p>
+      <pre><code>pandoc --help</code></pre>
+      <p>to get a list of all the supported options.</p>
+      <p>On OS X or Linux systems, you can also do</p>
+      <pre><code>man pandoc</code></pre>
+      <p>to get the pandoc manual page. All of this information is also
+      in the User’s Guide.</p>
+      <p>If you get stuck, you can always ask questions on the <a
+      href="https://github.com/jgm/pandoc/discussions">discussion
+      forum</a>. But be sure to check the <a
+      href="https://pandoc.org/faqs.html">FAQs</a> first, and search
+      through the forum to see if your question has been answered
+      before.</p>
+      </section>
+    </main>
+    <div id="sidebar">
+      <div id="toc">
+        <ul>
+        <li><a href="#step-1-install-pandoc"
+        id="toc-step-1-install-pandoc">Step 1: Install pandoc</a></li>
+        <li><a href="#step-2-open-a-terminal"
+        id="toc-step-2-open-a-terminal">Step 2: Open a terminal</a></li>
+        <li><a href="#step-3-changing-directories"
+        id="toc-step-3-changing-directories">Step 3: Changing
+        directories</a></li>
+        <li><a href="#step-4-using-pandoc-as-a-filter"
+        id="toc-step-4-using-pandoc-as-a-filter">Step 4: Using pandoc as
+        a filter</a></li>
+        <li><a href="#step-5-text-editor-basics"
+        id="toc-step-5-text-editor-basics">Step 5: Text editor
+        basics</a></li>
+        <li><a href="#step-6-converting-a-file"
+        id="toc-step-6-converting-a-file">Step 6: Converting a
+        file</a></li>
+        <li><a href="#step-7-command-line-options"
+        id="toc-step-7-command-line-options">Step 7: Command-line
+        options</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Vertically centered scrollable modal -->
+    <div id="search-results" class="modal scrollable" tabindex="-1">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+        <span class="modal-title">Search results</span>
+       </div>
+      <div id="search-data" class="modal-body">
+      </div>
+    </div>
+  </div>
+  <script src="js/site.js?v=20261111201213"></script>
+  <script src="https://unpkg.com/lunr@2.3.8/lunr.js" integrity="sha384-Bk+/JFeF5LfOFb2qREw0VxjqqAyi89kSe4lUmGMBfNcSQSXHkIgHdCX2bSmFf/oB" crossorigin="anonymous" defer></script>
+  <script src="js/index.js?v=20261111201213" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"bde19b2d34f0437993f776873c2a4d26","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

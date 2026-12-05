@@ -1,0 +1,33 @@
+{
+  "protocol": "judge-response-json-fence-1.0.0",
+  "status": "offline_validated_pending_new_batch_binding",
+  "scope": "future_development_pilot_only",
+  "accepted_envelopes": ["object", "plain_json", "json_fence", "unlabelled_fence"],
+  "fence_openers": ["```json", "```"],
+  "require_closing_fence": true,
+  "allow_prose": false,
+  "allow_duplicate_keys": false,
+  "allow_nonfinite_constants": false,
+  "allow_json_repair": false,
+  "schema_and_evidence_validator": "unchanged_rubrics_judge.validate_assessment",
+  "historical_result_reclassification": false,
+  "live_execution_enabled": false,
+  "reward_eligible": false,
+  "existing_approval_usage": {
+    "calls": 1,
+    "input_tokens": 5757,
+    "output_tokens": 612,
+    "cost_cny": "0.024615"
+  },
+  "maximum_unspent_approval": {
+    "calls": 3,
+    "input_tokens": 394243,
+    "output_tokens": 8188,
+    "cost_cny": "1.285385"
+  },
+  "planned_unprocessed_case_order": [
+    "dev-python-appetite.source_only",
+    "dev-python-blurb.source_only",
+    "dev-github-blog.source_only"
+  ]
+}

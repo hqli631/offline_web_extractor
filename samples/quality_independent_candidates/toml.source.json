@@ -1,0 +1,10 @@
+{
+  "requested_url": "https://toml.io/en/v1.0.0",
+  "final_url": "https://toml.io/en/v1.0.0",
+  "http_status": 200,
+  "charset": "utf-8",
+  "fetched_at": "2026-11-26T12:41:54.468620+00:00",
+  "bytes": 44035,
+  "sha256": "728a5c13aef1c14d9e3f2ef7ec7f6bcc9f06f51d770101e50ab365307eb219fe",
+  "split": "unassigned"
+}

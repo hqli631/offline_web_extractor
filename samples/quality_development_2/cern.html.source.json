@@ -1,0 +1,7 @@
+{
+  "final_url": null,
+  "http_status": 200,
+  "source_kind": "complete_response_decoded_by_InvokeWebRequest",
+  "split": "development",
+  "requested_url": "http://info.cern.ch/hypertext/WWW/Summary.html"
+}

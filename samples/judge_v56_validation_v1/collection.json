@@ -1,0 +1,31 @@
+{
+  "config_sha256": "6ea2da347a8042ef70c54099d876e7d72e4a84dde6f08f99d4cc000683744fd2",
+  "failed": 0,
+  "holdout_processed": false,
+  "model_calls": 0,
+  "saved": 1,
+  "sources": [
+    {
+      "attempts": 1,
+      "bytes": 18091,
+      "content_type": "text/html; charset=utf-8",
+      "decoded_with": "utf-8-sig strict",
+      "error_type": null,
+      "fetched_at": "2026-11-26T03:30:59.390552+00:00",
+      "final_url": "https://nginx.org/en/docs/beginners_guide.html",
+      "gold_status": "unannotated",
+      "host_seen_in_source_sidecars": false,
+      "http_status": 200,
+      "id": "nginx-beginners",
+      "page_title": "Beginner’s Guide",
+      "sha256": "90f2f8046badec4c41b2b9171862391b94be9d1966a3590dd368663057f58952",
+      "source": "nginx-beginners.html",
+      "source_kind": "real",
+      "split": "validation",
+      "status": "saved",
+      "stratum": "documentation-code",
+      "template_family": "nginx-docs",
+      "url": "https://nginx.org/en/docs/beginners_guide.html"
+    }
+  ]
+}

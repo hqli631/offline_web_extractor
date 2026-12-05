@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Neocities: Create your own free website!</title>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="description"        content="Create and surf awesome websites for free.">
+
+<link rel="canonical" href="https://neocities.org/">
+
+<meta property="og:title"        content="Neocities">
+<meta property="og:type"         content="website">
+<meta property="og:url"          content="https://neocities.org/">
+<meta property="og:image"        content="https://neocities.org/img/og/index.jpg">
+<meta property="og:image:width"  content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card"        content="summary_large_image">
+<meta property="og:description"  content="Create and surf awesome websites for free.">
+
+<link rel="icon" type="image/x-icon" href="/img/favicon.png">
+
+<meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1">
+
+
+  <script>
+  (function() {
+    var themeKey = 'neocities-theme';
+    var storedTheme;
+
+    try {
+      storedTheme = localStorage.getItem(themeKey);
+    } catch (e) {}
+
+    if (storedTheme === 'dark') {
+      document.documentElement.className += ' dark-Mode';
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      if (storedTheme !== 'light') {
+        try {
+          localStorage.setItem(themeKey, 'light');
+        } catch (e) {}
+      }
+
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>
+
+
+  <link href="/css/neo.css" rel="stylesheet" type="text/css" media="all">
+
+  <script src="/js/ui.js"></script>
+</head>
+
+<body class="hp">
+  <a id="new"></a>
+
+  <div class="page">
+
+    <header class="header-Base" role="banner">
+      <nav class="header-Nav clearfix" role="navigation">
+          <a href="#!" title="show small screen nav" class="small-Nav">
+            <img src="/img/nav-Icon.png" alt="navigation icon" />
+          </a>
+          <ul class="h-Nav constant-Nav" role="presentation">
+              <li>
+    <a href="/">Neocities</a>
+  </li>
+    <li>
+      <a href="/browse" id="browse-link">Websites</a>
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          const browseLink = document.getElementById('browse-link');
+
+          if (window.location.pathname === '/browse') {
+            const params = new URLSearchParams(window.location.search);
+            const persistParams = new URLSearchParams();
+            const validPattern = /^[a-zA-Z0-9 ]+$/;
+
+            ['sort_by', 'tag'].forEach(key => {
+              if (params.has(key)) {
+                const value = params.get(key);
+                if (value.length <= 25 && validPattern.test(value)) {
+                  persistParams.set(key, value);
+                }
+              }
+            });
+
+            localStorage.setItem('browseQuery', persistParams.toString());
+          }
+
+          const savedQuery = localStorage.getItem('browseQuery');
+
+          if (savedQuery) {
+            browseLink.href = `/browse?${savedQuery}`;
+          }
+        });
+      </script>
+    </li>
+    <li>
+      <a href="/search">Search</a>
+    </li>
+    <li>
+      <a href="/activity">Activity</a>
+    </li>
+    <li>
+      <a href="/tutorials">Learn</a>
+    </li>
+
+    <li>
+      <a href="/supporter">Support Us<i class="fa fa-heart"></i></i></a>
+    </li>
+
+          </ul>
+
+          <ul class="status-Nav">
+
+              <li>
+                <a href="/signin" class="sign-In">Sign In</a>
+              </li>
+            <li class="theme-NavItem theme-NavItem--iconOnly">
+  <button type="button" class="theme-Toggle theme-Toggle--iconOnly" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+    <i class="fa fa-moon-o" aria-hidden="true"></i>
+  </button>
+</li>
+
+          </ul>
+        </nav>
+
+        
+
+
+<div class="int-Logo hp-Logo">
+<a href="/" title="back to home">
+  <span class="hidden">Neocities.org</span>
+  <img src="/img/neocitieslogo.svg" alt="neocities.org" />
+</a>
+</div>
+
+<section class="header-Intro">
+<h1 class="logo header-Content content">
+  <span class="hidden">Neocities.org</span>
+  <img src="/img/neocities-logo.svg" alt="neocities.org" />
+</h1>
+</section>
+
+<div class="header-Outro">
+<div class="row header-Content content">
+  <div class="col intro">
+    <h2 class="section-header">Create your own free website.<br>Unlimited creativity, zero ads.</h2>
+    <p class="intro-text">
+      Neocities is a social network of <a href="/browse">1,855,100 web sites</a> that are bringing back the lost individual creativity of the web. We offer free static web hosting and tools that allow you to create your own web site. Join us!
+    </p>
+    <ul class="intro-List">
+      <li class="intro-Tools">
+        <span class="intro-Icon"></span>
+        <h3 class="delta">Powerful features to help you build</h3>
+        <p class="base">
+          We’ve made it easy to build your web site and explore other sites. Neocities features an in-browser HTML editor, a <a href="/cli">command line tool</a>, custom domain support, fast site performance, easy file uploading, RSS feeds, and so much more.
+        </p>
+      </li>
+
+      <li class="intro-Social">
+        <span class="intro-Icon"></span>
+        <h3 class="delta">Share your web creation with the world</h3>
+        <p class="base">
+          It's your web site, your vision. Make it as normal or crazy as you want. You're the artist, you're in control.
+        </p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="col signup-Area">
+      <form id="createSiteForm" class="signup-Form" onsubmit="return false">
+        <input type="hidden" name="is_education" value="false">
+        <fieldset class="content">
+          <h2 class="gamma">Sign up for free</h2>
+          <hr />
+            <div class="siteCreateInputs">
+              <label for="create-Input">Username</label>
+              <input type="text" name="prevent_autofill_username" id="prevent_autofill_username" value="" class="prevent-autofill" />
+              <input type="password" name="prevent_autofill_password" id="prevent_autofill_password" value="" class="prevent-autofill" />
+              <input type="text" class="input-Area" id="create-Input" name="username" placeholder="my-site-name" data-placement="left" data-trigger="manual" autocapitalize="off" autocorrect="off" autocomplete="off" />
+              <label for="create-Input" id="domain-name">.neocities.org</label>
+
+              <label for="tags-input">Tags (your interests, site topics)</label>
+              <input type="text" class="input-Area" id="tags-input" name="new_tags_string" placeholder="art, videogames, food, music, programming, gardening, cats" data-placement="left" data-trigger="manual" autocapitalize="off" autocorrect="off" autocomplete="off" />
+
+              <div class="col col-50 signup-column">
+                <label for="password-input">
+                  Password
+                </label>
+                <input type="password" class="input-Area" id="password-input"
+                        name="password" placeholder="password"
+                        data-placement="left" data-trigger="manual"
+                        autocapitalize="off" autocorrect="off" autocomplete="off" />
+                <div class="password-strength"><div class="password-strength-bar"><span></span></div><small class="password-strength-text"></small></div>
+              </div>
+
+              <div class="col col-50">
+                <label for="email-input">
+                  Email
+                </label>
+                <input type="email" class="input-Area"
+                      id="email-input" name="email"
+                      placeholder="me@example.com" data-placement="left"
+                      data-trigger="manual" autocapitalize="off"
+                      autocorrect="off" autocomplete="off" />
+              </div>
+
+              <div class="col col-50 signup-column">
+                <label>
+                  Confirm you are human
+                </label>
+                
+      <script src="https://hcaptcha.com/1/api.js" async defer></script>
+      <div id="captcha_input" class="h-captcha" data-sitekey="ccbaff1a-6ed6-49a4-8ba1-389295218523"></div>
+    
+              </div>
+
+              <div class="col col-50">
+                <div class="signup-submit">
+                  <input type="submit" value="Create My Site" class="btn-Action float-Right" />
+                </div>
+              </div>
+            </div>
+        </fieldset>
+      </form>
+
+  </div> <!-- end .col-50 -->
+
+</div> <!-- end .row -->
+
+</div> <!-- end .header-Outro -->
+
+</header>
+
+<main class="content-Base">
+
+<div class="section featured-Websites">
+<h2 class="delta">Featured Sites</h2>
+<!--
+<div class="nav prev"></div>
+-->
+<ul class="website-Gallery hp-Gallery">
+    <li>
+      <a href="https://bog-body.neocities.org" title="the bog" target="_blank">
+        <img src="/site_screenshots/15/49/bog-body/index.html.540x405.webp" class="neo-SS" alt="the bog" />
+      </a>
+    </li>
+    <li>
+      <a href="https://mossfool.neocities.org" title="MossDen" target="_blank">
+        <img src="/site_screenshots/26/05/mossfool/index.html.540x405.webp" class="neo-SS" alt="MossDen" />
+      </a>
+    </li>
+    <li>
+      <a href="https://aerith.me" title="aerith.me" target="_blank">
+        <img src="/site_screenshots/26/55/amidala/index.html.540x405.webp" class="neo-SS" alt="aerith.me" />
+      </a>
+    </li>
+    <li>
+      <a href="https://nymphblood.neocities.org" title="PRIMORDIAL DUNGEON" target="_blank">
+        <img src="/site_screenshots/12/53/nymphblood/index.html.540x405.webp" class="neo-SS" alt="PRIMORDIAL DUNGEON" />
+      </a>
+    </li>
+    <li>
+      <a href="https://knoxstation.neocities.org" title="☆Knoxie&#39;s World! (๑❛◡❛๑)☆" target="_blank">
+        <img src="/site_screenshots/69/45/knoxstation/index.html.540x405.webp" class="neo-SS" alt="☆Knoxie&#39;s World! (๑❛◡❛๑)☆" />
+      </a>
+    </li>
+    <li>
+      <a href="https://decayedg1rl.neocities.org" title="N3tw_rk.. Neighb0urHo0d ~ DecayedG1rl" target="_blank">
+        <img src="/site_screenshots/13/88/decayedg1rl/index.html.540x405.webp" class="neo-SS" alt="N3tw_rk.. Neighb0urHo0d ~ DecayedG1rl" />
+      </a>
+    </li>
+    <li>
+      <a href="https://mism4tchedsocks.neocities.org" title="mism4tchedsocks" target="_blank">
+        <img src="/site_screenshots/17/62/mism4tchedsocks/index.html.540x405.webp" class="neo-SS" alt="mism4tchedsocks" />
+      </a>
+    </li>
+    <li>
+      <a href="https://greenbox.network" title="Greenbox" target="_blank">
+        <img src="/site_screenshots/37/74/greenbox/index.html.540x405.webp" class="neo-SS" alt="Greenbox" />
+      </a>
+    </li>
+    <li>
+      <a href="https://teethinvitro.neocities.org" title="the weight of comfort" target="_blank">
+        <img src="/site_screenshots/17/95/teethinvitro/index.html.540x405.webp" class="neo-SS" alt="the weight of comfort" />
+      </a>
+    </li>
+    <li>
+      <a href="https://nolove.neocities.org" title="NOLOVE // world of wandering souls" target="_blank">
+        <img src="/site_screenshots/40/02/nolove/index.html.540x405.webp" class="neo-SS" alt="NOLOVE // world of wandering souls" />
+      </a>
+    </li>
+    <li>
+      <a href="https://mortesubitaesuja.neocities.org" title=" Morte Subita " target="_blank">
+        <img src="/site_screenshots/33/11/mortesubitaesuja/index.html.540x405.webp" class="neo-SS" alt=" Morte Subita " />
+      </a>
+    </li>
+    <li>
+      <a href="https://owlroost.neocities.org" title="Beep Bird" target="_blank">
+        <img src="/site_screenshots/34/00/owlroost/index.html.540x405.webp" class="neo-SS" alt="Beep Bird" />
+      </a>
+    </li>
+</ul>
+<!--
+<div class="nav next"></div>
+-->
+<a href="/browse" class="btn-Action float-Right">Browse more sites</a>
+</div>
+
+<div class="section previews">
+<h2 class="delta">Our mission: To make the web fun again by giving you back control of how you express yourself online.</h2>
+
+<div class="row content">
+  <div class="col col-50"><div class="screenshot screenshot-editor"></div></div>
+  <div class="col col-50 text">
+    <h3><i class="fa fa-edit"></i> HTML editor, right in your browser</h3>
+    <p>No tools needed. With our easy-to-use HTML editor, you're ready to start building your awesome website right now.</p>
+    <p>If you'd rather use your favorite desktop editor, no problem. Uploading files is as easy as drag-n-drop.</p>
+  </div>
+</div>
+
+<div class="row content right">
+  <div class="col col-50"><div class="screenshot screenshot-browse"></div></div>
+  <div class="col col-50 text">
+    <h3><i class="fa fa-globe"></i> Welcome back, web surfing</h3>
+    <p>All Neocities sites are viewable and easily surfable in our <a href="/browse">website gallery</a>.</p>
+    <p>Using tags (our version of Web Rings) you can easily discover new sites related to your interests.</p>
+  </div>
+</div>
+
+<div class="row content">
+  <div class="col col-50"><div class="screenshot screenshot-follow"></div></div>
+  <div class="col col-50 text">
+    <h3><i class="fa fa-user-plus"></i> Follow your favorite Neocities sites</h3>
+    <p>Keep track of all your favorite sites by following them. Any changes to the sites automatically show up in your news feed. You'll also see what sites they follow.</p>
+  </div>
+</div>
+
+<div class="row content right">
+  <div class="col col-50"><div class="screenshot screenshot-comment"></div></div>
+  <div class="col col-50 text">
+    <h3><i class="fa fa-comments-o"></i> Web creativity plus community</h3>
+    <p>Interact with your favorite web builders by posting comments, and sharing their sites on your social network of choice.</p>
+  </div>
+</div>
+</div>
+
+<section class="section features">
+  <div class="row">
+    <div class="col col-50">
+      <h3>
+        <i class="fa fa-eye-slash"></i>Zero Advertising, Zero AI Data Selling
+      </h3>
+      <p>
+        <strong>Neocities will never sell your data for AI training or put advertising on your site.</strong> Instead, we are funded directly by people just like you with <a href="/supporter">supporter accounts</a> and <a href="/donate">donations</a>.
+      </p>
+    </div>
+
+    <div class="col col-50">
+      <h3><i class="fa fa-tachometer"></i>Fast Site Loading</h3>
+      <p>Neocities operates our own caching anycast CDN in over a dozen datacenters all over the world to quickly serve your site to visitors with strong SSL and support for HTTP/2. Our strict focus on static web hosting allows us to routinely out-perform the pricey cloud services on reliability, speed and uptime.</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col col-50">
+      <h3><i class="fa fa-wrench"></i>Developer Tools</h3>
+      <p>Our fast static hosting comes with a great in-browser HTML editor, easy file uploading, a <a href="/cli">command line tool</a>, RSS feeds for every site, <a href="/api">APIs</a> for building developer applications, and much more!
+    </div>
+
+    <div class="col col-50">
+      <h3><i class="fa fa-university"></i>Open Source</h3>
+      <p>We <a href="https://github.com/neocities" target="_blank">publish</a> the code that powers the site for inspection. We want to win your trust—not lock you in.</p>
+    </div>
+  </div>
+
+  <div class="col col-100">
+    <div class="row stats">
+      <div class="col col-33">
+        <h2>59,638,548,750</h2>
+        <h3>Site Hits</h3>
+      </div>
+      <div class="col col-33">
+        <h2>16,648,989,689</h2>
+        <h3>Site Visitors</h3>
+      </div>
+      <div class="col col-33">
+        <h2>362,558,796</h2>
+        <h3>Site Updates</h3>
+      </div>
+  </div>
+
+  <div class="col col-100">
+    <div class="row quote">
+        <h3>
+          Rather than a constantly rushing river of information, Neocities sites are like homes where users fix them up, spend time on them, and invite others to visit.
+          <br />
+          <cite>— Rosy Hearts, <a href="https://www.polygon.com/23024357/neocities-social-media-alternative" target="_blank">Polygon</a></cite>
+        </h3>
+    </div>
+  </div>
+</section>
+
+
+<section class="section bottom-signup">
+  <h2>What are you waiting for? <a href="#new">Start building your website now!</a></h2>
+</section>
+
+<footer class="footer-Base" role="contentinfo">
+  <div class="footer-Intro">
+    <div class="footer-Content">
+      <div class="row">
+        <div class="col col-33">
+          <div class="f-Col f-Col-1 clearfix">
+            <span class="footer-icon"></span>
+            <h2 class="delta">Support Us</h2>
+            <p class="tiny">
+              Neocities doesn't have investors. Since 2013, we have been 100% powered by <a href="/supporter">supporters</a> and <a href="/donate">donations</a> from people just like you.
+            </p>
+            <a href="/donate" title="Donate to Neocities" class="action-Link">Donate</a>
+          </div>
+        </div>
+        <div class="col col-33">
+          <div class="f-Col f-Col-2 clearfix">
+            <span class="footer-icon"></span>
+            <h2 class="delta">About Us</h2>
+            <p class="tiny">
+              Neocities is here to bring back the creativity and
+              free expression to the world wide web that made it great.
+            </p>
+            <a href="/about" title="More about Neocities" class="action-Link">More About Us</a>
+          </div>
+        </div>
+        <div class="col col-33">
+          <div class="f-Col f-Col-3 clearfix">
+            <span class="footer-icon"></span>
+            <h2 class="delta">News</h2>
+            <p class="tiny">
+              The latest news on Neocities can be found on our blog.
+            </p>
+            <a href="//blog.neocities.org" title="Read about Neocities news and updates" class="action-Link">Read More Posts</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="footer-Outro">
+  <div class="footer-Content">
+    <div class="row">
+      <p class="tiny col credits">
+        What's new at Neocities? Check the <a href="/log">log</a>.
+      </p>
+      <nav class="footer-Nav col">
+        <ul class="tiny h-Nav">
+          <li><a href="/about">About</a></li>
+          <li><a href="/log">Log</a></li>
+          <li><a href="/donate">Donate</a></li>
+          <li><a href="/cli">CLI</a></li>
+            <li><a href="/api">API</a></li>
+          <li><a href="http://status.neocitiesops.net/">Status</a></li>
+          <li><a href="/terms" rel="nofollow">Terms</a></li>
+          <li><a href="/contact" rel="nofollow">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</aside>
+
+</footer>
+  </div>
+  <script src="/js/zxcvbn-ts-core.js"></script>
+  <script src="/js/zxcvbn-ts-common.js"></script>
+  <script src="/js/password_strength.js"></script>
+  <script>setupPasswordStrength(document.getElementById('password-input'))</script>
+  <script src="/js/theme.js"></script>
+<script src="/js/app.js"></script>
+<script>
+
+  document.getElementById('createSiteForm').addEventListener('submit', function(obj) {
+    fetch('/create_validate_all', {method: 'POST', body: new URLSearchParams(new FormData(obj.target))}).then(function(res) {
+      return res.json()
+    }).then(function(errors) {
+      if(errors.length == 0) {
+        if(window.passwordStrongEnough && !passwordStrongEnough(document.getElementById('password-input'))) return
+        fetch('/create', {method: 'POST', body: new URLSearchParams(new FormData(obj.target))}).then(function(res) {
+          return res.json()
+        }).then(function(res) {
+          if(document.querySelector('input[name=is_education]').value == 'true') {
+            window.location.href = '/tutorial'
+          } else {
+            window.location.href = '/welcome'
+          }
+        })
+      } else {
+        for(var i=0; i<errors.length;i++) {
+          if(errors[i][0] == 'captcha') {
+            var captchaDiv = document.getElementById('captcha_input')
+            if(captchaDiv) {
+              captchaDiv.setAttribute('data-original-title', errors[i][1])
+              captchaDiv.setAttribute('data-placement', 'left')
+              showTooltip(captchaDiv)
+            }
+          } else {
+            var error = errors[i][1]
+            document.querySelectorAll('input[name="'+errors[i][0]+'"]').forEach(function(ele) {
+              ele.setAttribute('data-original-title', error)
+              showTooltip(ele)
+            })
+          }
+        }
+      }
+    })
+  })
+
+  document.querySelectorAll('input[type=text],input[type=password],input[type=email]').forEach(function(input) {
+    ['change', 'focusout'].forEach(function(eventType) {
+      input.addEventListener(eventType, function(obj) {
+        var body = new URLSearchParams({field: obj.target.name, value: obj.target.value, is_education: document.querySelector('input[name=is_education]').value})
+
+        fetch('/create_validate', {method: 'POST', body: body}).then(function(res) {
+          return res.json()
+        }).then(function(res) {
+          if(res.result == 'ok') {
+            return hideTooltip(obj.target)
+          }
+
+          obj.target.setAttribute('data-original-title', res.error)
+          showTooltip(obj.target)
+        })
+      })
+    })
+  })
+</script>
+
+</body>
+
+
+</html>

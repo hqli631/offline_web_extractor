@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AsciiDoc</title>
+<link rel="stylesheet" href="./assets/css/main.css">
+
+<link rel="canonical" href="https://asciidoc.org/">
+<meta property="og:url" content="https://asciidoc.org/">
+<meta name="description" content="AsciiDoc is a human-readable, text editor-friendly document format evolved from plain text markup conventions and semantically analogous to XML schemas like DocBook.">
+<meta property="og:description" content="AsciiDoc is a human-readable, text editor-friendly document format evolved from plain text markup conventions and semantically analogous to XML schemas like DocBook.">
+<meta property="og:site_name" content="asciidoc.org">
+<meta property="og:type" content="article">
+<meta name="author" content="AsciiDoc Working Group">
+<meta name="og:article:author" content="AsciiDoc Working Group">
+<meta property="og:title" content="AsciiDoc">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://asciidoc.org/assets/img/asciidoc-og.png">
+<meta property="og:image:height" content="1250">
+<meta property="og:image:width" content="2500">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/asciidoc-logo-apple-touch-180.png">
+<link rel="icon" type="image/png" sizes="196x196" href="/assets/img/asciidoc-logo-196.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/asciidoc-logo-192.png" />
+<link rel="icon" type="image/png" sizes="128x128" href="/assets/img/asciidoc-logo-128.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/img/asciidoc-logo-96.png" />
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/img/asciidoc-logo-64.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/asciidoc-logo-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/asciidoc-logo-16.png" />
+<link rel="icon" type="image/svg+xml" href="/assets/img/asciidoc-logo.svg">
+<link rel="icon" type="image/png" href="/assets/img/asciidoc-logo-48.png">
+<link rel="shortcut icon" href="/assets/img/favicon.ico">
+<link rel="manifest" href="/manifest.json">
+<link rel="mask-icon" href="/assets/img/asciidoc-logo-mask.svg" color="#1f8197">
+<meta name="msapplication-TileColor" content="#1f8197">
+<meta name="theme-color" content="#1f8197">
+
+</head>
+<body>
+<header class="header">
+  <nav>
+    <div class="logo"><img src="./assets/img/asciidoc-horizontal-white.svg" alt="AsciiDoc Logo"/></div>
+    <div class="navbar-mobile">
+      <img src="./assets/img/asciidoc-horizontal-color.svg" alt="AsciiDoc Logo"/>
+      <img class="close" src="./assets/img/close.svg"/>
+      <img class="open" src="./assets/img/menu.svg"/>
+    </div>
+    <ul class="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#compare">Compare</a></li>
+      <li><a href="#specifications">Specifications</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#docs">Docs</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="main">
+  <section class="hero">
+    <h1>Publish presentation-rich content from a concise and comprehensive authoring format.</h1>
+    <div class="content">
+      <div class="paragraph">
+<p>AsciiDoc is a plain text markup language for writing technical content.
+It&#8217;s packed with semantic elements and equipped with features to modularize and reuse content.
+AsciiDoc content can be composed using a text editor, managed in a version control system, and published to multiple output formats.</p>
+</div>
+<div class="paragraph">
+<p><a href="#try" class="button">Get started</a>
+<a href="https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/" class="button invert" target="_blank" rel="noopener">Quick Reference</a></p>
+</div>
+<div class="imageblock ">
+  <picture class="content">
+    <source srcset="./assets/img/intellij-asciidoc-editor.webp" type="image/webp">
+    <source srcset="./assets/img/intellij-asciidoc-editor.png" type="image/png">
+    <img src="./assets/img/intellij-asciidoc-editor.png" alt="IntelliJ AsciiDoc Plugin in action"/>
+  </picture>
+</div>
+    </div>
+  </section>
+  <section class="users">
+    <h2>Trusted by developers and technical writers worldwide</h2>
+    <div class="content">
+      
+        <div class="ulist unstyled companies">
+<ul class="unstyled">
+<li>
+<p><span class="image"><img src="./assets/img/couchbase-logo-white.svg" alt="couchbase logo white"></span></p>
+</li>
+<li>
+<p><span class="image"><img src="./assets/img/mulesoft-logo-white.svg" alt="mulesoft logo white"></span></p>
+</li>
+<li>
+<p><span class="image vmware"><img src="./assets/img/vmware-logo-white.svg" alt="vmware logo white"></span></p>
+</li>
+<li>
+<p><span class="image"><img src="./assets/img/neo4j-logo-white.svg" alt="neo4j logo white"></span></p>
+</li>
+<li>
+<p><span class="image"><img src="./assets/img/redhat-logo-white.svg" alt="redhat logo white"></span></p>
+</li>
+<li>
+<p><span class="image"><img src="./assets/img/cloudbees-logo-white.svg" alt="cloudbees logo white"></span></p>
+</li>
+</ul>
+</div>
+      
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="columns">
+      <div class="column">
+        <h2>One language, multiple outputs</h2>
+        
+          <h3>Publish READMEs, books, and everything in between</h3>
+        
+        <div class="content">
+          
+            
+              <div class="paragraph">
+<p>AsciiDoc provides all the semantic elements you need to write and publish technical books.
+You&#8217;ll also find AsciiDoc to be an ideal fit for documentation.
+And yet, it&#8217;s simple enough to use for READMEs or taking notes.
+Explore the possibilities by browsing these screenshots.</p>
+</div>
+            
+          
+            
+          
+        </div>
+      </div>
+      <div class="column">
+        
+          
+        
+          
+            
+  <div class="tabset">
+    <div class="select">
+      <select>
+        
+          <option value="tabset1_docs_site">Docs Site</option>
+        
+          <option value="tabset1_article">Article</option>
+        
+          <option value="tabset1_book">Book</option>
+        
+          <option value="tabset1_slides">Slides</option>
+        
+          <option value="tabset1_readme">README</option>
+        
+          <option value="tabset1_man_page">man page</option>
+        
+      </select>
+    </div>
+    <div class="ulist tabs">
+      <ul>
+        
+          <li>
+            <p><a id="tabset1_docs_site"></a>Docs Site</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset1_article"></a>Article</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset1_book"></a>Book</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset1_slides"></a>Slides</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset1_readme"></a>README</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset1_man_page"></a>man page</p>
+          </li>
+        
+      </ul>
+    </div>
+    <div class="content">
+      
+        <div class="tab-pane" aria-labelledby="tabset1_docs_site">
+          
+            <div class="imageblock ">
+  <picture class="content">
+    <source srcset="./assets/img/docs-site-mulesoft.webp" type="image/webp">
+    <source srcset="./assets/img/docs-site-mulesoft.png" type="image/png">
+    <img src="./assets/img/docs-site-mulesoft.png" alt="docs site mulesoft"/>
+  </picture>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset1_article">
+          
+            <div class="imageblock ">
+  <picture class="content">
+    <source srcset="./assets/img/blog-openliberty.webp" type="image/webp">
+    <source srcset="./assets/img/blog-openliberty.png" type="image/png">
+    <img src="./assets/img/blog-openliberty.png" alt="blog openliberty"/>
+  </picture>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset1_book">
+          
+            <div class="imageblock book">
+  <picture class="content">
+    <source srcset="./assets/img/book-taming-thymeleaf.webp" type="image/webp">
+    <source srcset="./assets/img/book-taming-thymeleaf.png" type="image/png">
+    <img src="./assets/img/book-taming-thymeleaf.png" alt="book taming thymeleaf"/>
+  </picture>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset1_slides">
+          
+            <div class="imageblock ">
+  <picture class="content">
+    <source srcset="./assets/img/slide-deck-java9-to-13.webp" type="image/webp">
+    <source srcset="./assets/img/slide-deck-java9-to-13.png" type="image/png">
+    <img src="./assets/img/slide-deck-java9-to-13.png" alt="slide deck java9 to 13"/>
+  </picture>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset1_readme">
+          
+            <div class="imageblock ">
+  <picture class="content">
+    <source srcset="./assets/img/readme-jekyll-asciidoc.webp" type="image/webp">
+    <source srcset="./assets/img/readme-jekyll-asciidoc.png" type="image/png">
+    <img src="./assets/img/readme-jekyll-asciidoc.png" alt="readme jekyll asciidoc"/>
+  </picture>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset1_man_page">
+          
+            <div class="imageblock ">
+  <picture class="content">
+    <source srcset="./assets/img/man-page-git-for-each-ref.webp" type="image/webp">
+    <source srcset="./assets/img/man-page-git-for-each-ref.png" type="image/png">
+    <img src="./assets/img/man-page-git-for-each-ref.png" alt="man page git for each ref"/>
+  </picture>
+</div>
+
+          
+        </div>
+      
+    </div>
+  </div>
+
+          
+        
+      </div>
+    </div>
+  </section>
+  <section class="try">
+    <div class="container">
+      <h2 id="try">Try AsciiDoc now!</h2>
+      
+        <h3>Experience the magic of a lightweight markup language</h3>
+      
+      <div class="content">
+        
+          <div class="paragraph">
+<p>When you write in AsciiDoc, you use plain text.
+That means the bulk of what you type are the words you want to communicate.
+You only add markup characters when you need to encode meaning that can&#8217;t otherwise be inferred.
+For example, a section title starts with a series of equals signs and an unordered list item begins with one or more asterisks.
+<span class="attn">Try writing AsciiDoc in the editor below to see for yourself!</span></p>
+</div>
+        
+        <div class="toggleset">
+          <div class="toggle">
+            <a class="is-active" id="toggle1_asciidoc">AsciiDoc</a>
+            <a id="toggle1_preview">Preview</a>
+          </div>
+          <div class="content" id=editor>
+            <div class="is-active" aria-labelledby="toggle1_asciidoc" id="editorCode">
+              <pre style="display: none">= Hello, AsciiDoc!
+
+This is an interactive editor.
+Use it to try https://asciidoc.org[AsciiDoc].
+
+== Section Title
+
+* A list item
+* Another list item
+
+[,ruby]
+----
+puts &#39;Hello, World!&#39;
+----</pre>
+            </div>
+            <div aria-labelledby="toggle1_preview" id="editorPreview"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="compare">
+    <h2 id="compare">How AsciiDoc stacks up</h2>
+    
+      <h3>Compare AsciiDoc to other markup languages</h3>
+    
+    <div class="content">
+      
+        
+          <div class="paragraph">
+<p>AsciiDoc is designed to strike a balance between systematic, machine-oriented syntax and natural language.
+This design affords AsciiDoc the ability to capture and encode nearly all the semantics of a highly-structured language while still being readable in source form.</p>
+</div>
+        
+      
+        
+          <div class="paragraph">
+<p>Want to see how AsciiDoc stacks up against alternatives?
+Browse the sample documents in this section to compare.</p>
+</div>
+        
+      
+        
+      
+      
+        
+      
+        
+      
+        
+          
+  <div class="tabset">
+    <div class="select">
+      <select>
+        
+          <option value="tabset12_docbook">DocBook</option>
+        
+          <option value="tabset12_markdown">Markdown</option>
+        
+          <option value="tabset12_dita">DITA</option>
+        
+          <option value="tabset12_restructuredtext">restructuredText</option>
+        
+          <option value="tabset12_html">HTML</option>
+        
+      </select>
+    </div>
+    <div class="ulist tabs">
+      <ul>
+        
+          <li>
+            <p><a id="tabset12_docbook"></a>DocBook</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset12_markdown"></a>Markdown</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset12_dita"></a>DITA</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset12_restructuredtext"></a>restructuredText</p>
+          </li>
+        
+          <li>
+            <p><a id="tabset12_html"></a>HTML</p>
+          </li>
+        
+      </ul>
+    </div>
+    <div class="content">
+      
+        <div class="tab-pane" aria-labelledby="tabset12_docbook">
+          
+            <h4>DocBook</h4>
+<div class="editor from">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset2index.xml"></a>index.xml</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset2index.xml">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-xml" data-lang="xml">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;book xmlns="http://docbook.org/ns/docbook" xmlns:xl="http://www.w3.org/1999/xlink" version="5.0" xml:lang="en"&gt;
+  &lt;info&gt;
+    &lt;title&gt;Book Title&lt;/title&gt;
+    &lt;date&gt;2022-01-15&lt;/date&gt;
+    &lt;author&gt;
+      &lt;personname&gt;
+        &lt;firstname&gt;Doc&lt;/firstname&gt;
+        &lt;surname&gt;Writer&lt;/surname&gt;
+      &lt;/personname&gt;
+      &lt;email&gt;doc@example.org&lt;/email&gt;
+    &lt;/author&gt;
+    &lt;authorinitials&gt;DW&lt;/authorinitials&gt;
+    &lt;revhistory&gt;
+      &lt;revision&gt;
+        &lt;revnumber&gt;2.0.1&lt;/revnumber&gt;
+        &lt;date&gt;2022-01-15&lt;/date&gt;
+        &lt;authorinitials&gt;DW&lt;/authorinitials&gt;
+      &lt;/revision&gt;
+    &lt;/revhistory&gt;
+    &lt;cover role="front"&gt;
+      &lt;mediaobject&gt;
+        &lt;imageobject&gt;
+          &lt;imagedata fileref="cover.png" contentwidth="1050" contentdepth="1600"/&gt;
+        &lt;/imageobject&gt;
+      &lt;/mediaobject&gt;
+    &lt;/cover&gt;
+  &lt;/info&gt;
+  &lt;preface&gt;
+    &lt;title&gt;Preface&lt;/title&gt;
+    &lt;simpara&gt;The story behind the story.&lt;/simpara&gt;
+  &lt;/preface&gt;
+  &lt;chapter xml:id="_chapter_title"&gt;
+    &lt;title&gt;Chapter Title&lt;/title&gt;
+    &lt;simpara&gt;
+      A paragraph with &lt;emphasis role="strong"&gt;bold&lt;/emphasis&gt; and &lt;emphasis&gt;italic&lt;/emphasis&gt; text.
+    &lt;/simpara&gt;
+    &lt;figure&gt;
+      &lt;title&gt;Image title&lt;/title&gt;
+      &lt;mediaobject&gt;
+        &lt;imageobject&gt;
+          &lt;imagedata fileref="an-image.jpg" align="center"/&gt;
+        &lt;/imageobject&gt;
+        &lt;textobject&gt;&lt;phrase&gt;An image&lt;/phrase&gt;&lt;/textobject&gt;
+      &lt;/mediaobject&gt;
+    &lt;/figure&gt;
+    &lt;simpara&gt;
+      The &lt;literal&gt;&amp;lt;link&amp;gt;&lt;/literal&gt; tag is used for source-to-source links, like &lt;xref xl:href="a-book.xml"&gt;a book&lt;/xref&gt;, and external links, like &lt;xref xl:href="https://eclipse.org"&gt;Eclipse&lt;/xref&gt;.
+    &lt;/simpara&gt;
+    &lt;note&gt;
+      &lt;simpara&gt;One of five built-in admonition block types.&lt;/simpara&gt;
+    &lt;/note&gt;
+  &lt;/chapter&gt;
+  &lt;chapter xml:id="_another_chapter_title"&gt;
+    &lt;title&gt;Another Chapter Title&lt;/title&gt;
+    &lt;literallayout class="monospaced"&gt;A preformatted paragraph is represented by the &amp;lt;literallayout&amp;gt; tag.&lt;/literallayout&gt;
+    &lt;simpara&gt;
+      The following program listing contains a Ruby function named &lt;literal&gt;hello&lt;/literal&gt; that prints &lt;quote role="double"&gt;Hello, World!&lt;/quote&gt;.
+    &lt;/simpara&gt;
+    &lt;programlisting language="ruby" linenumbering="numbered"&gt;def hello name = 'World'
+  puts "Hello, #{name}!"
+end&lt;/programlisting&gt;
+    &lt;simpara&gt;That&amp;#8217;s all she wrote!&lt;/simpara&gt;
+  &lt;/chapter&gt;
+&lt;/book&gt;</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>DocBook is an <strong>XML schema</strong> for writing books and manuals about technical subjects.
+It has an extensive catalog of tags for denoting content structures and elements.
+Although <strong>well-supported by tools</strong>, writing in DocBook is tedious because the <strong>content is overshadowed</strong> by the markup, there are <strong>a lot of tags</strong> to remember, and <strong>XML indentation</strong> can be a major distraction.</p>
+</div>
+<h4>AsciiDoc</h4>
+<div class="editor to">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset3index.adoc"></a>index.adoc</p>
+            </li>
+          
+            <li>
+              <p><a id="tabset3chapter-1.adoc"></a>chapter-1.adoc</p>
+            </li>
+          
+            <li>
+              <p><a id="tabset3chapter-2.adoc"></a>chapter-2.adoc</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset3index.adoc">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">= Book Title
+Doc Writer &lt;doc@example.org&gt;
+v2.0.1, 2022-01-15
+:doctype: book
+:front-cover-image: cover.png[,1050,1600]
+
+[preface]
+== Preface
+
+The story behind the story.
+
+include::chapter-1.adoc[leveloffset=1]
+
+include::chapter-2.adoc[leveloffset=1]</code></pre>
+</div>
+</div>
+          </div>
+        
+          <div class="tab-pane" aria-labelledby="tabset3chapter-1.adoc">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">= Chapter Title
+
+A paragraph with *bold* and _italic_ text.
+
+.Image title
+image::an-image.jpg[align=center]
+
+The `xref` macro is used for source-to-source links, like xref:a-book.adoc[].
+An external link to https://eclipse.org[Eclipse].
+
+NOTE: One of five built-in admonition block types.</code></pre>
+</div>
+</div>
+          </div>
+        
+          <div class="tab-pane" aria-labelledby="tabset3chapter-2.adoc">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">= Another Chapter Title
+
+ Text indented by one space is preformatted.
+
+The following source code block contains a Ruby function named `hello` that prints "`Hello, World!`".
+
+[%linenums,ruby]
+----
+def hello name = 'World'
+  puts "Hello, #{name}!"
+end
+----
+
+That's all she wrote!</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p><strong>Content is the central focus</strong> in AsciiDoc.
+The document starts off with <strong>no ceremonial prologue</strong>, much of the structure is inferred from its <strong>line-oriented</strong> arrangement, there&#8217;s <strong>no indentation</strong> needed, and content is marked up with <strong>shorthand notations</strong> instead of XML tags.
+And yet, you can still produce DocBook from AsciiDoc to tie into existing toolchains.</p>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset12_markdown">
+          
+            <h4>Markdown</h4>
+<div class="editor from">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset4index.md"></a>index.md</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset4index.md">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-markdown" data-lang="markdown"># Heading 1
+
+A paragraph with **bold** and *italic* text.
+A link to [Eclipse](https://eclipse.org).
+A reusable link to [GitLab](gitlab).
+
+![An image](an-image.png)
+
+## Heading 2
+
+* Unordered list item
+  * Nest items by aligning marker with text of parent item
+* Another unordered list item
+
+**NOTE:** An admonition can be emulated using a bold label.
+
+### Heading 3
+
+    Text indented by four spaces is preformatted.
+
+A code block with a Ruby function named `hello` that prints “Hello, World!”:
+
+```ruby
+def hello name = 'World'
+  puts "Hello, #{name}!"
+end
+```
+
+[gitlab]: https://gitlab.com</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>Markdown is a <strong>lightweight</strong> markup language for producing HTML.
+Markdown builds on basic <strong>plain text conventions</strong> for formatting content.
+While approachable to a broad audience, it <strong>stops short</strong> of being a technical writing language.
+The need for <strong>syntax extensions</strong> quickly enters the picture.
+In reality, Markdown is the basis for a variety of markup languages that often <strong>deviate widely</strong>.</p>
+</div>
+<h4>AsciiDoc</h4>
+<div class="editor to">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset5index.adoc"></a>index.adoc</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset5index.adoc">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">= Document Title
+:toc:
+:url-gitlab: https://gitlab.eclipse.org
+
+A paragraph with *bold* and _italic_ text.
+A link to https://eclipse.org[Eclipse].
+A reusable link to {url-gitlab}[GitLab].
+
+image::an-image.png[An image,800]
+
+== Section title
+
+* Unordered list item
+** Add another marker to make a nested item
+* Another unordered list item
+
+NOTE: One of five built-in admonition block types.
+
+=== Subsection title
+
+ Text indented by one space is preformatted.
+
+A source block with a Ruby function named `hello` that prints "`Hello, World!`":
+
+[,ruby]
+----
+def hello name = 'World'
+  puts "Hello, #{name}!"
+end
+----</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>AsciiDoc appears <strong>strikingly similar</strong> to Markdown, making way for an easy transition.
+Where AsciiDoc shines is in <strong>its depth</strong>.
+AsciiDoc provides all the essential elements in <strong>technical writing</strong> out of the box.
+<strong>No variants</strong> needed.
+Its syntax can be elaborated without having to fundamentally change the language, assuring users that it&#8217;s still <strong>standard AsciiDoc</strong>.</p>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset12_dita">
+          
+            <h4>DITA</h4>
+<div class="editor from">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset6index.dita"></a>index.dita</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset6index.dita">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-html" data-lang="html">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd"&gt;
+&lt;topic id="required_id"&gt;
+  &lt;title&gt;Topic Title&lt;/title&gt;
+  &lt;shortdesc&gt;A brief description of topic.&lt;/shortdesc&gt;
+
+  &lt;body&gt;
+    &lt;section id="section_title"&gt;
+      &lt;title&gt;Section title&lt;/title&gt;
+
+      &lt;p&gt;A paragraph with &lt;b&gt;bold&lt;/b&gt; and &lt;i&gt;italic&lt;/i&gt; text.&lt;/p&gt;
+
+      &lt;fig&gt;
+        &lt;title&gt;Image title&lt;/title&gt;
+        &lt;image href="an-image.jpg" align="center" alt="An image"/&gt;
+      &lt;/fig&gt;
+
+      &lt;p&gt;The &lt;codeph&gt;&amp;lt;xref&amp;gt;&lt;/codeph&gt; tag is used for source-to-source links, like &lt;xref href="a-topic.dita"/&gt;, and external links.
+      An external link, &lt;xref href="https://eclipse.org" format="html" scope="external"&gt;Eclipse&lt;/xref&gt;, has to specify the format and scope.&lt;/p&gt;
+
+      &lt;pre frame="all"&gt;A preformatted paragraph is represented by the &amp;lt;pre&amp;gt; tag.&lt;/pre&gt;
+
+      &lt;p&gt;The following source code block contains a Ruby function named &lt;codeph&gt;hello&lt;/codeph&gt; that prints &lt;q&gt;Hello, World!&lt;/q&gt;.&lt;/p&gt;
+
+      &lt;codeblock outputclass="language-ruby"&gt;def hello name = 'World'
+  puts "Hello, #{name}!"
+end&lt;/codeblock&gt;
+    &lt;/section&gt;
+
+    &lt;section id="sibling_section_title"&gt;
+      &lt;title&gt;Sibling section title&lt;/title&gt;
+      &lt;p&gt;DITA doesn't have nested sections.&lt;/p&gt;
+    &lt;/section&gt;
+  &lt;/body&gt;
+&lt;/topic&gt;</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>DITA is an <strong>XML schema</strong> for representing a broad range of information.
+Its architecture encourages <strong>content modularity</strong> and reuse, <strong>portable references</strong>, and <strong>controlled extension</strong> of its vocabulary.
+These goals are met using a <strong>complex system</strong> of XML tags, concepts, and toolchains.
+DITA&#8217;s complexity means it has a substantial learning curve and is <strong>sparsely supported</strong>.</p>
+</div>
+<h4>AsciiDoc</h4>
+<div class="editor to">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset7index.adoc"></a>index.adoc</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset7index.adoc">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">= Topic Title
+:description: A brief description of topic.
+
+== Section title
+
+A paragraph with *bold* and _italic_ text.
+
+.Image title
+image::an-image.jpg[align=center]
+
+The `xref` macro is used for source-to-source links, like xref:a-topic.adoc[].
+An external link to https://eclipse.org[Eclipse].
+
+ Text indented by one space is preformatted.
+
+The following source code block contains a Ruby function named `hello` that prints "`Hello, World!`".
+
+[,ruby]
+----
+def hello name = 'World'
+  puts "Hello, #{name}!"
+end
+----
+
+=== Subsection title
+
+AsciiDoc supports nested sections.</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>AsciiDoc fits the same architectural goals into an <strong>XML-free</strong> package and is <strong>widely supported</strong>.
+Documents can be partitioned into <strong>units of content</strong> and reused with the include directive.
+Document references are defined <strong>source-to-source</strong> and translated into links between published files.
+Syntax extensions invite <strong>new markup and integrations</strong> while keeping the language consistent.</p>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset12_restructuredtext">
+          
+            <h4>restructuredText</h4>
+<div class="editor from">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset8index.rst"></a>index.rst</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset8index.rst">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-rst" data-lang="rst">**************
+Document Title
+**************
+
+Section title
+=============
+
+A paragraph with **bold** and *italic* text.
+An external link to `Eclipse &lt;https://eclipse.org&gt;`_.
+A reusable link to `GitLab`_.
+
+.. image:: /images/an-image.png
+   :height: 600
+   :width: 800
+   :alt: An image
+
+Subsection title
+----------------
+
+* Unordered list item
+
+  * Nest items by aligning marker with text of parent item
+
+* Another unordered list item
+
+.. note:: One of two supported admonition block types.
+
+Sub-subsection title
+^^^^^^^^^^^^^^^^^^^^
+
+::
+
+  Preformatted text must be indented by two spaces and follow a text block that ends with the :: marker.
+
+The following source code block contains a Ruby function named ``hello`` that prints "Hello, World!".
+
+.. code-block:: ruby
+
+   def hello name = 'World'
+     puts "Hello, #{name}!"
+   end
+
+.. _GitLab: https://gitlab.eclipse.org</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>reStructuredText is <strong>plain text markup</strong> for use in docstrings and formal documentation.
+It offers an extensible syntax for producing structured output.
+It&#8217;s <strong>line-oriented</strong> design keeps the content clear and the separation of blocks evident.
+However, its reliance on <strong>indentation</strong>, non-traditional notation, and <strong>syntax variations</strong> make the language <strong>esoteric</strong> and hard for newcomers to grasp.</p>
+</div>
+<h4>AsciiDoc</h4>
+<div class="editor to">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset9index.adoc"></a>index.adoc</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset9index.adoc">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">= Document Title
+:imagesdir: images
+:url-gitlab: https://gitlab.eclipse.org
+
+== Section title
+
+A paragraph with *bold* and _italic_ text.
+An external link to https://eclipse.org[Eclipse].
+A reusable link to {url-gitlab}[GitLab].
+
+image::an-image.png[An image,800]
+
+=== Subsection title
+
+* Unordered list item
+** Add another marker to make a nested item
+* Another unordered list item
+
+NOTE: One of five built-in admonition block types.
+
+==== Sub-subsection title
+
+ Text indented by one space is preformatted.
+
+The following source code block contains a Ruby function named `hello` that prints "`Hello, World!`".
+
+[,ruby]
+----
+def hello name = 'World'
+  puts "Hello, #{name}!"
+end
+----</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>AsciiDoc aims to provide an <strong>easy-to-read</strong>, what-you-see-is-what-you-get syntax.
+It attains this goal by making most <strong>indentation insignificant</strong>, using clear block boundaries, and relying on <strong>conventional notation</strong>.
+AsciiDoc is composed of <strong>a few patterns</strong>, such as delimited blocks, macros, and formatting pairs.
+A newcomer can pick up the syntax mostly by intuition alone.</p>
+</div>
+
+          
+        </div>
+      
+        <div class="tab-pane" aria-labelledby="tabset12_html">
+          
+            <h4>HTML</h4>
+<div class="editor from">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset10index.html"></a>index.html</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset10index.html">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-html" data-lang="html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Docs | Document Title&lt;/title&gt;
+    &lt;meta name="keywords" content="comparison, sample"&gt;
+    &lt;link rel="stylesheet" href="css/doc.css"&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header class="navbar"&gt;
+      &lt;div class="logo"&gt;&lt;img src="logo.svg" alt="ACME"&gt;&lt;/div&gt;
+      &lt;nav class="main"&gt;
+        &lt;ul&gt;
+          &lt;li&gt;&lt;a href="products.html"&gt;Products&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="resources.html"&gt;Resources&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href="company.html"&gt;Company&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+      &lt;article class="doc"&gt;
+        &lt;header&gt;
+          &lt;h1&gt;Document Title&lt;/h1&gt;
+          &lt;p class="by-line"&gt;
+            &lt;span class="author"&gt;Doc Writer&lt;/span&gt;
+          &lt;/p&gt;
+        &lt;/header&gt;
+        &lt;section class="body"&gt;
+          &lt;p&gt;
+            A paragraph with &lt;strong&gt;bold&lt;/strong&gt; and &lt;em&gt;italic&lt;/em&gt; text.
+            A link to &lt;a href="https://eclipse.org"&gt;Eclipse&lt;/a&gt;.
+          &lt;/p&gt;
+          &lt;figure&gt;
+            &lt;img src="an-image.jpg" alt="An image" width="800"&gt;
+          &lt;/figure&gt;
+          &lt;section id="section-title"&gt;
+            &lt;h2&gt;Section title&lt;/h2&gt;
+            &lt;ul&gt;
+              &lt;li&gt;&lt;span&gt;Unordered list item&lt;/span&gt;&lt;/li&gt;
+              &lt;ul&gt;
+                &lt;li&gt;&lt;span&gt;Use a nested &lt;code&gt;&amp;lt;ul&amp;gt;&lt;/code&gt; tag to create a nested item&lt;/span&gt;&lt;/li&gt;
+              &lt;/ul&gt;
+              &lt;li&gt;&lt;span&gt;Second unordered list item&lt;/span&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+            &lt;div class="admonition note"&gt;
+              &lt;span class="label"&gt;NOTE&lt;/span&gt;
+              &lt;div class="content"&gt;
+                &lt;p&gt;
+                  An admonition can be emulated using a bold label and some CSS.
+                &lt;/p&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;section id="subsection-title"&gt;
+              &lt;h3&gt;Subsection title&lt;/h3&gt;
+              &lt;pre&gt;Text inside a &amp;lt;pre&amp;gt; tag is preformatted.&lt;/pre&gt;
+              &lt;p&gt;
+                A code block with a Python function named &lt;code&gt;hello&lt;/code&gt; that prints &lt;q&gt;Hello, World&lt;/q&gt;:
+              &lt;/p&gt;
+              &lt;pre class="source"&gt;&lt;code data-lang="ruby"&gt;def hello name = 'World'
+  puts "Hello, #{name}!"
+end&lt;/code&gt;&lt;/pre&gt;
+            &lt;/section&gt;
+          &lt;/section&gt;
+        &lt;/section&gt;
+      &lt;/article&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;
+      &lt;div class="company-info"&gt;...&lt;/div&gt;
+      &lt;div class="links"&gt;...&lt;/div&gt;
+    &lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>As the most basic <strong>building block</strong> of the web, HTML gives structure to <strong>web content</strong>.
+But it also assumes a lot of <strong>presentation responsibilities</strong>.
+It&#8217;s rare to find an HTML document focused solely on content.
+Its forte is in assembling <strong>high fidelity web pages</strong>, not as a technical writing format.
+It has all the <strong>ceremony of XML</strong> with only a fraction of its presentation-agnostic semantics.</p>
+</div>
+<h4>AsciiDoc</h4>
+<div class="editor to">
+  <div class="editor-frame">
+    <div class="editor-header">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+  <div class="editor-content">
+    <div class="tabset">
+      <div class="ulist tabs">
+        <ul>
+          
+            <li>
+              <p><a id="tabset11index.adoc"></a>index.adoc</p>
+            </li>
+          
+        </ul>
+      </div>
+      <div class="content">
+        
+          <div class="tab-pane" aria-labelledby="tabset11index.adoc">
+            <div class="listingblock editor">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">= Document Title
+Doc Writer
+:keywords: comparison, sample
+:url-gitlab: https://gitlab.eclipse.org
+
+A paragraph with *bold* and _italic_ text.
+A link to https://eclipse.org[Eclipse].
+A reusable link to {url-gitlab}[GitLab].
+
+image::an-image.jpg[An image,800]
+
+== Section title
+
+* Unordered list item
+** Add another marker to make a nested item
+* Another unordered list item
+
+NOTE: One of five built-in admonition block types.
+
+=== Subsection title
+
+ Text indented by one space is preformatted.
+
+A source block with a Ruby function named `hello` that prints "`Hello, World!`":
+
+[,ruby]
+----
+def hello name = 'World'
+  puts "Hello, #{name}!"
+end
+----</code></pre>
+</div>
+</div>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<div class="paragraph">
+<p>Although AsciiDoc was initially conceived as a DocBook shorthand, it&#8217;s now mostly used to <strong>generate HTML</strong>.
+By producing the HTML, content is <strong>not impacted by redesigns</strong> and <strong>content variations</strong>, like slides or eBooks, can be created from the same source.
+AsciiDoc processors bundle a <strong>stylesheet</strong> that requires <strong>no web development</strong> to achieve a professional look.</p>
+</div>
+
+          
+        </div>
+      
+    </div>
+  </div>
+
+        
+      
+    </div>
+  </section>
+  <section class="specifications">
+    <div class="container">
+      <h2 id="specifications">Specification process</h2>
+      
+        <h3>Governed by a language specification, always evolving</h3>
+      
+      <div class="content">
+        
+          
+            <div class="paragraph">
+<p>The AsciiDoc Language specification was launched to ensure that AsciiDoc continues to evolve and that it&#8217;s processed consistently by implementations across language runtimes, authoring environments, and application integrations.
+The specification is managed and governed by the <a href="https://gitlab.eclipse.org/eclipse/asciidoc-lang/asciidoc-lang">AsciiDoc Language project</a> and, at a higher level, by the <a href="https://asciidoc-wg.eclipse.org">AsciiDoc Working Group</a> at the Eclipse Foundation.
+Development of the specification is currently underway.</p>
+</div>
+          
+        
+          
+            <div class="paragraph actions">
+<p><a href="https://asciidoc-wg.eclipse.org/projects/" class="action engage">Get involved</a>
+<a href="https://chat.asciidoc.org" class="action chat">Join the conversation</a></p>
+</div>
+          
+        
+      </div>
+    </div>
+  </section>
+  <section class="tools">
+    <h2 id="tools">A growing ecosystem</h2>
+    
+      <h3>AsciiDoc Tools &amp; Support</h3>
+    
+    <div class="content">
+      <div class="cards">
+        
+          
+        
+          
+            
+              <div class="card">
+                <div class="openblock card">
+<div class="content">
+<h3 id="_author" class="discrete">Author</h3>
+<div class="paragraph">
+<p>Write, validate, and preview your AsciiDoc content in your favorite text editor, IDE, or browser.</p>
+</div>
+<div class="paragraph">
+<p><a href="https://gitlab.eclipse.org/eclipse-wg/asciidoc-wg/asciidoc.org/-/blob/main/awesome-asciidoc.adoc#author" class="action">Explore</a></p>
+</div>
+</div>
+</div>
+              </div>
+            
+              <div class="card">
+                <div class="openblock card">
+<div class="content">
+<h3 id="_convert" class="discrete">Convert</h3>
+<div class="paragraph">
+<p>Convert AsciiDoc documents to HTML, DocBook, PDF, and more using an AsciiDoc processor.</p>
+</div>
+<div class="paragraph">
+<p><a href="https://gitlab.eclipse.org/eclipse-wg/asciidoc-wg/asciidoc.org/-/blob/main/awesome-asciidoc.adoc#convert" class="action">Explore</a></p>
+</div>
+</div>
+</div>
+              </div>
+            
+              <div class="card">
+                <div class="openblock card">
+<div class="content">
+<h3 id="_publish" class="discrete">Publish</h3>
+<div class="paragraph">
+<p>Publish content using site generators or build tools that understand how to process AsciiDoc.</p>
+</div>
+<div class="paragraph">
+<p><a href="https://gitlab.eclipse.org/eclipse-wg/asciidoc-wg/asciidoc.org/-/blob/main/awesome-asciidoc.adoc#publish" class="action">Explore</a></p>
+</div>
+</div>
+</div>
+              </div>
+            
+          
+        
+      </div>
+      
+        
+          <div class="paragraph">
+<p><a href="https://gitlab.eclipse.org/eclipse-wg/asciidoc-wg/asciidoc.org/-/blob/main/awesome-asciidoc.adoc" class="explore action">More Awesome AsciiDoc</a></p>
+</div>
+        
+      
+        
+      
+    </div>
+  </section>
+  <section class="docs">
+    <h2 id="docs">Get started with AsciiDoc today</h2>
+    
+    <div class="content">
+      
+        
+          <div class="paragraph actions">
+<p><a href="https://docs.asciidoctor.org/asciidoc/latest">View Documentation</a>
+<a href="https://chat.asciidoc.org" class="action chat">Join the chat</a></p>
+</div>
+        
+      
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="asciidoc">
+    <div class="category brand">
+      <div class="logo">
+        <img src="./assets/img/asciidoc-horizontal-white-tm.svg" alt="AsciiDoc&reg; Logo" />
+      </div>
+    </div>
+    <div class="category work">
+      <ul>
+        <li><a href="https://asciidoc-wg.eclipse.org/">Working Group</a></li>
+        <li><a href="https://projects.eclipse.org/projects/asciidoc.asciidoc-lang">Language Project</a></li>
+      </ul>
+    </div>
+    <div class="category documentation">
+      <ul>
+        <li><a href="https://docs.asciidoctor.org/asciidoc/latest/">Documentation</a></li>
+        <li><a href="https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/">Syntax Quick Reference</a></li>
+      </ul>
+    </div>
+    <div class="category ecosystem">
+      <ul>
+        <li><a href="https://gitlab.eclipse.org/eclipse-wg/asciidoc-wg/asciidoc.org/-/blob/main/awesome-asciidoc.adoc#convert">Processors</a></li>
+        <li><a href="https://gitlab.eclipse.org/eclipse-wg/asciidoc-wg/asciidoc.org/-/blob/main/awesome-asciidoc.adoc">Ecosystem</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="eclipse">
+    <div class="category foundation">
+      <h4>Eclipse Foundation</h4>
+      <ul>
+        <li><a href="https://www.eclipse.org/org/">About Us</a></li>
+        <li><a href="https://www.eclipse.org/org/foundation/contact.php">Contact Us</a></li>
+        <li><a href="https://www.eclipse.org/donate">Donate</a></li>
+        <li><a href="https://www.eclipse.org/membership/">Members</a></li>
+        <li><a href="https://www.eclipse.org/org/documents/">Governance</a></li>
+        <li><a href="https://www.eclipse.org/org/documents/Community_Code_of_Conduct.php">Code of Conduct</a></li>
+        <li><a href="https://www.eclipse.org/artwork/">Logo and Artwork</a></li>
+        <li><a href="https://www.eclipse.org/org/foundation/directors.php">Board of Directors</a></li>
+      </ul>
+    </div>
+    <div class="category legal">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="https://www.eclipse.org/legal/privacy.php">Privacy Policy</a></li>
+        <li><a href="https://www.eclipse.org/legal/termsofuse.php">Terms of Use</a></li>
+        <li><a href="https://www.eclipse.org/legal/copyright.php">Copyright Agent</a></li>
+        <li><a href="https://www.eclipse.org/legal/epl-2.0/">Eclipse Public License</a></li>
+        <li><a href="https://www.eclipse.org/legal/">Legal Resources</a></li>
+      </ul>
+    </div>
+    <div class="category links">
+      <h4>Useful Links</h4>
+      <ul>
+        <li><a href="https://bugs.eclipse.org/bugs/">Report a Bug</a></li>
+        <li><a href="//help.eclipse.org/">Documentation</a></li>
+        <li><a href="https://www.eclipse.org/contribute/">How to Contribute</a></li>
+        <li><a href="https://www.eclipse.org/mail/">Mailing Lists</a></li>
+        <li><a href="https://www.eclipse.org/forums/">Forums</a></li>
+        <li><a href="//marketplace.eclipse.org">Marketplace</a></li>
+      </ul>
+    </div>
+    <div class="category other">
+      <h4>Other</h4>
+      <ul>
+        <li><a href="https://www.eclipse.org/ide/">IDE and Tools</a></li>
+        <li><a href="https://www.eclipse.org/projects">Projects</a></li>
+        <li><a href="https://www.eclipse.org/org/workinggroups/">Working Groups</a></li>
+        <li><a href="https://www.eclipse.org/org/research/">Research@Eclipse</a></li>
+        <li><a href="https://www.eclipse.org/security/">Report a Vulnerability</a></li>
+        <li><a href="https://status.eclipse.org">Service Status</a></li>
+      </ul>
+    </div>
+    <div class="copyright">
+      <p>
+        <span class="made">Made with AsciiDoc.</span>
+        <span class="copy">Copyright &copy; Eclipse Foundation.</span>
+        <span class="rights">Code licensed <a href="https://gitlab.eclipse.org/eclipse-wg/asciidoc-wg/asciidoc.org/-/blob/HEAD/LICENSE.adoc">EPL-2.0</a>, content <a href="https://gitlab.eclipse.org/eclipse-wg/asciidoc-wg/asciidoc.org/-/blob/HEAD/LICENSE.adoc">CC-BY-4.0</a>.</span>
+        <span class="trademarks">AsciiDoc&reg; and AsciiDoc Language&trade; are trademarks of the Eclipse Foundation, Inc.</span>
+      </p>
+    </div>
+    <div class="social">
+      <ul>
+        <li><a class="social-media-link twitter" href="https://twitter.com/EclipseFdn"></a></li>
+        <li><a class="social-media-link facebook" href="https://www.facebook.com/eclipse.org"></a></li>
+        <li><a class="social-media-link youtube" href="https://www.youtube.com/user/EclipseFdn"></a></li>
+        <li><a class="social-media-link linkedin" href="https://www.linkedin.com/company/eclipse-foundation"></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="./assets/js/main.bundle.js"></script>
+</body>
+</html>

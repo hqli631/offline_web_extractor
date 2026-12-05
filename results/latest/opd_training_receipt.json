@@ -1,0 +1,28 @@
+{
+  "round": 3,
+  "labels": 34,
+  "replay": 15,
+  "steps": 26,
+  "parameter_delta": 1335.9188894033432,
+  "metrics": {
+    "method": "OPD round 3",
+    "score100": 85.41701916567372,
+    "page_coverage": 0.610242309675202,
+    "severe_rate": 0.15311909262759923,
+    "mean_steps": 8.478260869565217,
+    "p95_steps": 11,
+    "successful_mean_steps": 6.666666666666667,
+    "successes": 9,
+    "success_rate": 0.3333333333333333,
+    "scored_clusters": 23,
+    "fixed_clusters": 27,
+    "unsafe_publications": 1,
+    "fallback_rate": 0.5652173913043478,
+    "execution_rate": 1.0,
+    "invalid_actions": 0,
+    "input_tokens": 190866,
+    "action_tokens": 195,
+    "evaluation_seconds": 183.92752553150058,
+    "path": "/data/project3-realweb-v9/run9/opd/round-3/adapter"
+  }
+}

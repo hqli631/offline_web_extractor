@@ -1,0 +1,12 @@
+{
+  "version": "four-model-original-quality-v8",
+  "status": "original_evaluation_scores",
+  "formula": "quality_score = original v8 score100",
+  "input": "unchanged original v8 quality scores of exactly these four models",
+  "output": "original five-dimensional quality; not percent accuracy",
+  "limitations": "development comparison with Teacher silver references",
+  "original_results_sha256": {
+    "v10": "1754da32814cb20a8250ec5fa2daaf3bb1816903536ce8fe132ed0c0e0d2a335",
+    "v11": "08afb04f160a721d246bf3c48becfe9207b7ff1a39e14f1a098a6a01c86508a5"
+  }
+}

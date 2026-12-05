@@ -1,0 +1,9 @@
+{
+  "requested_url": "https://ffmpeg.org/index.html",
+  "final_url": "https://ffmpeg.org/index.html",
+  "http_status": 200,
+  "charset": "utf-8",
+  "bytes": 94482,
+  "sha256": "eb05a116f038291f13f2f4c4bcd4ad362201cd93f2cd584f3344027cffbc1e67",
+  "fetched_at": "2026-11-26T13:20:49.660913+00:00"
+}

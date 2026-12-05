@@ -1,0 +1,48 @@
+{
+  "specs": [
+    [
+      "flask-database",
+      "documentation-code",
+      "//div[@id=\"inner-text\"]",
+      "//h1",
+      ""
+    ],
+    [
+      "postgres",
+      "news",
+      "//div[@class=\"post-content\"]",
+      "//h1",
+      "./div[contains(@class,\"sharedaddy\")]"
+    ],
+    [
+      "putty",
+      "help",
+      "//article",
+      "//h1",
+      ""
+    ],
+    [
+      "cern",
+      "bare-body",
+      "//div[@id=\"main\"]",
+      "//h1",
+      ""
+    ],
+    [
+      "sqlite-quirks",
+      "list",
+      "//main",
+      "//h1",
+      ""
+    ],
+    [
+      "markdown",
+      "table-footnote",
+      "//div[@id=\"html-scraping\"]",
+      "//h1",
+      ""
+    ]
+  ],
+  "split": "development",
+  "label_origin": "Assistant source-only transcription with controlled defects; not human gold"
+}

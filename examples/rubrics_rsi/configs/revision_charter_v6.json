@@ -1,0 +1,53 @@
+{
+  "version": "charter-v6-historical-methods-20261208",
+  "status": "offline_prototype_not_training_adopted",
+  "max_candidates_per_round": 4,
+  "max_active_supplements": 1,
+  "penalty_cap": 0.1,
+  "source_credit_weight": 0.2,
+  "credit": "all_edit",
+  "minimum_discovery": {
+    "positive_pages": 3,
+    "positive_clusters": 2,
+    "correct_pages": 2,
+    "correct_clusters": 2
+  },
+  "minimum_specific_calibration": {
+    "witness_pages": 4,
+    "witness_clusters": 2
+  },
+  "methods": [
+    {
+      "id": "code_omission",
+      "expression": "0.1 * code_missing",
+      "witness": "missing_source_code",
+      "available_round": 1
+    },
+    {
+      "id": "body_omission",
+      "expression": "min(missing_mass, 0.1)",
+      "witness": "missing_source_block",
+      "available_round": 1
+    },
+    {
+      "id": "content_displacement",
+      "expression": "0.1 * min(missing_mass, extra_mass)",
+      "witness": "missing_source_block",
+      "available_round": 2
+    },
+    {
+      "id": "structure_loss",
+      "expression": "min(typed_loss * 0.1, 0.1)",
+      "witness": "verified_structure_loss",
+      "available_round": 2
+    }
+  ],
+  "unimplemented_evidence": [
+    "order_loss_requires_two_source_positions",
+    "duplicate_mass_requires_output_and_reference_multiplicity",
+    "pure_extra_requires_semantic_exclusion_evidence",
+    "title_loss_requires_title_role_evidence"
+  ],
+  "unknown_action": "abstain_and_record_no_new_clause",
+  "replacement": "replace_one_supplement_only_after_validation_never_append_unboundedly"
+}

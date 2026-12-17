@@ -3,3 +3,5 @@
 *.md text eol=lf
 results/** -text
 samples/** -text
+# Preserve deployed RSI source bytes for source_provenance.json verification.
+examples/rubrics_rsi/scripts/** -text whitespace=cr-at-eol

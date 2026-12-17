@@ -1,0 +1,12 @@
+{
+  "source_artifact": "v6_continuous_sft_20261208",
+  "files": {
+    "analysis.json": "bebc128ae88a3589facb1c14eeb645ca37cb54fa3fdda80eedfe7d0544a5bc5b",
+    "page_evidence.json": "b9333cc96ab908bd87a664cac643a5b548a34c65b42914cb0d94231464896b83",
+    "penalty_audit.json": "b8a9259f5dbdb918fc545a9e402f9ae7c8a7cd3ea29d62c30f9a5d152af11456",
+    "remote/run/result.json": "4a4435c1dd9edfcb73d644731ffea9c7c9889678c746eead426f30463ee391a2",
+    "remote/run/R1_calibration.json": "93902cc84162582d6bd81e4c9b669334e3e9db8c3f28d3e2fd78002b27f3476e",
+    "remote/run/R2_calibration.json": "f651d96f5df0f8b6aa166bdd66f00ebed9cf95cc93356153bfbd09c659c2c59c"
+  },
+  "export": "summary and representative output evidence; source artifact unchanged"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "VERIFIED",
+  "groups": 38,
+  "routes": 152,
+  "max_error": 1.3877787807814457e-17,
+  "positive_tasks": 6,
+  "positive_pages_with_source_records": 42,
+  "versions": {
+    "f9ce5e3ba3721604f9b2d6c5c8c2843ba03e12a8874e0fdf272aaf0672df7dc8": {
+      "expression": "0.1 * code_missing",
+      "groups": 35,
+      "source_gradient_groups": 6
+    },
+    "047ab28fc8f86fc71262036de4aa6ccd5aba4adcf206da2426f3f20e1a009b52": {
+      "expression": "0.1 * code_missing",
+      "groups": 3,
+      "source_gradient_groups": 1
+    }
+  },
+  "qualification": "Frozen source/silver arithmetic replay, not semantic validation or causal credit proof."
+}

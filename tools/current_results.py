@@ -16,6 +16,8 @@ def main():
         page=page.replace('</html>','<p><a href="opd_memory/index.html">最新OPD效率专项训练：结果与失败分析</a></p></html>')
     if (OUT/'opd_repair/index.html').exists():
         page=page.replace('</html>','<p><a href="opd_repair/index.html">OPD修复方向专项：最新训练结果</a></p></html>')
+    if (ROOT/'results/rubrics_rsi/summary.json').exists():
+        page=page.replace('</html>','<h2>Rubrics反馈驱动的条例RSI</h2><p>选定权重质量90.98、平均6.39步；末Actor91.86、7.48步，仅作诊断。<a href="../rubrics_rsi/README.md">结果与证据</a></p></html>')
     (OUT/'index.html').write_text(page,encoding='utf8')
     if not (OUT/'opd_memory/results.json').exists():
         text=(v12/'FINAL_REPORT.md').read_text(encoding='utf8').replace('OPD（原 OPD／新工具）','OPD')

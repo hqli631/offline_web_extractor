@@ -1,0 +1,13 @@
+{
+  "origin": "V6 deployed training sources, 2026-12-08",
+  "sha256": {
+    "v6_train.py": "bda10ecac61181ee4a957926db7d6212f695f7bab5fd77ef91616b12cbca8a06",
+    "v6_evidence.py": "21bae0938b64508793233fa3d1713674806b7b3cb73318c7b6c7ebdb0d39e56b",
+    "v3_data.py": "5ac8b5cb6c08d1c69713022e971d79b21fdf88ddfae1ac7ea94b4b662e0f3410",
+    "v3_rules.py": "8d870ea8e95fc4e65206f49976d7200e5a44d0c7c5dfc01a5cc9626ed385e278",
+    "reward_core.py": "b905fe7d5908950acb1c873a788bea18730ca7d4f91acbe8f397e9566fd09fe7",
+    "charter_revision.py": "3338e1f11646a080eb6fed89542354a8b556db54124bcce980fa24f2fb6af141",
+    "baseline_precheck.py": "b87237c649a21918dcbeb39b756b9f1d1ceea640dd18584935e508e03d35b68c"
+  },
+  "notes": "Scripts copied byte-for-byte. Training config paths replaced with placeholders; charter retains original experiment metadata."
+}

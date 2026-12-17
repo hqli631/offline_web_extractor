@@ -1,0 +1,16 @@
+{
+  "version": "rubrics-rsi-public-20261217",
+  "files": {
+    "calibration.json": "422fe44558e8aa001f7b251562710114044f3322f1690658126e8aa279b174ae",
+    "cluster_results.json": "5b1203d170e2c06b2f712d52673245669cc1ca27d23aeaed2d8e233f29c76096",
+    "page_examples.json": "a357fbc8d878757b1bfed27beeb5a27dd06f4f9a00e74f29ccd7fb5689d9e60e",
+    "penalty_audit.json": "e7260c5407faa66eaaf95658a20f275376827f78c149e03c5eb5af56000679e6",
+    "R1_decision.json": "980c2a9581d595bc1bc01264becabb1ad7688677fdd22e902a5b783188d50267",
+    "R2_decision.json": "57fc5a6918955d3c3407e0304f7718536f81da4de7e42a7f9189e61186fd63f7",
+    "README.md": "83753b6d39abd3535f8ca3c3e6adb19be2d7ebf26df00053b83c0b96c33e4648",
+    "revision_boundary_after.json": "4a5ec12f1c23390c6ba649ab2e595efad70ce0d4653ddd1b01e58740912d457b",
+    "revision_boundary_before.json": "4a5ec12f1c23390c6ba649ab2e595efad70ce0d4653ddd1b01e58740912d457b",
+    "source_receipt.json": "ef311d5080dcdf898c69d0159f8447d23371ba079c5492ce77a80a2af1d7686f",
+    "summary.json": "9cb8c1c0e43f7c0f6882edf0d1de80d77cd154442ae051c6a8e97a247602f0df"
+  }
+}

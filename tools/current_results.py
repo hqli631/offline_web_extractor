@@ -1,6 +1,7 @@
 """Export compact, offline-verifiable current results; no network/GPU calls."""
 import json,shutil,hashlib
 from pathlib import Path
+from tools.report_text import public_text
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'results/latest'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
@@ -10,7 +11,9 @@ def main():
         verify();return
     for n in ('comparison.csv','comparison.json','quality_components.json','quality_score_definition.json','FINAL_REPORT.md','index.html'):
         shutil.copy2(v11/n,OUT/n)
-    strategy='当前主方案采用共享Actor：每种方案共享模型参数，各簇分别搜索并发布自己的规则。逐簇独立适配保留为补充实验；经用户确认，本页继续采用上一轮23簇527页结果。此选择综合质量、搜索效率和训练维护成本，不代表共享方式在全部指标上占优。'
+        if (OUT/n).suffix in ('.md','.html','.csv'):
+            (OUT/n).write_bytes(public_text((OUT/n).read_text(encoding='utf8')).encode('utf8'))
+    strategy='主对照比较基础模型、SFT、SFT＋GRPO与OPD在同一工具协议下的质量和交互成本。各方案使用统一策略模型，根据任务状态独立选择和验证提取配置；按任务独立适配的结果作为补充实验单独报告。'
     report=OUT/'FINAL_REPORT.md';text=report.read_text(encoding='utf8');heading,rest=text.split(chr(10),1)
     report.write_text(heading+chr(10)*2+strategy+chr(10)+rest,encoding='utf8')
     # No links into local-only outputs on the published page.
@@ -21,11 +24,11 @@ def main():
     if (OUT/'opd_repair/index.html').exists():
         page=page.replace('</html>','<p><a href="opd_repair/index.html">OPD修复方向专项：最新训练结果</a></p></html>')
     if (ROOT/'results/rubrics_rsi/summary.json').exists():
-        page=page.replace('</html>','<h2>Rubrics反馈驱动的条例RSI</h2><p>选定权重质量90.98、平均6.39步；末Actor91.86、7.48步，仅作诊断。<a href="../rubrics_rsi/README.md">结果与证据</a></p></html>')
+        page=page.replace('</html>','<h2>Rubrics反馈驱动的奖励校准</h2><p>选定权重质量90.98、平均6.39步；训练末权重91.86、7.48步，仅作诊断。<a href="../rubrics_rsi/README.md">结果与证据</a></p></html>')
     (OUT/'index.html').write_text(page,encoding='utf8')
     if not (OUT/'opd_memory/results.json').exists():
         text=(v12/'FINAL_REPORT.md').read_text(encoding='utf8').replace('OPD（原 OPD／新工具）','OPD')
-        (OUT/'OPD_EFFICIENCY_REPORT.md').write_text(text,encoding='utf8')
+        (OUT/'OPD_EFFICIENCY_REPORT.md').write_text(public_text(text),encoding='utf8')
     sources={
         'base.jsonl':ROOT/'outputs/realweb_training.v10/downloaded/run10/development-base.jsonl',
         'sft.jsonl':ROOT/'outputs/realweb_training.v10/downloaded/run10/development-SFT.jsonl',

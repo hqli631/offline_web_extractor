@@ -26,7 +26,7 @@ def main():
     raw=OUT/'downloaded/run11/results.json';raw_hash=digest(raw)
     prior_path=ROOT/'outputs/realweb_training.v10/downloaded/run10/results.json';prior_hash=digest(prior_path)
     r=json.loads(raw.read_bytes());p=json.loads(prior_path.read_bytes())
-    variants=[('Qwen3-8B 基础模型',p['base']),('SFT',p['sft']),('SFT＋GRPO',p['grpo']),('OPD',r['baseline'])]
+    variants=[('基础模型',p['base']),('SFT',p['sft']),('SFT＋GRPO',p['grpo']),('OPD',r['baseline'])]
     paths=[prior_path.parent/'development-base.jsonl',prior_path.parent/'development-SFT.jsonl',
         prior_path.parent/'development-GRPO.jsonl',raw.parent/'development-OPD-original-newtools.jsonl']
     rows=[];component_evidence=[];ids=None
@@ -51,9 +51,9 @@ def main():
     (OUT/'comparison.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf8')
     with (OUT/'comparison.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-    md=['# 四个模型的最终对照','',
-        '主对照仅保留新工具下的Qwen3-8B基础模型、SFT、SFT＋GRPO和OPD。相同23个开发簇、527页；原始质量分和搜索步数未改。本次仅更新展示，无训练、无API调用。','',
-        '| 模型 | 质量分↑ | 平均搜索步数↓ | 每簇平均秒数↓ |',
+    md=['# Agent 后训练：质量与交互成本对照','',
+        '主对照仅保留新工具下的基础模型、SFT、SFT＋GRPO和OPD。相同23个开发任务、527页；原始质量分和搜索步数未改。本次仅更新展示，无训练、无API调用。','',
+        '| 模型 | 质量分↑ | 平均搜索步数↓ | 平均时间（秒）↓ |',
         '|---|---:|---:|---:|']
     for x in rows:md.append(f"| {x['model']} | {x['quality_score']:.2f} | {x['mean_steps']:.2f} | {x['mean_seconds']:.2f} |")
     md+=['','## 结果怎么理解','',
@@ -61,16 +61,16 @@ def main():
         'SFT＋GRPO的原始质量高于基础模型和SFT，相对基础模型平均步骤减少约20.7%；相对SFT则多约6.2%的步骤。',
         'OPD的原始质量最高（92.14），但平均8.52步也是四者中最多。当前证据体现质量与搜索效率之间的取舍，不能说OPD同时最省步骤。','',
         '## 质量分计算说明','',
-        '质量分直接使用原始评测结果。完整性35%、纯净度30%、结构20%、标题7.5%、格式7.5%；每簇按80%页面均分＋20%低十分位汇总，再对簇平均。质量分不是准确率。','',
+        '质量分直接使用原始评测结果。完整性35%、纯净度30%、结构20%、标题7.5%、格式7.5%；每个任务按80%页面均分＋20%低十分位汇总，再对任务平均。质量分不是准确率。','',
         '## 质量分拆解：页面均分与第十分位','',
-        '| 模型 | 页面均分的簇平均 | 第十分位的簇平均 | 80%均分贡献 | 20%第十分位贡献 | 最终质量分 |',
+        '| 模型 | 页面均分的任务平均 | 第十分位的任务平均 | 80%均分贡献 | 20%第十分位贡献 | 最终质量分 |',
         '|---|---:|---:|---:|---:|---:|']
     for x in rows:md.append(f"| {x['model']} | {x['cluster_mean_page_score']:.4f} | {x['cluster_mean_p10_score']:.4f} | {x['mean_weighted_contribution']:.4f} | {x['p10_weighted_contribution']:.4f} | {x['quality_score']:.4f} |")
     md+=['',
-        '先在每个簇内部计算页面均分与第十分位，再对23个簇等权平均；不是把527页混在一起计算，也不是取23个簇分数的第十分位。两部分均使用未四舍五入的原值，加权后与当前质量分一致。',
-        '第十分位采用nearest-rank：将簇内页面得分从低到高排序，取第ceil(页面数×10%)个分数。这批每簇22或23页，因此取第3低分；它反映较差页面的质量水平，不是最差10%页面的平均分。逐簇原值与源文件哈希见quality_components.json。','',
+        '先在每个任务内部计算页面均分与第十分位，再对23个任务等权平均；不是把527页混在一起计算，也不是取23个任务分数的第十分位。两部分均使用未四舍五入的原值，加权后与当前质量分一致。',
+        '第十分位采用nearest-rank：将任务内页面得分从低到高排序，取第ceil(页面数×10%)个分数。这批每个任务22或23页，因此取第3低分；它反映较差页面的质量水平，不是最差10%页面的平均分。逐任务原值与源文件哈希见quality_components.json。','',
         '## 质量补充证据','',
-        '| 模型 | 合格页面覆盖率 | 严重缺陷比例 | 错误发布簇数 |','|---|---:|---:|---:|']
+        '| 模型 | 合格页面覆盖率 | 严重缺陷比例 | 错误发布任务数 |','|---|---:|---:|---:|']
     for x in rows:md.append(f"| {x['model']} | {x['qualified_page_coverage']:.2%} | {x['severe_rate']:.2%} | {x['unsafe_publications']} |")
     md+=['','## 范围与记录','',
         '开发集用于检查点选择，不能称新独立测试。Teacher逐页参考为silver，不是人工真值；单次实验不能证明统计显著性。',

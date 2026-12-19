@@ -1,33 +1,51 @@
-# 当前结构与复现
+# 项目结构与运行指南
 
-训练42簇965页；开发23个可评分簇527页。另4个固定开发簇缺可靠参考，未纳入均分。网页HTML位于项目外web_corpus_10k_v1，任务清单保留于outputs/realweb_training.v11/tasks.json。站点、页面哈希分离。
+本项目围绕工具调用 Agent 的多步决策开展后训练实验。网页提取作为可执行任务，提供候选配置、动作反馈和质量验证；训练主体是模型在当前状态下选择工具动作的能力。
 
-Qwen3-8B revision：b968826d9c46dd6066d109eabc6255188de91218。SFT选v9 step-100，GRPO选v10 group-4，OPD选v9 round-3。v12与最近v13效率训练均未改善，未替换OPD。v13完整覆盖250状态、63次更新，质量90.61、平均8.70步，触发质量护栏停止。权重本地保留，Git仅提供哈希和训练记录。
+## Agent 与工具交互
 
-## 主要入口
+1. **状态观测：**输入任务信息、候选配置、执行历史与已获得的工具反馈。页面分析使用 DOM 特征相似度选取结构相近的网页，并确定代表页。
+2. **动作选择：**模型在合法动作集合内选择配置、修订操作、执行或终止动作，由程序解析并分发到工具。
+3. **工具执行：**调用 Python、lxml 与 XPath 完成 HTML 解析、内容提取和结果检查，批量执行经验证的配置。
+4. **反馈更新：**记录动作和工具输出，更新下一轮观测，由模型继续调整或结束任务。
 
-- src/webextractor/extractor.py、content_blocks.py：正文和结构块。
-- dom_similarity.py、dom_lsh.py、cluster_release.py：布局聚簇与共享规则验证。
-- rule_registry.py、cpu_batch.py：版本、发布、回滚、缓存、CPU执行。
-- cluster_episode.py：簇级工具轨迹。
-- tools/realweb5_common.py、realweb5_worker.py：动作菜单、prompt与策略评分。
-- tools/realweb8_protocol.py：当前原始评分。
-- tools/realweb10_protocol.py：代表页反馈及最好已执行规则保留。
-- tools/realweb9_runtime.py、realweb9_training.py：SFT和OPD。
-- tools/realweb10_runtime.py、realweb10_train.py：GRPO及同工具评测。
-- tools/realweb12_runtime.py、realweb12_exploration.py：上一轮修复专项训练。
-- tools/realweb13_protocol.py、realweb13_prepare.py、realweb13_runtime.py：失败记忆、同状态短路线监督和完整数据覆盖训练。
-- results/latest/opd_memory：最近训练的结果、行为检查、逐簇轨迹和核验。
-- tools/realweb14_protocol.py、realweb14_prepare.py、realweb14_runtime.py：同状态短长路线对照及修复分支训练；results/latest/opd_repair保留最新小试结果，未通过质量门槛，不替换原OPD。
+候选配置由程序工具提供，模型负责选择、调整与验证。逐页参考和质量评价由固定工具流程提供；参数更新发生在策略模型上。
 
-早期共享模块作为依赖保留，不表示所有历史入口仍受支持。GPU训练需要本地模型、语料和配置，clone不会自动启动付费调用。
+## 核心代码
 
-## 复现
+| 能力 | 入口 |
+|---|---|
+| 正文提取与结构块处理 | `src/webextractor/extractor.py`、`content_blocks.py` |
+| DOM 特征相似度检索与配置验证 | `dom_similarity.py`、`dom_lsh.py`、`cluster_release.py` |
+| 配置版本、发布、回滚与 CPU 批量执行 | `rule_registry.py`、`cpu_batch.py` |
+| 多步工具交互与任务轨迹 | `cluster_episode.py` |
+| 合法动作、状态输入与动作概率计算 | `tools/realweb5_common.py`、`realweb5_worker.py` |
+| 质量评价与执行反馈 | `tools/realweb8_protocol.py`、`realweb10_protocol.py` |
+| LoRA SFT 与 OPD | `tools/realweb9_runtime.py`、`realweb9_training.py` |
+| GRPO 训练与同工具评测 | `tools/realweb10_runtime.py`、`realweb10_train.py` |
+| 奖励修订、校准与连续 GRPO | [实验源码说明](../examples/rubrics_rsi/README.md) |
+| 当前结果导出与离线核验 | `tools/current_results.py` |
 
-python -m tools.current_results 导出results/latest并核对质量拆分，不调用API。python -m unittest discover -s tests 运行离线测试。完整任务测试需要本地任务清单，Git携带的结果由test_current_results检查。
+## 数据与模型记录
 
-开发结果不能称为独立最终测试或任意网页准确率。Teacher silver可能有边界错误，质量分与严格通过率不同。
+主实验使用 42 个训练任务、965 页，以及 23 个可评分开发任务、527 页。另 4 个固定开发任务缺可靠参考，未纳入均分。站点与页面哈希用于检查数据划分。网页 HTML 和完整任务清单保存在本地；仓库提供精简结果与核验材料。
 
-## 整理记录
+复现实验基础模型为 Qwen3-8B，revision 为 `b968826d9c46dd6066d109eabc6255188de91218`。SFT 采用 v9 step-100，GRPO 采用 v10 group-4，OPD 采用 v9 round-3；各方案在相同工具协议下比较。追加效率训练未通过质量门槛，原 OPD 主结果保留。补充实验的实际状态见[实验索引](EXPERIMENT_STATUS.md)。
 
-2026-12-05：旧迭代移到D:/codex project/offline_web_extractor_archive/cleanup-20261205。凭据、虚拟环境和外部语料保留；权重和outputs忽略上传。当前展示名统一为OPD。
+文档、展示标签使用统一技术表述；代码路径、机器字段和冻结训练快照保留原始标识，用于关联实现与历史证据。
+
+## 运行与复现
+
+```powershell
+python -m pip install -r requirements-dev.txt
+python run.py extract --show-candidates
+python run.py test
+python -m tools.current_results
+python examples/rubrics_rsi/verify_results.py
+```
+
+`tools.current_results` 核验已发布的质量拆分与文件哈希；本地存在完整实验目录时可重新导出结果。分区检查使用本地任务清单，或仓库中的精简页面 ID 清单。以上离线入口不启动 GPU、SSH 或付费 API 调用。
+
+完整训练还需要兼容的 PyTorch、Transformers、PEFT、safetensors、bitsandbytes，以及本地模型、语料和配置。早期模块保留为依赖，具体运行条件以各实验文档为准。凭据、权重、虚拟环境和本地输出目录通过 `.gitignore` 排除。
+
+开发集已用于调参与模型选择，逐页 silver 参考可能存在边界错误；结果不能解释为独立人工评测或任意网页上的泛化能力。

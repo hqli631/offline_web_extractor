@@ -1,261 +1,261 @@
 ﻿cluster_id,historical_split,model,quality,steps,quality_delta_from_base,steps_delta_from_base,test_pages
-berkeley-template-001,validation,Qwen3-8B 基础模型,94.52553623087263,4,0.0,0,10
+berkeley-template-001,validation,基础模型,94.52553623087263,4,0.0,0,10
 berkeley-template-001,validation,SFT,94.52553623087263,10,0.0,6,10
 berkeley-template-001,validation,SFT＋GRPO,94.52553623087263,10,0.0,6,10
 berkeley-template-001,validation,OPD,94.52553623087263,10,0.0,6,10
-wordpress-template-001,validation,Qwen3-8B 基础模型,93.91742555895259,10,0.0,0,10
+wordpress-template-001,validation,基础模型,93.91742555895259,10,0.0,0,10
 wordpress-template-001,validation,SFT,97.04271985503574,5,3.1252942960831547,-5,10
 wordpress-template-001,validation,SFT＋GRPO,97.04271985503574,5,3.1252942960831547,-5,10
 wordpress-template-001,validation,OPD,93.91742555895259,10,0.0,0,10
-numpy-template-002,validation,Qwen3-8B 基础模型,100.0,5,0.0,0,10
+numpy-template-002,validation,基础模型,100.0,5,0.0,0,10
 numpy-template-002,validation,SFT,100.0,5,0.0,0,10
 numpy-template-002,validation,SFT＋GRPO,100.0,5,0.0,0,10
 numpy-template-002,validation,OPD,100.0,5,0.0,0,10
-wordpress-template-002,validation,Qwen3-8B 基础模型,97.74853054232747,10,0.0,0,10
+wordpress-template-002,validation,基础模型,97.74853054232747,10,0.0,0,10
 wordpress-template-002,validation,SFT,99.97734355229383,5,2.228813009966359,-5,10
 wordpress-template-002,validation,SFT＋GRPO,99.97734355229383,5,2.228813009966359,-5,10
 wordpress-template-002,validation,OPD,99.97734355229383,8,2.228813009966359,-2,10
-sympy-template-001,validation,Qwen3-8B 基础模型,99.26396797547963,5,0.0,0,10
+sympy-template-001,validation,基础模型,99.26396797547963,5,0.0,0,10
 sympy-template-001,validation,SFT,99.89434692371935,5,0.6303789482397235,0,10
 sympy-template-001,validation,SFT＋GRPO,99.89434692371935,5,0.6303789482397235,0,10
 sympy-template-001,validation,OPD,99.89434692371935,4,0.6303789482397235,-1,10
-debian-template-001,validation,Qwen3-8B 基础模型,66.72415793675277,10,0.0,0,10
+debian-template-001,validation,基础模型,66.72415793675277,10,0.0,0,10
 debian-template-001,validation,SFT,67.20598213397139,5,0.48182419721861436,-5,10
 debian-template-001,validation,SFT＋GRPO,67.20598213397139,5,0.48182419721861436,-5,10
 debian-template-001,validation,OPD,66.72415793675277,10,0.0,0,10
-cambridge-template-002,validation,Qwen3-8B 基础模型,80.19671163478648,10,0.0,0,10
+cambridge-template-002,validation,基础模型,80.19671163478648,10,0.0,0,10
 cambridge-template-002,validation,SFT,80.19671163478648,10,0.0,0,10
 cambridge-template-002,validation,SFT＋GRPO,80.19671163478648,10,0.0,0,10
 cambridge-template-002,validation,OPD,80.19671163478648,10,0.0,0,10
-nginx-template-001,validation,Qwen3-8B 基础模型,78.91154482560029,10,0.0,0,10
+nginx-template-001,validation,基础模型,78.91154482560029,10,0.0,0,10
 nginx-template-001,validation,SFT,98.82826872336108,11,19.91672389776079,1,10
 nginx-template-001,validation,SFT＋GRPO,98.82826872336108,5,19.91672389776079,-5,10
 nginx-template-001,validation,OPD,98.82826872336108,11,19.91672389776079,1,10
-nginx-template-002,validation,Qwen3-8B 基础模型,9.980573507713807,4,0.0,0,10
+nginx-template-002,validation,基础模型,9.980573507713807,4,0.0,0,10
 nginx-template-002,validation,SFT,99.67125190555046,5,89.69067839783665,1,10
 nginx-template-002,validation,SFT＋GRPO,99.67125190555046,5,89.69067839783665,1,10
 nginx-template-002,validation,OPD,99.67125190555046,5,89.69067839783665,1,10
-sympy-template-002,validation,Qwen3-8B 基础模型,94.91314946373991,10,0.0,0,9
+sympy-template-002,validation,基础模型,94.91314946373991,10,0.0,0,9
 sympy-template-002,validation,SFT,99.80788177339903,5,4.894732309659119,-5,9
 sympy-template-002,validation,SFT＋GRPO,99.80788177339903,5,4.894732309659119,-5,9
 sympy-template-002,validation,OPD,99.80788177339903,5,4.894732309659119,-5,9
-react-template-001,validation,Qwen3-8B 基础模型,90.53464519536857,5,0.0,0,10
+react-template-001,validation,基础模型,90.53464519536857,5,0.0,0,10
 react-template-001,validation,SFT,90.79500493602669,5,0.2603597406581173,0,10
 react-template-001,validation,SFT＋GRPO,90.79500493602669,5,0.2603597406581173,0,10
 react-template-001,validation,OPD,90.53464519536857,8,0.0,3,10
-pandas-template-001,train,Qwen3-8B 基础模型,100.0,5,0.0,0,10
+pandas-template-001,train,基础模型,100.0,5,0.0,0,10
 pandas-template-001,train,SFT,100.0,5,0.0,0,10
 pandas-template-001,train,SFT＋GRPO,100.0,5,0.0,0,10
 pandas-template-001,train,OPD,100.0,5,0.0,0,10
-loc-template-001,train,Qwen3-8B 基础模型,77.53990116131648,10,0.0,0,10
+loc-template-001,train,基础模型,77.53990116131648,10,0.0,0,10
 loc-template-001,train,SFT,92.09942141695237,5,14.559520255635888,-5,10
 loc-template-001,train,SFT＋GRPO,92.09942141695237,5,14.559520255635888,-5,10
 loc-template-001,train,OPD,92.09942141695237,7,14.559520255635888,-3,10
-mdn-zh-template-001,train,Qwen3-8B 基础模型,80.58239025882204,7,0.0,0,10
+mdn-zh-template-001,train,基础模型,80.58239025882204,7,0.0,0,10
 mdn-zh-template-001,train,SFT,88.08239025882203,10,7.499999999999986,3,10
 mdn-zh-template-001,train,SFT＋GRPO,88.08239025882203,10,7.499999999999986,3,10
 mdn-zh-template-001,train,OPD,80.58239025882204,10,0.0,3,10
-matplotlib-template-001,train,Qwen3-8B 基础模型,97.1033243829263,8,0.0,0,10
+matplotlib-template-001,train,基础模型,97.1033243829263,8,0.0,0,10
 matplotlib-template-001,train,SFT,97.1033243829263,5,0.0,-3,10
 matplotlib-template-001,train,SFT＋GRPO,97.1033243829263,5,0.0,-3,10
 matplotlib-template-001,train,OPD,97.1033243829263,5,0.0,-3,10
-django-template-001,train,Qwen3-8B 基础模型,17.720898284038892,7,0.0,0,10
+django-template-001,train,基础模型,17.720898284038892,7,0.0,0,10
 django-template-001,train,SFT,100.0,5,82.2791017159611,-2,10
 django-template-001,train,SFT＋GRPO,100.0,5,82.2791017159611,-2,10
 django-template-001,train,OPD,100.0,4,82.2791017159611,-3,10
-mdn-template-001,train,Qwen3-8B 基础模型,86.4304154389524,5,0.0,0,10
+mdn-template-001,train,基础模型,86.4304154389524,5,0.0,0,10
 mdn-template-001,train,SFT,88.62518397281643,5,2.1947685338640355,0,10
 mdn-template-001,train,SFT＋GRPO,88.62518397281643,5,2.1947685338640355,0,10
 mdn-template-001,train,OPD,86.4304154389524,5,0.0,0,10
-ubuntu-template-001,train,Qwen3-8B 基础模型,45.774782212753365,4,0.0,0,10
+ubuntu-template-001,train,基础模型,45.774782212753365,4,0.0,0,10
 ubuntu-template-001,train,SFT,99.2415833668762,11,53.466801154122834,7,10
 ubuntu-template-001,train,SFT＋GRPO,99.2415833668762,11,53.466801154122834,7,10
 ubuntu-template-001,train,OPD,99.2415833668762,11,53.466801154122834,7,10
-pandas-template-002,train,Qwen3-8B 基础模型,98.3271186440678,5,0.0,0,10
+pandas-template-002,train,基础模型,98.3271186440678,5,0.0,0,10
 pandas-template-002,train,SFT,98.3271186440678,5,0.0,0,10
 pandas-template-002,train,SFT＋GRPO,98.3271186440678,5,0.0,0,10
 pandas-template-002,train,OPD,99.31482965931863,5,0.9877110152508379,0,10
-go-template-001,train,Qwen3-8B 基础模型,22.398782843535503,4,0.0,0,10
+go-template-001,train,基础模型,22.398782843535503,4,0.0,0,10
 go-template-001,train,SFT,92.69937500330133,5,70.30059215976583,1,10
 go-template-001,train,SFT＋GRPO,92.69937500330133,5,70.30059215976583,1,10
 go-template-001,train,OPD,26.831881945288355,10,4.433099101752852,6,10
-jupyter-template-001,train,Qwen3-8B 基础模型,100.0,5,0.0,0,10
+jupyter-template-001,train,基础模型,100.0,5,0.0,0,10
 jupyter-template-001,train,SFT,100.0,5,0.0,0,10
 jupyter-template-001,train,SFT＋GRPO,100.0,5,0.0,0,10
 jupyter-template-001,train,OPD,100.0,8,0.0,3,10
-mdn-template-002,train,Qwen3-8B 基础模型,66.68606104547831,10,0.0,0,9
+mdn-template-002,train,基础模型,66.68606104547831,10,0.0,0,9
 mdn-template-002,train,SFT,66.68606104547831,10,0.0,0,9
 mdn-template-002,train,SFT＋GRPO,74.1860610454783,10,7.499999999999986,0,9
 mdn-template-002,train,OPD,66.68606104547831,10,0.0,0,9
-ruby-template-002,train,Qwen3-8B 基础模型,100.0,11,0.0,0,10
+ruby-template-002,train,基础模型,100.0,11,0.0,0,10
 ruby-template-002,train,SFT,100.0,5,0.0,-6,10
 ruby-template-002,train,SFT＋GRPO,100.0,5,0.0,-6,10
 ruby-template-002,train,OPD,97.00578034682081,10,-2.9942196531791865,-1,10
-w3c-template-002,train,Qwen3-8B 基础模型,88.90011463796827,4,0.0,0,10
+w3c-template-002,train,基础模型,88.90011463796827,4,0.0,0,10
 w3c-template-002,train,SFT,96.43341240629702,10,7.533297768328751,6,10
 w3c-template-002,train,SFT＋GRPO,96.43341240629702,10,7.533297768328751,6,10
 w3c-template-002,train,OPD,96.43341240629702,10,7.533297768328751,6,10
-llvm-template-001,train,Qwen3-8B 基础模型,96.6461578276573,5,0.0,0,10
+llvm-template-001,train,基础模型,96.6461578276573,5,0.0,0,10
 llvm-template-001,train,SFT,100.0,5,3.353842172342695,0,10
 llvm-template-001,train,SFT＋GRPO,100.0,5,3.353842172342695,0,10
 llvm-template-001,train,OPD,96.6461578276573,4,0.0,-1,10
-matplotlib-template-002,train,Qwen3-8B 基础模型,98.42544336089944,8,0.0,0,10
+matplotlib-template-002,train,基础模型,98.42544336089944,8,0.0,0,10
 matplotlib-template-002,train,SFT,98.42544336089944,8,0.0,0,10
 matplotlib-template-002,train,SFT＋GRPO,98.42544336089944,8,0.0,0,10
 matplotlib-template-002,train,OPD,98.42544336089944,7,0.0,-1,10
-julia-template-001,train,Qwen3-8B 基础模型,95.42203535665473,5,0.0,0,10
+julia-template-001,train,基础模型,95.42203535665473,5,0.0,0,10
 julia-template-001,train,SFT,100.0,5,4.577964643345268,0,10
 julia-template-001,train,SFT＋GRPO,100.0,5,4.577964643345268,0,10
 julia-template-001,train,OPD,95.42203535665473,4,0.0,-1,10
-vue-template-001,train,Qwen3-8B 基础模型,10.645515185872819,10,0.0,0,10
+vue-template-001,train,基础模型,10.645515185872819,10,0.0,0,10
 vue-template-001,train,SFT,99.66860580163623,5,89.02309061576341,-5,10
 vue-template-001,train,SFT＋GRPO,99.66860580163623,5,89.02309061576341,-5,10
 vue-template-001,train,OPD,99.57394069460126,8,88.92842550872844,-2,10
-scipy-template-001,train,Qwen3-8B 基础模型,100.0,10,0.0,0,10
+scipy-template-001,train,基础模型,100.0,10,0.0,0,10
 scipy-template-001,train,SFT,88.75012052956147,7,-11.249879470438529,-3,10
 scipy-template-001,train,SFT＋GRPO,100.0,10,0.0,0,10
 scipy-template-001,train,OPD,100.0,10,0.0,0,10
-w3c-template-003,train,Qwen3-8B 基础模型,30.84649864521556,4,0.0,0,10
+w3c-template-003,train,基础模型,30.84649864521556,4,0.0,0,10
 w3c-template-003,train,SFT,98.43927529190499,5,67.59277664668943,1,10
 w3c-template-003,train,SFT＋GRPO,98.43927529190499,5,67.59277664668943,1,10
 w3c-template-003,train,OPD,98.43927529190499,5,67.59277664668943,1,10
-go-template-002,train,Qwen3-8B 基础模型,86.97003503872611,10,0.0,0,10
+go-template-002,train,基础模型,86.97003503872611,10,0.0,0,10
 go-template-002,train,SFT,93.9852842776315,10,7.015249238905383,0,10
 go-template-002,train,SFT＋GRPO,86.97003503872611,10,0.0,0,10
 go-template-002,train,OPD,86.97003503872611,10,0.0,0,10
-loc-template-002,train,Qwen3-8B 基础模型,80.35972753780814,10,0.0,0,10
+loc-template-002,train,基础模型,80.35972753780814,10,0.0,0,10
 loc-template-002,train,SFT,88.013353115727,10,7.653625577918859,0,10
 loc-template-002,train,SFT＋GRPO,88.013353115727,10,7.653625577918859,0,10
 loc-template-002,train,OPD,80.35972753780814,10,0.0,0,10
-pandas-template-003,train,Qwen3-8B 基础模型,96.32509789105514,5,0.0,0,10
+pandas-template-003,train,基础模型,96.32509789105514,5,0.0,0,10
 pandas-template-003,train,SFT,96.32509789105514,5,0.0,0,10
 pandas-template-003,train,SFT＋GRPO,96.32509789105514,5,0.0,0,10
 pandas-template-003,train,OPD,96.32509789105514,5,0.0,0,10
-w3c-template-004,train,Qwen3-8B 基础模型,93.72059961950578,10,0.0,0,10
+w3c-template-004,train,基础模型,93.72059961950578,10,0.0,0,10
 w3c-template-004,train,SFT,93.72059961950578,10,0.0,0,10
 w3c-template-004,train,SFT＋GRPO,93.72059961950578,10,0.0,0,10
 w3c-template-004,train,OPD,93.72059961950578,10,0.0,0,10
-w3c-template-005,train,Qwen3-8B 基础模型,95.19434458181024,10,0.0,0,10
+w3c-template-005,train,基础模型,95.19434458181024,10,0.0,0,10
 w3c-template-005,train,SFT,95.19434458181024,10,0.0,0,10
 w3c-template-005,train,SFT＋GRPO,95.19434458181024,10,0.0,0,10
 w3c-template-005,train,OPD,95.19434458181024,10,0.0,0,10
-mongodb-template-001,train,Qwen3-8B 基础模型,25.77936133470623,7,0.0,0,10
+mongodb-template-001,train,基础模型,25.77936133470623,7,0.0,0,10
 mongodb-template-001,train,SFT,94.9540390117589,10,69.17467767705267,3,10
 mongodb-template-001,train,SFT＋GRPO,94.9540390117589,10,69.17467767705267,3,10
 mongodb-template-001,train,OPD,94.9540390117589,10,69.17467767705267,3,10
-extra-rust-538988f1b7,train,Qwen3-8B 基础模型,83.8536606061928,10,0.0,0,10
+extra-rust-538988f1b7,train,基础模型,83.8536606061928,10,0.0,0,10
 extra-rust-538988f1b7,train,SFT,94.64135001430672,5,10.78768940811392,-5,10
 extra-rust-538988f1b7,train,SFT＋GRPO,83.8536606061928,7,0.0,-3,10
 extra-rust-538988f1b7,train,OPD,92.44168015302397,10,8.588019546831163,0,10
-extra-django-dcdb424ef6,train,Qwen3-8B 基础模型,100.0,5,0.0,0,10
+extra-django-dcdb424ef6,train,基础模型,100.0,5,0.0,0,10
 extra-django-dcdb424ef6,train,SFT,100.0,5,0.0,0,10
 extra-django-dcdb424ef6,train,SFT＋GRPO,100.0,5,0.0,0,10
 extra-django-dcdb424ef6,train,OPD,100.0,8,0.0,3,10
-extra-python-0933a87f79,validation,Qwen3-8B 基础模型,72.0,5,0.0,0,10
+extra-python-0933a87f79,validation,基础模型,72.0,5,0.0,0,10
 extra-python-0933a87f79,validation,SFT,72.0,5,0.0,0,10
 extra-python-0933a87f79,validation,SFT＋GRPO,72.0,5,0.0,0,10
 extra-python-0933a87f79,validation,OPD,72.0,5,0.0,0,10
-extra-sympy-71f25575b3,validation,Qwen3-8B 基础模型,99.01017745790952,4,0.0,0,10
+extra-sympy-71f25575b3,validation,基础模型,99.01017745790952,4,0.0,0,10
 extra-sympy-71f25575b3,validation,SFT,99.74339489926423,5,0.7332174413547108,1,10
 extra-sympy-71f25575b3,validation,SFT＋GRPO,99.74339489926423,5,0.7332174413547108,1,10
 extra-sympy-71f25575b3,validation,OPD,99.01017745790952,5,0.0,1,10
-extra-flask-1937c3d4ca,train,Qwen3-8B 基础模型,24.383534649795834,4,0.0,0,10
+extra-flask-1937c3d4ca,train,基础模型,24.383534649795834,4,0.0,0,10
 extra-flask-1937c3d4ca,train,SFT,99.98319327731093,5,75.5996586275151,1,10
 extra-flask-1937c3d4ca,train,SFT＋GRPO,99.98319327731093,5,75.5996586275151,1,10
 extra-flask-1937c3d4ca,train,OPD,99.98319327731093,5,75.5996586275151,1,10
-numpy-template-001-refined-2cbeabcd,validation,Qwen3-8B 基础模型,67.16902050776703,10,0.0,0,10
+numpy-template-001-refined-2cbeabcd,validation,基础模型,67.16902050776703,10,0.0,0,10
 numpy-template-001-refined-2cbeabcd,validation,SFT,98.92866160946537,5,31.759641101698335,-5,10
 numpy-template-001-refined-2cbeabcd,validation,SFT＋GRPO,98.92866160946537,5,31.759641101698335,-5,10
 numpy-template-001-refined-2cbeabcd,validation,OPD,94.27162418670044,5,27.102603678933406,-5,10
-numpy-template-001-refined-cac0bdd9,validation,Qwen3-8B 基础模型,98.2683399032488,5,0.0,0,10
+numpy-template-001-refined-cac0bdd9,validation,基础模型,98.2683399032488,5,0.0,0,10
 numpy-template-001-refined-cac0bdd9,validation,SFT,98.2683399032488,5,0.0,0,10
 numpy-template-001-refined-cac0bdd9,validation,SFT＋GRPO,98.2683399032488,5,0.0,0,10
 numpy-template-001-refined-cac0bdd9,validation,OPD,98.2683399032488,11,0.0,6,10
-cambridge-template-001-refined-83ba5fb5,validation,Qwen3-8B 基础模型,82.23783497934608,10,0.0,0,10
+cambridge-template-001-refined-83ba5fb5,validation,基础模型,82.23783497934608,10,0.0,0,10
 cambridge-template-001-refined-83ba5fb5,validation,SFT,82.23783497934608,10,0.0,0,10
 cambridge-template-001-refined-83ba5fb5,validation,SFT＋GRPO,82.23783497934608,10,0.0,0,10
 cambridge-template-001-refined-83ba5fb5,validation,OPD,82.23783497934608,10,0.0,0,10
-cambridge-template-001-refined-40e6987a,validation,Qwen3-8B 基础模型,94.61443956532997,4,0.0,0,10
+cambridge-template-001-refined-40e6987a,validation,基础模型,94.61443956532997,4,0.0,0,10
 cambridge-template-001-refined-40e6987a,validation,SFT,94.61443956532997,10,0.0,6,10
 cambridge-template-001-refined-40e6987a,validation,SFT＋GRPO,94.61443956532997,10,0.0,6,10
 cambridge-template-001-refined-40e6987a,validation,OPD,94.61443956532997,10,0.0,6,10
-archwiki-zh-template-001-refined-230f8ff1,validation,Qwen3-8B 基础模型,93.37385476255793,10,0.0,0,9
+archwiki-zh-template-001-refined-230f8ff1,validation,基础模型,93.37385476255793,10,0.0,0,9
 archwiki-zh-template-001-refined-230f8ff1,validation,SFT,93.27833633403537,10,-0.09551842852255277,0,9
 archwiki-zh-template-001-refined-230f8ff1,validation,SFT＋GRPO,93.27833633403537,10,-0.09551842852255277,0,9
 archwiki-zh-template-001-refined-230f8ff1,validation,OPD,93.37385476255793,10,0.0,0,9
-archwiki-zh-template-001-refined-5b3c3c1e,validation,Qwen3-8B 基础模型,94.97518298852503,10,0.0,0,10
+archwiki-zh-template-001-refined-5b3c3c1e,validation,基础模型,94.97518298852503,10,0.0,0,10
 archwiki-zh-template-001-refined-5b3c3c1e,validation,SFT,94.97518298852503,10,0.0,0,10
 archwiki-zh-template-001-refined-5b3c3c1e,validation,SFT＋GRPO,94.97518298852503,10,0.0,0,10
 archwiki-zh-template-001-refined-5b3c3c1e,validation,OPD,85.52007806648018,10,-9.455104922044853,0,10
-fastapi-template-001-refined-a8238239,train,Qwen3-8B 基础模型,96.39169318048819,11,0.0,0,10
+fastapi-template-001-refined-a8238239,train,基础模型,96.39169318048819,11,0.0,0,10
 fastapi-template-001-refined-a8238239,train,SFT,96.39169318048819,5,0.0,-6,10
 fastapi-template-001-refined-a8238239,train,SFT＋GRPO,96.39169318048819,5,0.0,-6,10
 fastapi-template-001-refined-a8238239,train,OPD,96.39169318048819,11,0.0,0,10
-fastapi-template-001-refined-c25412fc,train,Qwen3-8B 基础模型,83.86405792652077,10,0.0,0,10
+fastapi-template-001-refined-c25412fc,train,基础模型,83.86405792652077,10,0.0,0,10
 fastapi-template-001-refined-c25412fc,train,SFT,83.86405792652077,10,0.0,0,10
 fastapi-template-001-refined-c25412fc,train,SFT＋GRPO,83.86405792652077,10,0.0,0,10
 fastapi-template-001-refined-c25412fc,train,OPD,83.86405792652077,10,0.0,0,10
-nobel-template-001-refined-5ab801b0,train,Qwen3-8B 基础模型,94.38469744411871,5,0.0,0,10
+nobel-template-001-refined-5ab801b0,train,基础模型,94.38469744411871,5,0.0,0,10
 nobel-template-001-refined-5ab801b0,train,SFT,93.78036695363998,5,-0.6043304904787306,0,10
 nobel-template-001-refined-5ab801b0,train,SFT＋GRPO,93.78036695363998,5,-0.6043304904787306,0,10
 nobel-template-001-refined-5ab801b0,train,OPD,94.38469744411871,5,0.0,0,10
-cern-template-001-refined-07d86c20,train,Qwen3-8B 基础模型,95.21518987341773,10,0.0,0,10
+cern-template-001-refined-07d86c20,train,基础模型,95.21518987341773,10,0.0,0,10
 cern-template-001-refined-07d86c20,train,SFT,95.21518987341773,10,0.0,0,10
 cern-template-001-refined-07d86c20,train,SFT＋GRPO,95.21518987341773,10,0.0,0,10
 cern-template-001-refined-07d86c20,train,OPD,95.21518987341773,10,0.0,0,10
-cern-template-001-refined-6cfe80bb,train,Qwen3-8B 基础模型,100.0,5,0.0,0,10
+cern-template-001-refined-6cfe80bb,train,基础模型,100.0,5,0.0,0,10
 cern-template-001-refined-6cfe80bb,train,SFT,100.0,5,0.0,0,10
 cern-template-001-refined-6cfe80bb,train,SFT＋GRPO,100.0,5,0.0,0,10
 cern-template-001-refined-6cfe80bb,train,OPD,100.0,5,0.0,0,10
-sklearn-template-001-refined-80c0cc9b,train,Qwen3-8B 基础模型,95.61034734271576,10,0.0,0,10
+sklearn-template-001-refined-80c0cc9b,train,基础模型,95.61034734271576,10,0.0,0,10
 sklearn-template-001-refined-80c0cc9b,train,SFT,95.61034734271576,10,0.0,0,10
 sklearn-template-001-refined-80c0cc9b,train,SFT＋GRPO,95.61034734271576,10,0.0,0,10
 sklearn-template-001-refined-80c0cc9b,train,OPD,95.61034734271576,10,0.0,0,10
-sklearn-template-001-refined-39fad1e2,train,Qwen3-8B 基础模型,98.6227528532269,10,0.0,0,10
+sklearn-template-001-refined-39fad1e2,train,基础模型,98.6227528532269,10,0.0,0,10
 sklearn-template-001-refined-39fad1e2,train,SFT,98.6227528532269,7,0.0,-3,10
 sklearn-template-001-refined-39fad1e2,train,SFT＋GRPO,98.6227528532269,7,0.0,-3,10
 sklearn-template-001-refined-39fad1e2,train,OPD,98.6227528532269,10,0.0,0,10
-typescript-template-001-refined-a98dae7b,train,Qwen3-8B 基础模型,99.71093047359454,5,0.0,0,10
+typescript-template-001-refined-a98dae7b,train,基础模型,99.71093047359454,5,0.0,0,10
 typescript-template-001-refined-a98dae7b,train,SFT,99.71093047359454,5,0.0,0,10
 typescript-template-001-refined-a98dae7b,train,SFT＋GRPO,99.71093047359454,5,0.0,0,10
 typescript-template-001-refined-a98dae7b,train,OPD,99.73376176683563,5,0.022831293241083017,0,10
-opensuse-template-001,train,Qwen3-8B 基础模型,95.02346512636915,10,0.0,0,10
+opensuse-template-001,train,基础模型,95.02346512636915,10,0.0,0,10
 opensuse-template-001,train,SFT,95.02346512636915,10,0.0,0,10
 opensuse-template-001,train,SFT＋GRPO,95.02346512636915,10,0.0,0,10
 opensuse-template-001,train,OPD,95.02346512636915,10,0.0,0,10
-postgres-template-001,train,Qwen3-8B 基础模型,39.50653600986227,7,0.0,0,10
+postgres-template-001,train,基础模型,39.50653600986227,7,0.0,0,10
 postgres-template-001,train,SFT,60.42981240675139,10,20.923276396889115,3,10
 postgres-template-001,train,SFT＋GRPO,60.42981240675139,10,20.923276396889115,3,10
 postgres-template-001,train,OPD,70.29868592352435,4,30.792149913662072,-3,10
-archlinux-template-001,train,Qwen3-8B 基础模型,93.04277485116467,10,0.0,0,10
+archlinux-template-001,train,基础模型,93.04277485116467,10,0.0,0,10
 archlinux-template-001,train,SFT,99.96183395291202,5,6.919059101747351,-5,10
 archlinux-template-001,train,SFT＋GRPO,99.96183395291202,5,6.919059101747351,-5,10
 archlinux-template-001,train,OPD,93.04277485116467,10,0.0,0,10
-w3c-template-001,train,Qwen3-8B 基础模型,72.18641129862361,10,0.0,0,10
+w3c-template-001,train,基础模型,72.18641129862361,10,0.0,0,10
 w3c-template-001,train,SFT,64.52867697468925,10,-7.657734323934363,0,10
 w3c-template-001,train,SFT＋GRPO,72.18641129862361,10,0.0,0,10
 w3c-template-001,train,OPD,72.18641129862361,10,0.0,0,10
-php-template-001,train,Qwen3-8B 基础模型,12.551778572148937,4,0.0,0,10
+php-template-001,train,基础模型,12.551778572148937,4,0.0,0,10
 php-template-001,train,SFT,66.76071007981591,10,54.208931507666975,6,10
 php-template-001,train,SFT＋GRPO,66.76071007981591,10,54.208931507666975,6,10
 php-template-001,train,OPD,14.76190369933543,10,2.210125127186494,6,10
-cornell-template-001,train,Qwen3-8B 基础模型,80.22874191296741,10,0.0,0,10
+cornell-template-001,train,基础模型,80.22874191296741,10,0.0,0,10
 cornell-template-001,train,SFT,80.22874191296741,10,0.0,0,10
 cornell-template-001,train,SFT＋GRPO,80.22874191296741,10,0.0,0,10
 cornell-template-001,train,OPD,80.22874191296741,10,0.0,0,10
-debian-zh-template-001,validation,Qwen3-8B 基础模型,45.250113125029806,10,0.0,0,10
+debian-zh-template-001,validation,基础模型,45.250113125029806,10,0.0,0,10
 debian-zh-template-001,validation,SFT,45.250113125029806,10,0.0,0,10
 debian-zh-template-001,validation,SFT＋GRPO,45.250113125029806,10,0.0,0,10
 debian-zh-template-001,validation,OPD,45.250113125029806,10,0.0,0,10
-python-template-001,validation,Qwen3-8B 基础模型,100.0,10,0.0,0,10
+python-template-001,validation,基础模型,100.0,10,0.0,0,10
 python-template-001,validation,SFT,100.0,10,0.0,0,10
 python-template-001,validation,SFT＋GRPO,100.0,10,0.0,0,10
 python-template-001,validation,OPD,100.0,10,0.0,0,10
-python-zh-template-001,validation,Qwen3-8B 基础模型,99.91298570849594,5,0.0,0,10
+python-zh-template-001,validation,基础模型,99.91298570849594,5,0.0,0,10
 python-zh-template-001,validation,SFT,100.0,5,0.0870142915040617,0,10
 python-zh-template-001,validation,SFT＋GRPO,100.0,5,0.0870142915040617,0,10
 python-zh-template-001,validation,OPD,99.91298570849594,5,0.0,0,10
-extra-python-52593369a2,validation,Qwen3-8B 基础模型,100.0,8,0.0,0,10
+extra-python-52593369a2,validation,基础模型,100.0,8,0.0,0,10
 extra-python-52593369a2,validation,SFT,100.0,5,0.0,-3,10
 extra-python-52593369a2,validation,SFT＋GRPO,100.0,5,0.0,-3,10
 extra-python-52593369a2,validation,OPD,100.0,5,0.0,-3,10

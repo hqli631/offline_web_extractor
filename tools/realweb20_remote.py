@@ -176,7 +176,7 @@ def generate_report():
         step_delta = new.get("mean_steps", 0) - old.get("mean_steps", 0)
         text = f"""# OPD v20：搜索效率改进结果
 
-本轮把同一簇、同一搜索状态下实际跑通的多条 XPath 路线进行比较：先排除质量不合格、严重缺陷增加或错误发布的路线，再用质量相差不超过 0.25 分的更短路线训练 OPD。模型同时受到旧 OPD 的策略约束，防止只学会少走步骤、却损害提取质量。
+本轮把同一任务、同一搜索状态下实际跑通的多条 XPath 路线进行比较：先排除质量不合格、严重缺陷增加或错误发布的路线，再用质量相差不超过 0.25 分的更短路线训练 OPD。模型同时受到旧 OPD 的策略约束，防止只学会少走步骤、却损害提取质量。
 
 | 指标 | 旧 OPD | 改进 OPD | 变化 |
 |---|---:|---:|---:|
@@ -184,14 +184,14 @@ def generate_report():
 | 平均搜索步数 | {old.get('mean_steps', 0):.2f} | {new.get('mean_steps', 0):.2f} | {step_delta:+.2f} |
 | 页面覆盖率 | {old.get('page_coverage', 0):.1%} | {new.get('page_coverage', 0):.1%} | {(new.get('page_coverage', 0)-old.get('page_coverage', 0)):+.1%} |
 | 严重缺陷率 | {old.get('severe_rate', 0):.1%} | {new.get('severe_rate', 0):.1%} | {(new.get('severe_rate', 0)-old.get('severe_rate', 0)):+.1%} |
-| 错误发布簇数 | {old.get('unsafe_publications', 0)} | {new.get('unsafe_publications', 0)} | {new.get('unsafe_publications', 0)-old.get('unsafe_publications', 0):+d} |
+| 错误发布任务数 | {old.get('unsafe_publications', 0)} | {new.get('unsafe_publications', 0)} | {new.get('unsafe_publications', 0)-old.get('unsafe_publications', 0):+d} |
 | 未发布/回退率 | {old.get('fallback_rate', 0):.1%} | {new.get('fallback_rate', 0):.1%} | {(new.get('fallback_rate', 0)-old.get('fallback_rate', 0)):+.1%} |
 
-对照使用同一 23 个已反复使用的开发簇及其 527 页、相同工具和评分流程。它适合判断本轮新旧模型的相对变化，但不是独立测试。参考答案来自既有逐页 Teacher silver，不是人工金标；新增 API 调用 0 次。训练约 {seconds/60:.1f} 分钟，服务器租金金额未知。
+对照使用同一 23 个已反复使用的开发任务及其 527 页、相同工具和评分流程。它适合判断本轮新旧模型的相对变化，但不是独立测试。参考答案来自既有逐页 Teacher silver，不是人工金标；新增 API 调用 0 次。训练约 {seconds/60:.1f} 分钟，服务器租金金额未知。
 
 **结论：** {'达到预先设定的替换门槛，可考虑采用改进 OPD。' if result.get('recommendation') else '没有同时达到质量护栏和至少 10% 步数下降门槛，保留旧 OPD。'}
 
-路线数据、训练 loss、开发集逐簇轨迹、adapter、运行回执和交付哈希保存在 `outputs/realweb_training.v20.r2/downloaded/run20/`。
+路线数据、训练 loss、开发集逐任务轨迹、adapter、运行回执和交付哈希保存在 `outputs/realweb_training.v20.r2/downloaded/run20/`。
 """
     report_path = ROOT / "docs/OPD_RSI_V20_REPORT.md"
     report_path.write_text(text, encoding="utf-8")

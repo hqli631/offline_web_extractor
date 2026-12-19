@@ -54,15 +54,15 @@ def main():
     gate=read(run/'pilot_gate.json');before=gate['behavior_before'];after=gate['behavior_after']
     md=['# OPD修复方向专项：训练结果','',
         '训练与评测已结束。'+('达到原定质量和效率目标。' if r['recommend_update'] else '未达到原定质量和效率目标，继续保留原OPD。'),'',
-        '| 方案 | 质量分↑ | 平均搜索步数↓ | 合格页面覆盖 | 严重缺陷 | 错误发布簇数 |','|---|---:|---:|---:|---:|---:|']
+        '| 方案 | 质量分↑ | 平均搜索步数↓ | 合格页面覆盖 | 严重缺陷 | 错误发布任务数 |','|---|---:|---:|---:|---:|---:|']
     for name,s in [('原OPD',b),('仅修复分支加入摘要，未更新',inter),('修复方向训练后',a)]:
         md.append(f"| {name} | {s['score100']:.2f} | {s['mean_steps']:.2f} | {s['page_coverage']:.2%} | {s['severe_rate']:.2%} | {s['unsafe_publications']} |")
-    md+=['',f"相比原OPD：质量{a['score100']-b['score100']:+.2f}分，平均步骤{a['mean_steps']-b['mean_steps']:+.2f}；{sum(x['new_steps']<x['old_steps'] for x in paired)}簇变短，{sum(x['new_steps']>x['old_steps'] for x in paired)}簇变长。首次选择全部保持一致。",'',
-        f"需要拆开看：仅加入修复摘要就使质量变化{inter['score100']-b['score100']:+.2f}分；从这个接口起点再训练，质量变化{a['score100']-inter['score100']:+.2f}分。不能把全部退步归因于参数更新，也不能把留出状态首选改善当成完整任务改善。训练后错误发布为{a['unsafe_publications']}簇，原OPD为{b['unsafe_publications']}簇，继续保留原版。",'',
+    md+=['',f"相比原OPD：质量{a['score100']-b['score100']:+.2f}分，平均步骤{a['mean_steps']-b['mean_steps']:+.2f}；{sum(x['new_steps']<x['old_steps'] for x in paired)}任务变短，{sum(x['new_steps']>x['old_steps'] for x in paired)}任务变长。首次选择全部保持一致。",'',
+        f"需要拆开看：仅加入修复摘要就使质量变化{inter['score100']-b['score100']:+.2f}分；从这个接口起点再训练，质量变化{a['score100']-inter['score100']:+.2f}分。不能把全部退步归因于参数更新，也不能把留出状态首选改善当成完整任务改善。训练后错误发布为{a['unsafe_publications']}任务，原OPD为{b['unsafe_publications']}任务，继续保留原版。",'',
         '## 本轮做法','',
         '只在失败反馈后切换修复adapter，首次选择、执行、检查、校验、发布仍使用原OPD和原输入。最近两次代表页反馈及候选规则的可见差异只加入修复分支。不跳过动作、不调整计步。',
         '从训练站点构造相同失败状态下的短/长路线，两者都实际执行并合格发布，质量接近且严重缺陷不增加。通过删除单个排除项等合法操作扩充失败状态；这是受控训练探索，不是新增真实自然页面。',
-        f"保留{data['rows']}状态；参数更新集{data['partition_rows']['update']}状态/{data['partition_clusters']['update']}簇，行为留出集{data['partition_rows']['probe']}状态/{data['partition_clusters']['probe']}簇。按站点留出，不参与梯度。原定开发集23簇527页未生成训练标签。",'',
+        f"保留{data['rows']}状态；参数更新集{data['partition_rows']['update']}状态/{data['partition_clusters']['update']}任务，行为留出集{data['partition_rows']['probe']}状态/{data['partition_clusters']['probe']}任务。按站点留出，不参与梯度。原定开发集23个任务527页未生成训练标签。",'',
         '## 小规模行为检查','', '| 集合 | 更新前目标概率 | 更新后目标概率 | 更新前首选命中 | 更新后首选命中 |','|---|---:|---:|---:|---:|']
     for part,label in [('update','参数更新状态'),('probe','留出站点状态')]:
         md.append(f"| {label} | {before[part]['probability']:.2%} | {after[part]['probability']:.2%} | {before[part]['greedy']:.2%} | {after[part]['greedy']:.2%} |")
@@ -72,10 +72,10 @@ def main():
         '## 配置与费用','',
         '起点为Qwen3-8B原OPD。正确动作集合交叉熵＋0.5倍短长路线排序损失＋0.05倍冻结原策略KL；学习率1e-5、梯度累积4、梯度裁剪1、seed97。不采用极端类别权重。',
         f"本轮云端作业{r['seconds']/60:.2f}分钟，含加载、接口对照、参数更新、行为检查、开发评测和重载验证。峰值显存{tr['peak_memory_bytes']/1024**3:.2f}GiB。新增API调用0次，API新增费用0元。服务器为用户提供的租赁资源，租金未知。",'',
-        '参考仍为已有逐页Qwen3.8-max silver；本轮为真实工具执行的路线纠正蒸馏，没有新教师soft logits或人工gold。原始质量分及80%页面均分＋20%第十分位口径不变。原开发集已经反复用于模型选择，不是独立最终测试。',
-        '完整adapter和路线见本地outputs/realweb_training.v14/downloaded；本页提供日志、每次评测、行为门槛、逐簇变化和哈希核验。修复adapter需要与原OPD reference adapter及路由代码共同使用。']
+        '参考仍为已有逐页Qwen3.8-max silver；本轮为真实工具执行的路线纠正蒸馏，没有新教师soft logits或人工gold。原始质量分及80%页面均分＋20%第十分位口径不变。原开发集已经反使用于模型选择，不是独立最终测试。',
+        '完整adapter和路线见本地outputs/realweb_training.v14/downloaded；本页提供日志、每次评测、行为门槛、逐任务变化和哈希核验。修复adapter需要与原OPD reference adapter及路由代码共同使用。']
     text='\n'.join(md)+'\n';(PUB/'FINAL_REPORT.md').write_text(text,encoding='utf8')
     css='body{max-width:1150px;margin:auto;padding:32px;font:17px/1.8 system-ui;color:#20334a;background:#f4f7fb}table{width:100%;border-collapse:collapse;background:white}td{padding:10px;border-bottom:1px solid #d6dfeb}.scroll{overflow:auto}h2{margin-top:36px}'
-    (PUB/'index.html').write_text('<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OPD修复专项结果</title><style>'+css+'</style><h1>OPD修复专项结果</h1>'+report_html(text)+'<p><a href="../index.html">四模型主对照</a> · <a href="delivery_audit.json">核验</a> · <a href="paired_clusters.json">逐簇变化</a></p></html>',encoding='utf8')
+    (PUB/'index.html').write_text('<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OPD修复专项结果</title><style>'+css+'</style><h1>OPD修复专项结果</h1>'+report_html(text)+'<p><a href="../index.html">四模型主对照</a> · <a href="delivery_audit.json">核验</a> · <a href="paired_clusters.json">逐任务变化</a></p></html>',encoding='utf8')
     print(json.dumps(dict(passed=True,recommend=r['recommend_update'],quality=a['score100'],steps=a['mean_steps'],stop=tr['stop'])))
 if __name__=='__main__':main()

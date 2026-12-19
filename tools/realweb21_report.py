@@ -86,7 +86,7 @@ def main():
     with (OUT/'per_cluster_comparison.csv').open('w',encoding='utf-8-sig',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=list(pairs[0]));writer.writeheader();writer.writerows(pairs)
     methods=[]
-    for name,label in [('base','Qwen3-8B基础模型'),('sft','SFT'),('grpo','SFT＋GRPO')]:
+    for name,label in [('base','基础模型'),('sft','SFT'),('grpo','SFT＋GRPO')]:
         rows=traces(ROOT/f'results/latest/episodes/{name}.jsonl')
         methods.append(dict(model=label,quality=mean(x['quality']['score100'] for x in rows),
                             mean_steps=mean(x['search_steps'] for x in rows)))
@@ -100,7 +100,7 @@ def main():
     conclusion=('新OPD达到质量保护和至少10%步数下降目标，可推荐继续验证。' if r['recommend']
                 else '新OPD尚未同时达到质量保护和至少10%步数下降目标，继续保留旧OPD。')
     if not new['safe']:conclusion+='本轮新候选未通过质量护栏，不能用更短步数宣称成功。'
-    if lost_successes:conclusion+='部分旧模型已成功发布的簇在新模型中丢失，步数下降不能直接视为有效效率提升。'
+    if lost_successes:conclusion+='部分旧模型已成功发布的任务在新模型中丢失，步数下降不能直接视为有效效率提升。'
     table='| 模型 | 原始质量分↑ | 平均搜索步数↓ |\n|---|---:|---:|\n'
     for m in methods:table+=f"| {m['model']} | {m['quality']:.2f} | {m['mean_steps']:.2f} |\n"
     amendment_note=('第一阶段第50、100次评测的质量均分和平均步数均未改变。按记录的训练中调整，增加且仅增加一次补训：先补齐未见状态，再提高学习率至2e-6；原90分钟累计GPU上限不变。第二阶段重新创建优化器，不能称原优化器无缝恢复。调整详情与失败检查保留在OPD_V21_AMENDMENT.md和run21-final/中。调整记录中的“行为未变”仅是当时按聚合指标的概括；交付时检查原始轨迹发现局部动作确有变化，见下文。'
@@ -138,25 +138,25 @@ def main():
 | 平均搜索步数 | {old['mean_steps']:.4f} | {new['mean_steps']:.4f} |
 | P95搜索步数 | {old['p95_steps']} | {new['p95_steps']} |
 | 规则尝试总次数 | {details['old']['rule_attempts']} | {details['new']['rule_attempts']} |
-| 发布簇数（含待说明的错误发布） | {details['old']['published']} | {details['new']['published']} |
-| 全簇检查成功的发布数 | {details['old']['successful_publishes']} | {details['new']['successful_publishes']} |
-| 首次尝试后拒绝的簇数 | {details['old']['early_rejects']} | {details['new']['early_rejects']} |
-| 合格页面覆盖率（簇平均） | {old['page_coverage']:.2%} | {new['page_coverage']:.2%} |
-| 严重缺陷率（簇平均） | {old['severe_rate']:.2%} | {new['severe_rate']:.2%} |
-| 错误发布簇数 | {old['unsafe_publications']} | {new['unsafe_publications']} |
+| 发布任务数（含待说明的错误发布） | {details['old']['published']} | {details['new']['published']} |
+| 整个任务检查成功的发布数 | {details['old']['successful_publishes']} | {details['new']['successful_publishes']} |
+| 首次尝试后拒绝的任务数 | {details['old']['early_rejects']} | {details['new']['early_rejects']} |
+| 合格页面覆盖率（任务平均） | {old['page_coverage']:.2%} | {new['page_coverage']:.2%} |
+| 严重缺陷率（任务平均） | {old['severe_rate']:.2%} | {new['severe_rate']:.2%} |
+| 错误发布任务数 | {old['unsafe_publications']} | {new['unsafe_publications']} |
 
-在新旧都成功的相同{len(both)}个簇上，平均步数分别为{details['old_steps_on_common_success']}、{details['new_steps_on_common_success']}。这些条件统计与全部23簇平均分开看，避免把提前放弃当成效率提高。
+在新旧都成功的相同{len(both)}个任务上，平均步数分别为{details['old_steps_on_common_success']}、{details['new_steps_on_common_success']}。这些条件统计与全部23个任务平均分开看，避免把提前放弃当成效率提高。
 
-最终规则发生变化的簇数：{details['rule_changed_clusters']}；动作序列发生变化的簇数：{details['action_sequence_changed_clusters']}。参数更新与搜索行为改变分开记录。
+最终规则发生变化的任务数：{details['rule_changed_clusters']}；动作序列发生变化的任务数：{details['action_sequence_changed_clusters']}。参数更新与搜索行为改变分开记录。
 
-为什么仍未提效：选中的新模型虽然在部分簇改变了动作，却仍总共尝试{details['new']['rule_attempts']}次规则，执行{details['new']['total_steps']}个动作，未减少实际搜索工作。提高学习率后的两个检查点均未通过护栏，最后一个还出现明显质量退步。这些证据说明本轮训练没有学出更短且保持质量的搜索路线；它们不能单独证明是数据、锚定约束或学习率中哪一项造成，因为本轮没有分别做消融实验。
+为什么仍未提效：选中的新模型虽然在部分任务改变了动作，却仍总共尝试{details['new']['rule_attempts']}次规则，执行{details['new']['total_steps']}个动作，未减少实际搜索工作。提高学习率后的两个检查点均未通过护栏，最后一个还出现明显质量退步。这些证据说明本轮训练没有学出更短且保持质量的搜索路线；它们不能单独证明是数据、锚定约束或学习率中哪一项造成，因为本轮没有分别做消融实验。
 
-额外交付解释检查：原先成功发布而新模型未成功的簇为{lost_successes}。这项检查只约束“是否可以称有效提效”的结论，不改变原始分数或搜索步数，也不修改训练过程和检查点选择。训练程序内部推荐标记与交付解释推荐如有不同，分别保留在原始result.json和comparison.json。
+额外交付解释检查：原先成功发布而新模型未成功的任务为{lost_successes}。这项检查只约束“是否可以称有效提效”的结论，不改变原始分数或搜索步数，也不修改训练过程和检查点选择。训练程序内部推荐标记与交付解释推荐如有不同，分别保留在原始result.json和comparison.json。
 
 ## 训练与成本
 
 - 学生：Qwen3-8B，在旧OPD的LoRA上追加训练；旧模型和历史结果未覆盖。
-- 数据：42个训练簇、965页，598个路线监督状态；训练簇每簇22或23页，仅含允许的train/reference页面。23个开发簇、527页用于本次对照。页面哈希检查{r['checked_page_hashes']}项。
+- 数据：42个训练任务、965页，598个路线监督状态；训练任务每个任务22或23页，仅含允许的train/reference页面。23个开发任务、527页用于本次对照。页面哈希检查{r['checked_page_hashes']}项。
 - 更新：{receipt['optimizer_updates']}次，实际覆盖{receipt['unique_states_seen']}/{receipt['dataset_states']}个状态。停止原因：{receipt['stop']}。展示的新候选来自第{r['selected_step']}次更新。
 - 交付的新候选相对旧OPD参数变化L1：{selected_audit['selected_parameter_delta_l1']:.6f}；第一阶段末次训练参数变化L1：{receipt['parameter_delta']:.6f}；固定旧策略参数变化：{receipt['reference_parameter_delta']}。第二阶段增量如有发生另见strength_receipt.json；梯度、loss和每次评测见原始日志。
 - GPU作业用时（含加载、烟测、训练和评测）：{r['gpu_seconds']/60:.2f}分钟；训练阶段墙钟用时（含期间评测）：{receipt['training_seconds']/60:.2f}分钟；峰值分配显存：{receipt['peak_memory_bytes']/1024**3:.2f}GiB。
@@ -173,9 +173,9 @@ def main():
 
 ## 分数与适用边界
 
-页面按完整性35%、纯净度30%、结构20%、标题7.5%、格式7.5%评分；每簇80%页面均分＋20%第十分位，再对簇等权平均。搜索步数仍为原子工具动作，未通过合并动作改变计数。
+页面按完整性35%、纯净度30%、结构20%、标题7.5%、格式7.5%评分；每个任务80%页面均分＋20%第十分位，再对任务等权平均。搜索步数仍为原子工具动作，未通过合并动作改变计数。
 
-开发簇已经多次参与选择，不是独立测试。Teacher参考为silver，不是人工真值。训练数据、动作候选和本轮方法都存在范围限制，不能由本次结果推断任意网站泛化。失败和退步簇完整保存在per_cluster_comparison.csv、step_analysis.json及逐步轨迹。
+开发任务已经多次参与选择，不是独立测试。Teacher参考为silver，不是人工真值。训练数据、动作候选和本轮方法都存在范围限制，不能由本次结果推断任意网站泛化。失败和退步任务完整保存在per_cluster_comparison.csv、step_analysis.json及逐步轨迹。
 
 ## 文件
 
@@ -186,7 +186,7 @@ def main():
     page=f'''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>新旧OPD训练对比</title>
 <style>body{{font:17px/1.8 system-ui,sans-serif;color:#17243b;background:#eef2f7;margin:0}}main{{max-width:1000px;margin:36px auto;padding:32px;background:white;border-radius:16px}}h1{{line-height:1.3}}table{{width:100%;border-collapse:collapse;margin:24px 0}}th,td{{padding:12px;text-align:left;border-bottom:1px solid #dce3ec}}th{{background:#e9f0fc}}.note{{padding:18px;background:#eff4fb;border-radius:8px}}pre{{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.9 system-ui}}a{{color:#1755ac}}</style>
 <main><h1>新旧OPD：质量与搜索效率</h1><p class="note">{html.escape(conclusion)}</p><table><thead><tr><th>模型</th><th>质量分</th><th>平均搜索步数</th></tr></thead><tbody>{htmlrows}</tbody></table>
-<p>本轮GPU用时{r['gpu_seconds']/60:.1f}分钟，新增API费用0元。23个开发簇、527页；已有逐页Teacher silver参考。</p><p><a href="REPORT.md">完整中文报告</a> · <a href="comparison.csv">对照表</a> · <a href="per_cluster_comparison.csv">逐簇结果</a> · <a href="step_analysis.json">搜索动作拆解</a></p><details><summary>展开完整说明与失败边界</summary><pre>{html.escape(report)}</pre></details></main></html>'''
+<p>本轮GPU用时{r['gpu_seconds']/60:.1f}分钟，新增API费用0元。23个开发任务、527页；已有逐页Teacher silver参考。</p><p><a href="REPORT.md">完整中文报告</a> · <a href="comparison.csv">对照表</a> · <a href="per_cluster_comparison.csv">逐任务结果</a> · <a href="step_analysis.json">搜索动作拆解</a></p><details><summary>展开完整说明与失败边界</summary><pre>{html.escape(report)}</pre></details></main></html>'''
     (OUT/'index.html').write_text(page,encoding='utf-8')
     # Cover uploaded inputs, all delivered source, logs, model files and new local reports.
     failures=[];source_checks=0

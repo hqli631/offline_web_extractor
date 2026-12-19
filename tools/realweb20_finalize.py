@@ -154,7 +154,7 @@ def main():
     steps_change=(observed['mean_steps']/baseline['mean_steps']-1)*100 if observed else None
     verdict=('达到质量保护和步数至少下降 10% 的目标，可以考虑替换旧 OPD。' if result['recommendation']
              else '本轮完成了真实训练，但没有同时达到质量保护和步数至少下降 10% 的目标，继续保留旧 OPD。')
-    table='| 模型 | 质量分 | 平均搜索步数 | 页面达标率 | 严重缺陷页比例 | 错误发布簇数 |\n|---|---:|---:|---:|---:|---:|\n'
+    table='| 模型 | 质量分 | 平均搜索步数 | 页面达标率 | 严重缺陷页比例 | 错误发布任务数 |\n|---|---:|---:|---:|---:|---:|\n'
     for r in comparisons:
         table+=f"| {r['model']} | {r['score100']:.2f} | {r['mean_steps']:.2f} | {r['page_coverage']:.2%} | {r['severe_rate']:.2%} | {r['unsafe_publications']} |\n"
     old_rows=rows(delivered/'run20/development-original.jsonl')
@@ -170,17 +170,17 @@ def main():
 
 ## 这轮做了什么
 
-训练对象是 Qwen3-8B 的旧共享 OPD adapter。先比较同一搜索状态下实际执行的不同路线，只在质量相近（相差最多 0.25 分）、无错误发布、没有新增严重缺陷的路线中，教模型优先走更短的路线。训练同时约束它不要偏离旧模型太多。
+训练对象是 Qwen3-8B 的旧OPD 策略 adapter。先比较同一搜索状态下实际执行的不同路线，只在质量相近（相差最多 0.25 分）、无错误发布、没有新增严重缺陷的路线中，教模型优先走更短的路线。训练同时约束它不要偏离旧模型太多。
 
-42 个训练簇和 23 个开发簇共 1,492 页，站点及页面哈希无交叉。185 个状态经过审计后，86 个状态、21 个训练簇可用，其中有 29 组同状态长短路线对。99 个没有合格路线的状态未用于监督。此次完成 {training['optimizer_updates']} 次参数更新；参考 adapter 参数变化为零，训练 adapter 参数实际变化为 {training['parameter_delta']:.6f}。
+42 个训练任务和 23 个开发任务共 1,492 页，站点及页面哈希无交叉。185 个状态经过审计后，86 个状态、21 个训练任务可用，其中有 29 组同状态长短路线对。99 个没有合格路线的状态未用于监督。此次完成 {training['optimizer_updates']} 次参数更新；参考 adapter 参数变化为零，训练 adapter 参数实际变化为 {training['parameter_delta']:.6f}。
 
 ## 怎样理解结果
 
-使用与旧结果相同的 23 个开发簇、527 页、工具、评分和搜索预算。质量分沿用原始规则：每簇 80% 页面均分加 20% 第十分位分，再对簇平均。页面达标率要求五项质量同时过线，因此它与质量分不是同一指标。开发集已反复使用，此对照不能当作独立测试；既有逐页 Teacher 参考是 silver，不是人工金标。
+使用与旧结果相同的 23 个开发任务、527 页、工具、评分和搜索预算。质量分沿用原始规则：每个任务 80% 页面均分加 20% 第十分位分，再对任务平均。页面达标率要求五项质量同时过线，因此它与质量分不是同一指标。开发集已反复使用，此对照不能当作独立测试；既有逐页 Teacher 参考是 silver，不是人工金标。
 
-训练停止原因：`{training['stop']}`。{'被选中的 adapter 已重新加载，并在全部开发簇复测一致。' if selected else '没有候选通过质量护栏。已训练候选也已重新加载，在全部开发簇复测一致，但不替换旧 OPD。'}
+训练停止原因：`{training['stop']}`。{'被选中的 adapter 已重新加载，并在全部开发任务复测一致。' if selected else '没有候选通过质量护栏。已训练候选也已重新加载，在全部开发任务复测一致，但不替换旧 OPD。'}
 
-这次有 {len(changed)} 个开发簇出现规则、步数或发布行为变化，其余 {len(dev_ids)-len(changed)} 个没有这些变化：
+这次有 {len(changed)} 个开发任务出现规则、步数或发布行为变化，其余 {len(dev_ids)-len(changed)} 个没有这些变化：
 
 {change_text}
 
@@ -190,15 +190,15 @@ def main():
 
 此次新增 Teacher API 调用 **0 次**，新增 API 费用 **0 元**。GPU 作业中，恢复批次计时 {result['gpu_seconds']/60:.1f} 分钟，首批旧模型评测计时 {initial_seconds/60:.1f} 分钟，候选重载核验 {reload_receipt['gpu_seconds']/60:.1f} 分钟；合计 {seconds/60:.1f} 分钟（不含首批模型加载等未单独计时开销）。实际使用用户已租服务器，租金未知，不记作免费。未超出原三小时作业预算。
 
-首次作业因部署缺少评测 manifest 结束，全部旧模型轨迹保留并复用。恢复版补齐 manifest、修正 adapter 子目录重载、采用与原目标梯度等价的逐动作计算以减少显存；远端两个梯度一致性测试通过。未修改原冻结数据、质量定义或历史结果。
+首次作业因部署缺少评测 manifest 结束，全部旧模型轨迹保留并使用。恢复版补齐 manifest、修正 adapter 子目录重载、采用与原目标梯度等价的逐动作计算以减少显存；远端两个梯度一致性测试通过。未修改原冻结数据、质量定义或历史结果。
 
 ## 文件
 
 - `outputs/realweb_training.v20.r12/comparison.csv`：新旧对比。
-- `outputs/realweb_training.v20.r12/per_cluster_comparison.csv`：全部开发簇的逐簇变化。
+- `outputs/realweb_training.v20.r12/per_cluster_comparison.csv`：全部开发任务的逐任务变化。
 - `outputs/realweb_training.v20.r12/recovery_downloaded/run20-recovery-1/`：loss、检查点、评测轨迹、最终结果。
 - `outputs/realweb_training.v20.r12/recovery_downloaded/training.log` 与 `recovery.training.log`：两次作业完整日志。
-- `outputs/realweb_training.v20.r12/final_audit.json`：数据隔离、哈希、秘密扫描与交付审计。
+- `outputs/realweb_training.v20.r12/final_audit.json`：数据隔离、哈希、凭据检查与交付审计。
 
 本轮到此结束。是否改善以表中实测结果为准，不追加 Teacher 调用或新训练循环。
 '''

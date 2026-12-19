@@ -8,7 +8,7 @@ rule_agent.run_agent(reference_pages, provider, ...) 的 reference_pages 只接�
 
 模型证据为每页 HTML 前 evidence_chars 个字符、截断标记和完整输入 SHA256。字节输入按 UTF-8 替换解码仅供提示展示；实际执行保留原字节。较长或其他编码网页可能缺失关键证据，这属于当前证据构造限制。网页内容在指令中标为不可信数据；该提示不保证消除提示注入。
 
-严格规则对象包含且仅包含 version（整数 1）、container_xpath（非空字符串）、exclude_xpaths（XPath 字符串列表）。执行器要求容器恰好一个元素，所有排除节点为容器后代；0 匹配、多匹配、标量 XPath、越界排除均返回明确失败。XPath 及抽取在可终止子进程执行。
+严格规则对象包含且仅包含 version（整数 1）、container_xpath（非空字符串）、exclude_xpaths（XPath 字符串列表）。执行器要求容器恰好一个元素，所有排除节点为容器后代；0 匹配、多匹配、标量 XPath、越界排除均返回明确失败。XPath 及提取在可终止子进程执行。
 
 每轮在所有参考页执行同一规则。反馈含执行状态、错误、匹配数、预测块数、标题及正文预览，不读标准答案。所有参考页均运行成功且有块时返回 runtime_accepted；这只证明规则可执行，内容完整性和纯净度须后续单独评测。
 

@@ -101,14 +101,14 @@ def run_reuse(config_path: Path) -> dict:
 
 
 def render_summary(report: dict) -> str:
-    lines = ["# 固定规则跨页复用", "", f"固定 XPath：`{report['rule']['container_xpath']}`", "",
+    lines = ["# XPath 配置批量执行与验证", "", f"固定 XPath：`{report['rule']['container_xpath']}`", "",
              f"规则指纹：`{report['rule_sha256']}`", "",
              "| 页面 | 用途 | 匹配数 | 状态 | 标题 | 块数 |", "| --- | --- | ---: | --- | --- | ---: |"]
     for row in report["pages"]:
         result = row["extraction"]
         title = result["title"].replace("|", "&#124;") if result else "—"
         lines.append(f"| {row['id']} | {row['role']} | {row['match_count']} | {row['status']} | {title} | {len(result['blocks']) if result else 0} |")
-    lines.extend(["", "容器唯一匹配只证明规则适用，不证明正文完整。quality为空表示没有完整参考；合成漂移与真实迁移必须分开报告。本工具不自动聚类、不回退、不逐页修规则。"])
+    lines.extend(["", "容器唯一匹配只证明配置适用，不证明正文完整。quality为空表示没有完整参考；合成漂移与真实迁移必须分开报告。本工具只执行给定配置，不负责自动选择页面、回退或逐页修订配置。"])
     for row in report["pages"]:
         if row["error"]:
             lines.extend(["", f"{row['id']} 错误：{row['error']}"])

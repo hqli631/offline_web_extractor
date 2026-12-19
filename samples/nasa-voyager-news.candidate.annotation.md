@@ -32,7 +32,7 @@
 - HTML SHA256：e7f443d226454244fd9c4a6532a1de1697c7463d69aadac8751c1ab396510e22。
 - expected：nasa-voyager-news.candidate.expected.json，20个blocks（15 paragraph、5 list_item），旧p视图15段。
 - expected SHA256：9d5e38d2394800e9652bc09d15d8b875da9c19acba7fba93aa2f5769e801ea08。
-- 转录方法：tools/annotations/nasa_reference.py，独立lxml读取并按已审读的具体子元素序号生成，非人工逐字键入，也未复用生产提取/渲染函数。脚本校验原HTML哈希、标题、子元素数量、列表项数量和末尾边界；已冻结expected存在时只校验相同内容，不覆盖。
+- 转录方法：tools/annotations/nasa_reference.py，独立lxml读取并按已审读的具体子元素序号生成，非人工逐字键入，也未使用生产提取/渲染函数。脚本校验原HTML哈希、标题、子元素数量、列表项数量和末尾边界；已冻结expected存在时只校验相同内容，不覆盖。
 - 2026-11-13：独立标注冻结完成；首轮预测尚未执行。
 
 先人工确定正文边界，再独立转录 expected.json；首次预测前不能依据程序输出修改标准答案。快照为完整响应，未静默截断。

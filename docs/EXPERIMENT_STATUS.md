@@ -1,10 +1,10 @@
 # 近期实验与结果使用范围
 
-主对照仍采用基础模型、SFT、SFT＋GRPO和原OPD的历史开发集结果。Rubrics RSI为独立实验，选定权重90.98分与训练终点91.86分分开报告，详见[RUBRICS_RSI](RUBRICS_RSI.md)。这些数据已用于模型选择，不是独立测试或人工金标。
+主对照仍采用基础模型、SFT、SFT＋GRPO和原OPD的历史开发集结果。Rubrics 奖励校准为独立实验，选定权重90.98分与训练终点91.86分分开报告，详见[RUBRICS_RSI](RUBRICS_RSI.md)。这些数据已用于模型选择，不是独立测试或人工金标。
 
 | 实验 | 状态与结论 | 记录 |
 |---|---|---|
-| v15 独立适配 | 已完成，作为补充实验保留，不替换共享策略 | [结果](../results/per_cluster_adaptation.v15/README.md) |
+| v15 独立适配 | 已完成，作为补充实验保留，不替换统一策略模型 | [结果](../results/per_cluster_adaptation.v15/README.md) |
 | v16–v17 监督准入 | 未达到训练门槛，没有参数更新或独立终评 | [v16](OPD_RSI_V16_REPORT.md)、[v17](OPD_RSI_V17_REPORT.md) |
 | v18 正文边界与候选供给 | 开发侧诊断，不作为策略训练收益 | [记录](OPD_RSI_V18_REPORT.md) |
 | v19 奖励修订配对训练 | 已训练，修订组未通过质量护栏，保留原OPD | [记录](OPD_RSI_V19_REPORT.md) |

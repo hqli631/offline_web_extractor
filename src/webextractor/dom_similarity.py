@@ -220,17 +220,17 @@ def render_report(report: dict) -> str:
     lines = ['# DOM结构相似度原型', '',
              f"显式阈值：{report['settings']['threshold']}；特征模式：{report['settings'].get('mode', 'full-counts')}。", '',
              '固定特征设置：`' + json.dumps(report['settings'], ensure_ascii=False) + '`', '',
-             '| 页面对 | 相似度 | 人工同组 | 阈值连边 | 最终同簇 | 样本类型 |',
+             '| 页面对 | 相似度 | 人工参考关系 | 阈值连边 | 最终任务一致 | 样本类型 |',
              '| --- | ---: | --- | --- | --- | --- |']
     for pair in report['pairs']:
         lines.append(f"| {pair['left']} / {pair['right']} | {pair['score']:.4f} | "
                      f"{pair['same_manual_group']} | {pair['threshold_edge']} | "
                      f"{pair['same_predicted_component']} | {'/'.join(pair['source_kinds'])} |")
     lines.extend(['', '连通分量：' + json.dumps(report['components'], ensure_ascii=False), '',
-                  f"误聚页面对：{len(report['false_merge_pairs'])}；漏聚页面对：{len(report['false_split_pairs'])}。", '',
-                  '这是标签结构基线；模板分组不保证同一XPath可复用，也不保证正文完整。阈值应在验证前冻结；站点公共外壳与包装层可能主导分数。'])
+                  f"错误合并页面对：{len(report['false_merge_pairs'])}；错误拆分页面对：{len(report['false_split_pairs'])}。", '',
+                  '这是基于DOM标签结构的相似度基线；结构相近不保证同一XPath在所有页面上有效，也不保证正文完整。阈值应在验证前冻结；站点公共外壳与包装层可能主导分数。'])
     for warning in report['chaining_warnings']:
-        lines.extend(['', '链式聚簇警告：' + json.dumps(warning, ensure_ascii=False)])
+        lines.extend(['', '连通关系传递风险：' + json.dumps(warning, ensure_ascii=False)])
     for error in report['errors']:
         lines.extend(['', '输入错误：' + json.dumps(error, ensure_ascii=False)])
     return '\n'.join(lines) + '\n'

@@ -1,0 +1,3392 @@
+[
+  {
+    "cluster_id": "berkeley-template-001",
+    "method": "base",
+    "score": 94.52553623087263,
+    "qualified_page_coverage": 0.5,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9295941019743472,
+      "structure": 0.9295941019743472,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/berkeley-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "berkeley-template-001",
+    "method": "sft",
+    "score": 94.52553623087263,
+    "qualified_page_coverage": 0.5,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9295941019743472,
+      "structure": 0.9295941019743472,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/berkeley-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "berkeley-template-001",
+    "method": "grpo",
+    "score": 94.52553623087263,
+    "qualified_page_coverage": 0.5,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9295941019743472,
+      "structure": 0.9295941019743472,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/berkeley-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "berkeley-template-001",
+    "method": "opd",
+    "score": 94.52553623087263,
+    "qualified_page_coverage": 0.5,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9295941019743472,
+      "structure": 0.9295941019743472,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/berkeley-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "method": "base",
+    "score": 93.91742555895259,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9073761984143743,
+      "structure": 0.9073761984143743,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' wp-block-wporg-sidebar-container ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' wp-block-wporg-sidebar-container-is-layout-flow ')]"
+      ]
+    },
+    "record": "downloaded/run15/wordpress-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "method": "sft",
+    "score": 97.04271985503574,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9724565393397795,
+      "structure": 0.9724565393397795,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/div[3]/div/main/article/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/wordpress-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "method": "grpo",
+    "score": 97.04271985503574,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9724565393397795,
+      "structure": 0.9724565393397795,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/div[3]/div/main/article/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/wordpress-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "method": "opd",
+    "score": 93.91742555895259,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9073761984143743,
+      "structure": 0.9073761984143743,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' wp-block-wporg-sidebar-container ')]"
+      ]
+    },
+    "record": "downloaded/run15/wordpress-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "method": "base",
+    "score": 97.74853054232747,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9638896415286238,
+      "structure": 0.9613247411707763,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' wp-block-wporg-sidebar-container ')]"
+      ]
+    },
+    "record": "downloaded/run15/wordpress-template-002/test-base.json"
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "method": "base",
+    "score": 66.72415793675277,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.7,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.46744538910368794,
+      "structure": 0.32491757924672093,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//body",
+      "exclude_xpaths": [
+        ".//nav",
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/debian-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "method": "sft",
+    "score": 67.20598213397139,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.7,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.48148212059971557,
+      "structure": 0.3338366641874032,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' book ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/debian-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "method": "grpo",
+    "score": 67.20598213397139,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.7,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.48148212059971557,
+      "structure": 0.3338366641874032,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' book ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/debian-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "method": "opd",
+    "score": 66.72415793675277,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.7,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.46744538910368794,
+      "structure": 0.32491757924672093,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//body",
+      "exclude_xpaths": [
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/debian-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "method": "base",
+    "score": 80.19671163478648,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9665734115779829,
+      "cleanliness": 0.9650360528819002,
+      "structure": 0.4660276679841897,
+      "title": 0.4332293272999035,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article//div[contains(concat(' ',normalize-space(@class),' '),' field--name-body ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-002/test-base.json"
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "method": "sft",
+    "score": 80.19671163478648,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9665734115779829,
+      "cleanliness": 0.9650360528819002,
+      "structure": 0.4660276679841897,
+      "title": 0.4332293272999035,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article//div[contains(concat(' ',normalize-space(@class),' '),' field--name-body ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-002/test-sft.json"
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "method": "grpo",
+    "score": 80.19671163478648,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9665734115779829,
+      "cleanliness": 0.9650360528819002,
+      "structure": 0.4660276679841897,
+      "title": 0.4332293272999035,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article//div[contains(concat(' ',normalize-space(@class),' '),' field--name-body ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-002/test-grpo.json"
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "method": "opd",
+    "score": 80.19671163478648,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9665734115779829,
+      "cleanliness": 0.9650360528819002,
+      "structure": 0.4660276679841897,
+      "title": 0.4332293272999035,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article//div[contains(concat(' ',normalize-space(@class),' '),' field--name-body ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-002/test-opd.json"
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "method": "base",
+    "score": 78.91154482560029,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.793297133935249,
+      "structure": 0.7699863770129339,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//body",
+      "exclude_xpaths": [
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/nginx-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "method": "base",
+    "score": 9.980573507713807,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.009385561783429605,
+      "cleanliness": 0.3472222222222222,
+      "structure": 0.0,
+      "title": 0.0,
+      "format": 0.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='banner']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/nginx-template-002/test-base.json"
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "method": "base",
+    "score": 94.91314946373991,
+    "qualified_page_coverage": 0.7777777777777778,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9746687426516689,
+      "cleanliness": 0.9546936185590396,
+      "structure": 0.9399217286888858,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' main ')]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/sympy-template-002/test-base.json"
+  },
+  {
+    "cluster_id": "react-template-001",
+    "method": "base",
+    "score": 90.53464519536857,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9218202217407448,
+      "structure": 0.9068204350144795,
+      "title": 1.0,
+      "format": 0.9155160782550034
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='__next']",
+      "exclude_xpaths": [
+        ".//nav",
+        ".//*[@role='navigation']",
+        ".//footer",
+        ".//aside"
+      ]
+    },
+    "record": "downloaded/run15/react-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "react-template-001",
+    "method": "sft",
+    "score": 90.79500493602669,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9276287296199808,
+      "structure": 0.9119870042191467,
+      "title": 1.0,
+      "format": 0.9155160782550034
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/div[3]/main/article/div/div[2]/div[1]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/react-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "react-template-001",
+    "method": "grpo",
+    "score": 90.79500493602669,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9276287296199808,
+      "structure": 0.9119870042191467,
+      "title": 1.0,
+      "format": 0.9155160782550034
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/div[3]/main/article/div/div[2]/div[1]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/react-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "react-template-001",
+    "method": "opd",
+    "score": 90.53464519536857,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9218202217407448,
+      "structure": 0.9068204350144795,
+      "title": 1.0,
+      "format": 0.9155160782550034
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/react-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "method": "base",
+    "score": 77.53990116131648,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.7853122508289838,
+      "structure": 0.24770912378329255,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/loc-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "method": "sft",
+    "score": 92.09942141695237,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8641134424005529,
+      "structure": 0.8641134424005529,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div",
+      "exclude_xpaths": [
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/loc-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "method": "grpo",
+    "score": 92.09942141695237,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8641134424005529,
+      "structure": 0.8641134424005529,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div",
+      "exclude_xpaths": [
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/loc-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "method": "opd",
+    "score": 92.09942141695237,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8641134424005529,
+      "structure": 0.8641134424005529,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div",
+      "exclude_xpaths": [
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/loc-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "method": "base",
+    "score": 80.58239025882204,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8535540869310635,
+      "cleanliness": 0.9964598483624219,
+      "structure": 0.8224040290033836,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__header ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__right-sidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' reference-layout__header ')]",
+        ".//aside",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-zh-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "method": "sft",
+    "score": 88.08239025882203,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8535540869310635,
+      "cleanliness": 0.9964598483624219,
+      "structure": 0.8224040290033836,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div/main/div[2]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-zh-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "method": "grpo",
+    "score": 88.08239025882203,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8535540869310635,
+      "cleanliness": 0.9964598483624219,
+      "structure": 0.8224040290033836,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div/main/div[2]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-zh-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "method": "opd",
+    "score": 80.58239025882204,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8535540869310635,
+      "cleanliness": 0.9964598483624219,
+      "structure": 0.8224040290033836,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__header ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__right-sidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' reference-layout__header ')]",
+        ".//aside",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-zh-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "method": "base",
+    "score": 97.1033243829263,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9980830670926517,
+      "cleanliness": 0.9789717873083307,
+      "structure": 0.948711324914418,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-footer-content ')]",
+        ".//footer",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-header-article ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-download-link-note ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-footer ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-footer-example ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-signature ')]"
+      ]
+    },
+    "record": "downloaded/run15/matplotlib-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "method": "sft",
+    "score": 97.1033243829263,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9980830670926517,
+      "cleanliness": 0.9789717873083307,
+      "structure": 0.948711324914418,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/main/div",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-header-article ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-download-link-note ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-footer ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-footer-example ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-signature ')]"
+      ]
+    },
+    "record": "downloaded/run15/matplotlib-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "method": "grpo",
+    "score": 97.1033243829263,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9980830670926517,
+      "cleanliness": 0.9789717873083307,
+      "structure": 0.948711324914418,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/main/div",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-header-article ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-download-link-note ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-footer ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-footer-example ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-signature ')]"
+      ]
+    },
+    "record": "downloaded/run15/matplotlib-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "method": "opd",
+    "score": 97.1033243829263,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9980830670926517,
+      "cleanliness": 0.9789717873083307,
+      "structure": 0.948711324914418,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/main/div",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-header-article ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-download-link-note ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-footer ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-footer-example ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sphx-glr-signature ')]"
+      ]
+    },
+    "record": "downloaded/run15/matplotlib-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "django-template-001",
+    "method": "base",
+    "score": 17.720898284038892,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.02039240752137879,
+      "cleanliness": 0.28823529411764703,
+      "structure": 0.0,
+      "title": 1.0,
+      "format": 0.2
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' header-tools ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/django-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "method": "base",
+    "score": 86.4304154389524,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8540092108993214,
+      "cleanliness": 0.9346129984427136,
+      "structure": 0.8213483928434984,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div/main/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/mdn-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "method": "sft",
+    "score": 88.62518397281643,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8442221778989548,
+      "cleanliness": 0.9967779609974322,
+      "structure": 0.8242680653231688,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div/main/div[2]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "method": "grpo",
+    "score": 88.62518397281643,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8442221778989548,
+      "cleanliness": 0.9967779609974322,
+      "structure": 0.8242680653231688,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div/main/div[2]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "method": "opd",
+    "score": 86.4304154389524,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8540092108993214,
+      "cleanliness": 0.9346129984427136,
+      "structure": 0.8213483928434984,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div/main/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/mdn-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "method": "base",
+    "score": 45.774782212753365,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.15879926576879633,
+      "cleanliness": 1.0,
+      "structure": 0.10335192396664968,
+      "title": 1.0,
+      "format": 0.2739007031241829
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[3]/main/div[2]/div/section[2]/article",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/ubuntu-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "go-template-001",
+    "method": "base",
+    "score": 22.398782843535503,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.02819968639997114,
+      "cleanliness": 0.39856115107913676,
+      "structure": 0.0,
+      "title": 1.0,
+      "format": 0.4
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' Header ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/go-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "go-template-001",
+    "method": "sft",
+    "score": 92.69937500330133,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9318299842294939,
+      "structure": 0.8891823586283113,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/go-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "go-template-001",
+    "method": "grpo",
+    "score": 92.69937500330133,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9318299842294939,
+      "structure": 0.8891823586283113,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/go-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "go-template-001",
+    "method": "opd",
+    "score": 26.831881945288355,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.007222170622977503,
+      "cleanliness": 0.556,
+      "structure": 0.0,
+      "title": 1.0,
+      "format": 0.4
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//section",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/go-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "method": "base",
+    "score": 66.68606104547831,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.3333333333333333,
+    "dimensions": {
+      "completeness": 0.6611167614416114,
+      "cleanliness": 0.9997309658326606,
+      "structure": 0.6377587569621499,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__header ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__right-sidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' reference-layout__header ')]",
+        ".//aside",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-template-002/test-base.json"
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "method": "sft",
+    "score": 66.68606104547831,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.3333333333333333,
+    "dimensions": {
+      "completeness": 0.6611167614416114,
+      "cleanliness": 0.9997309658326606,
+      "structure": 0.6377587569621499,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__header ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__right-sidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' reference-layout__header ')]",
+        ".//aside",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-template-002/test-sft.json"
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "method": "grpo",
+    "score": 74.1860610454783,
+    "qualified_page_coverage": 0.2222222222222222,
+    "severe_rate": 0.3333333333333333,
+    "dimensions": {
+      "completeness": 0.6611167614416114,
+      "cleanliness": 0.9997309658326606,
+      "structure": 0.6377587569621499,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div/main/div[2]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-template-002/test-grpo.json"
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "method": "opd",
+    "score": 66.68606104547831,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.3333333333333333,
+    "dimensions": {
+      "completeness": 0.6611167614416114,
+      "cleanliness": 0.9997309658326606,
+      "structure": 0.6377587569621499,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__header ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' layout__right-sidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' reference-layout__header ')]",
+        ".//aside",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' article-footer ')]"
+      ]
+    },
+    "record": "downloaded/run15/mdn-template-002/test-opd.json"
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "method": "base",
+    "score": 88.90011463796827,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9716852247362944,
+      "cleanliness": 0.9956608991705076,
+      "structure": 0.937032581919649,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' leftcol ')]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav",
+        ".//header"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-002/test-base.json"
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "method": "base",
+    "score": 96.6461578276573,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.958564659977147,
+      "structure": 0.958564659977147,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' article-container ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/llvm-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "method": "opd",
+    "score": 96.6461578276573,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.958564659977147,
+      "structure": 0.958564659977147,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' article-container ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/llvm-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "method": "base",
+    "score": 95.42203535665473,
+    "qualified_page_coverage": 0.5,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9291645910814779,
+      "structure": 0.9291645910814779,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='documenter']",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' docs-sidebar ')]",
+        ".//nav",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' docs-footer ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' breadcrumb ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' docs-sidebar-button ')]",
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/julia-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "method": "opd",
+    "score": 95.42203535665473,
+    "qualified_page_coverage": 0.5,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9291645910814779,
+      "structure": 0.9291645910814779,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='documenter']",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' docs-sidebar ')]",
+        ".//nav",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' docs-footer ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' breadcrumb ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' docs-sidebar-button ')]",
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/julia-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "method": "base",
+    "score": 10.645515185872819,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.00331205552331423,
+      "cleanliness": 0.37064746847355534,
+      "structure": 0.0,
+      "title": 0.0,
+      "format": 0.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' VPApp ')]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' VPSidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' has-sidebar ')]",
+        ".//aside",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/vue-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "method": "sft",
+    "score": 88.75012052956147,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9180152050435867,
+      "structure": 0.6848870479365834,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/main/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/scipy-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "method": "base",
+    "score": 30.84649864521556,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.02183408350044399,
+      "cleanliness": 0.5534886376314395,
+      "structure": 0.0,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/main/aside/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/w3c-template-003/test-base.json"
+  },
+  {
+    "cluster_id": "go-template-002",
+    "method": "base",
+    "score": 86.97003503872611,
+    "qualified_page_coverage": 0.1,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9718321079286607,
+      "structure": 0.8332291601504125,
+      "title": 0.3645794131951717,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div/div/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/go-template-002/test-base.json"
+  },
+  {
+    "cluster_id": "go-template-002",
+    "method": "sft",
+    "score": 93.9852842776315,
+    "qualified_page_coverage": 0.1,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9902553990616838,
+      "cleanliness": 1.0,
+      "structure": 0.9902553990616838,
+      "title": 0.3645794131951717,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div/div/div/div[1]/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/go-template-002/test-sft.json"
+  },
+  {
+    "cluster_id": "go-template-002",
+    "method": "grpo",
+    "score": 86.97003503872611,
+    "qualified_page_coverage": 0.1,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9718321079286607,
+      "structure": 0.8332291601504125,
+      "title": 0.3645794131951717,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div/div/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/go-template-002/test-grpo.json"
+  },
+  {
+    "cluster_id": "go-template-002",
+    "method": "opd",
+    "score": 86.97003503872611,
+    "qualified_page_coverage": 0.1,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9718321079286607,
+      "structure": 0.8332291601504125,
+      "title": 0.3645794131951717,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/div/div/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/go-template-002/test-opd.json"
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "method": "base",
+    "score": 80.35972753780814,
+    "qualified_page_coverage": 0.1,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9281127455327705,
+      "structure": 0.25995670995670994,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": [
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/loc-template-002/test-base.json"
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "method": "sft",
+    "score": 88.013353115727,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9679525222551929,
+      "structure": 0.9679525222551929,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": [
+        ".//footer",
+        ".//header"
+      ]
+    },
+    "record": "downloaded/run15/loc-template-002/test-sft.json"
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "method": "grpo",
+    "score": 88.013353115727,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9679525222551929,
+      "structure": 0.9679525222551929,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": [
+        ".//footer",
+        ".//header"
+      ]
+    },
+    "record": "downloaded/run15/loc-template-002/test-grpo.json"
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "method": "opd",
+    "score": 80.35972753780814,
+    "qualified_page_coverage": 0.1,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9281127455327705,
+      "structure": 0.25995670995670994,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": [
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/loc-template-002/test-opd.json"
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "method": "base",
+    "score": 93.72059961950578,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9321124681353629,
+      "cleanliness": 0.9960865217637608,
+      "structure": 0.839859917770436,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' leftcol ')]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-004/test-base.json"
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "method": "sft",
+    "score": 93.72059961950578,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9321124681353629,
+      "cleanliness": 0.9960865217637608,
+      "structure": 0.839859917770436,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-004/test-sft.json"
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "method": "grpo",
+    "score": 93.72059961950578,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9321124681353629,
+      "cleanliness": 0.9960865217637608,
+      "structure": 0.839859917770436,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-004/test-grpo.json"
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "method": "opd",
+    "score": 93.72059961950578,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9321124681353629,
+      "cleanliness": 0.9960865217637608,
+      "structure": 0.839859917770436,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' leftcol ')]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-004/test-opd.json"
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "method": "base",
+    "score": 25.77936133470623,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.2217341323929552,
+      "cleanliness": 0.12505240130963952,
+      "structure": 0.0,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='docs-side-nav-container']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/mongodb-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "method": "sft",
+    "score": 94.9540390117589,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9207259752939725,
+      "structure": 0.9207259752939725,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' Breadcrumbs-module_Q4D7hq_root ')]",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/mongodb-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "method": "grpo",
+    "score": 94.9540390117589,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9207259752939725,
+      "structure": 0.9207259752939725,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' Breadcrumbs-module_Q4D7hq_root ')]",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/mongodb-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "method": "opd",
+    "score": 94.9540390117589,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9207259752939725,
+      "structure": 0.9207259752939725,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' Breadcrumbs-module_Q4D7hq_root ')]",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/mongodb-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "method": "base",
+    "score": 83.8536606061928,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9931352356092112,
+      "structure": 0.5879779483040352,
+      "title": 0.2413050771343633,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='mdbook-body-container']",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' sidebar ')]",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/extra-rust-538988f1b7/test-base.json"
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "method": "sft",
+    "score": 94.64135001430672,
+    "qualified_page_coverage": 0.5,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9983242857148934,
+      "structure": 0.9372128851540615,
+      "title": 0.6318395816930128,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/extra-rust-538988f1b7/test-sft.json"
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "method": "grpo",
+    "score": 83.8536606061928,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9931352356092112,
+      "structure": 0.5879779483040352,
+      "title": 0.2413050771343633,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='mdbook-page-wrapper']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/extra-rust-538988f1b7/test-grpo.json"
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "method": "opd",
+    "score": 92.44168015302397,
+    "qualified_page_coverage": 0.1,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9972528876753936,
+      "structure": 0.9163721361737132,
+      "title": 0.3250888609181471,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='mdbook-content']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/extra-rust-538988f1b7/test-opd.json"
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "method": "base",
+    "score": 72.0,
+    "qualified_page_coverage": 0.9,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 0.9,
+      "cleanliness": 0.9,
+      "structure": 0.9,
+      "title": 0.9,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//section",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/extra-python-0933a87f79/test-base.json"
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "method": "sft",
+    "score": 72.0,
+    "qualified_page_coverage": 0.9,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 0.9,
+      "cleanliness": 0.9,
+      "structure": 0.9,
+      "title": 0.9,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//section",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/extra-python-0933a87f79/test-sft.json"
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "method": "grpo",
+    "score": 72.0,
+    "qualified_page_coverage": 0.9,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 0.9,
+      "cleanliness": 0.9,
+      "structure": 0.9,
+      "title": 0.9,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//section",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/extra-python-0933a87f79/test-grpo.json"
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "method": "opd",
+    "score": 72.0,
+    "qualified_page_coverage": 0.9,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 0.9,
+      "cleanliness": 0.9,
+      "structure": 0.9,
+      "title": 0.9,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//section",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/extra-python-0933a87f79/test-opd.json"
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "method": "base",
+    "score": 24.383534649795834,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.01864529544179282,
+      "cleanliness": 0.5612111855320684,
+      "structure": 0.0,
+      "title": 1.0,
+      "format": 0.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' sphinxsidebar ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/extra-flask-1937c3d4ca/test-base.json"
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "method": "base",
+    "score": 67.16902050776703,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.5908878676766949,
+      "cleanliness": 1.0,
+      "structure": 0.5908878676766949,
+      "title": 1.0,
+      "format": 0.03344060992477145
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' try_examples_outer_container ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' try_examples_outer_iframe ')]"
+      ]
+    },
+    "record": "downloaded/run15/numpy-template-001-refined-2cbeabcd/test-base.json"
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "method": "opd",
+    "score": 94.27162418670044,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.948483995219733,
+      "structure": 0.8122127037131281,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/numpy-template-001-refined-2cbeabcd/test-opd.json"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "method": "base",
+    "score": 82.23783497934608,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 0.7337018187361617,
+      "cleanliness": 1.0,
+      "structure": 0.7337018187361617,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div[7]/div/div[1]/div/div/div/div/div[2]/article/div[2]/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-001-refined-83ba5fb5/test-base.json"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "method": "sft",
+    "score": 82.23783497934608,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 0.7337018187361617,
+      "cleanliness": 1.0,
+      "structure": 0.7337018187361617,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div[7]/div/div[1]/div/div/div/div/div[2]/article/div[2]/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-001-refined-83ba5fb5/test-sft.json"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "method": "grpo",
+    "score": 82.23783497934608,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 0.7337018187361617,
+      "cleanliness": 1.0,
+      "structure": 0.7337018187361617,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div[7]/div/div[1]/div/div/div/div/div[2]/article/div[2]/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-001-refined-83ba5fb5/test-grpo.json"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "method": "opd",
+    "score": 82.23783497934608,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 0.7337018187361617,
+      "cleanliness": 1.0,
+      "structure": 0.7337018187361617,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div[7]/div/div[1]/div/div/div/div/div[2]/article/div[2]/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-001-refined-83ba5fb5/test-opd.json"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "method": "base",
+    "score": 94.61443956532997,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9140898026925715,
+      "structure": 0.9140898026925715,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div[7]/div/div[1]/div/div/div/div/div[2]/article/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-001-refined-40e6987a/test-base.json"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "method": "sft",
+    "score": 94.61443956532997,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9140898026925715,
+      "structure": 0.9140898026925715,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div[7]/div/div[1]/div/div/div/div/div[2]/article/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-001-refined-40e6987a/test-sft.json"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "method": "grpo",
+    "score": 94.61443956532997,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9140898026925715,
+      "structure": 0.9140898026925715,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[2]/div[7]/div/div[1]/div/div/div/div/div[2]/article/div[2]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-001-refined-40e6987a/test-grpo.json"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "method": "opd",
+    "score": 94.61443956532997,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9140898026925715,
+      "structure": 0.9140898026925715,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='block-cam-system-main']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cambridge-template-001-refined-40e6987a/test-opd.json"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "method": "base",
+    "score": 93.37385476255793,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9989724217631664,
+      "cleanliness": 0.8867285199499693,
+      "structure": 0.8867285199499693,
+      "title": 1.0,
+      "format": 0.9988784084431942
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/div[3]/main/div[3]/div[3]/div[1]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' archwiki-template-meta-related-articles-start ')]"
+      ]
+    },
+    "record": "downloaded/run15/archwiki-zh-template-001-refined-230f8ff1/test-base.json"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "method": "sft",
+    "score": 93.27833633403537,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.885376520518476,
+      "structure": 0.8772518369332998,
+      "title": 1.0,
+      "format": 0.9988784084431942
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/div[3]/main/div[3]/div[3]/div[1]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/archwiki-zh-template-001-refined-230f8ff1/test-sft.json"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "method": "grpo",
+    "score": 93.27833633403537,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.885376520518476,
+      "structure": 0.8772518369332998,
+      "title": 1.0,
+      "format": 0.9988784084431942
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/div[3]/main/div[3]/div[3]/div[1]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/archwiki-zh-template-001-refined-230f8ff1/test-grpo.json"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "method": "opd",
+    "score": 93.37385476255793,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9989724217631664,
+      "cleanliness": 0.8867285199499693,
+      "structure": 0.8867285199499693,
+      "title": 1.0,
+      "format": 0.9988784084431942
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/div[3]/main/div[3]/div[3]/div[1]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' archwiki-template-meta-related-articles-start ')]"
+      ]
+    },
+    "record": "downloaded/run15/archwiki-zh-template-001-refined-230f8ff1/test-opd.json"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "method": "base",
+    "score": 94.97518298852503,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.918324887213126,
+      "structure": 0.918324887213126,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='mw-content-text']",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' printfooter ')]"
+      ]
+    },
+    "record": "downloaded/run15/archwiki-zh-template-001-refined-5b3c3c1e/test-base.json"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "method": "sft",
+    "score": 94.97518298852503,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.918324887213126,
+      "structure": 0.918324887213126,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/div[3]/main/div[3]/div[3]/div[1]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/archwiki-zh-template-001-refined-5b3c3c1e/test-sft.json"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "method": "grpo",
+    "score": 94.97518298852503,
+    "qualified_page_coverage": 0.3,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.918324887213126,
+      "structure": 0.918324887213126,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/div[3]/main/div[3]/div[3]/div[1]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/archwiki-zh-template-001-refined-5b3c3c1e/test-grpo.json"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "method": "opd",
+    "score": 85.52007806648018,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.8735152045624524,
+      "cleanliness": 0.9061973253089274,
+      "structure": 0.8018081002007944,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/div[3]/main/div[3]/div[3]/div[1]",
+      "exclude_xpaths": [
+        ".//aside"
+      ]
+    },
+    "record": "downloaded/run15/archwiki-zh-template-001-refined-5b3c3c1e/test-opd.json"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "method": "base",
+    "score": 83.86405792652077,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8428436331449303,
+      "structure": 0.8428436331449303,
+      "title": 1.0,
+      "format": 0.8430027581259593
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar--primary ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar--secondary ')]",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/fastapi-template-001-refined-c25412fc/test-base.json"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "method": "sft",
+    "score": 83.86405792652077,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8428436331449303,
+      "structure": 0.8428436331449303,
+      "title": 1.0,
+      "format": 0.8430027581259593
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' md-container ')]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-footer ')]",
+        ".//footer",
+        ".//nav",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar--primary ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar--secondary ')]"
+      ]
+    },
+    "record": "downloaded/run15/fastapi-template-001-refined-c25412fc/test-sft.json"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "method": "grpo",
+    "score": 83.86405792652077,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8428436331449303,
+      "structure": 0.8428436331449303,
+      "title": 1.0,
+      "format": 0.8430027581259593
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' md-container ')]",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-footer ')]",
+        ".//footer",
+        ".//nav",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar--primary ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' md-sidebar--secondary ')]"
+      ]
+    },
+    "record": "downloaded/run15/fastapi-template-001-refined-c25412fc/test-grpo.json"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "method": "opd",
+    "score": 83.86405792652077,
+    "qualified_page_coverage": 0.4,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8428436331449303,
+      "structure": 0.8428436331449303,
+      "title": 1.0,
+      "format": 0.8430027581259593
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/fastapi-template-001-refined-c25412fc/test-opd.json"
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "method": "base",
+    "score": 94.38469744411871,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9504064425921493,
+      "cleanliness": 0.9998260869565219,
+      "structure": 0.950232529548671,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/section[2]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/nobel-template-001-refined-5ab801b0/test-base.json"
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "method": "sft",
+    "score": 93.78036695363998,
+    "qualified_page_coverage": 0.6,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9553244753790345,
+      "cleanliness": 0.9773494954305143,
+      "structure": 0.9320112571715997,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/nobel-template-001-refined-5ab801b0/test-sft.json"
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "method": "grpo",
+    "score": 93.78036695363998,
+    "qualified_page_coverage": 0.6,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9553244753790345,
+      "cleanliness": 0.9773494954305143,
+      "structure": 0.9320112571715997,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/nobel-template-001-refined-5ab801b0/test-grpo.json"
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "method": "opd",
+    "score": 94.38469744411871,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 0.9504064425921493,
+      "cleanliness": 0.9998260869565219,
+      "structure": 0.950232529548671,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": true,
+    "unsafe_publication": true,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/main/section[2]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//footer"
+      ]
+    },
+    "record": "downloaded/run15/nobel-template-001-refined-5ab801b0/test-opd.json"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "method": "base",
+    "score": 95.21518987341773,
+    "qualified_page_coverage": 0.9,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9658227848101266,
+      "structure": 0.9658227848101266,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cern-template-001-refined-07d86c20/test-base.json"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "method": "sft",
+    "score": 95.21518987341773,
+    "qualified_page_coverage": 0.9,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9658227848101266,
+      "structure": 0.9658227848101266,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/main/div/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cern-template-001-refined-07d86c20/test-sft.json"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "method": "grpo",
+    "score": 95.21518987341773,
+    "qualified_page_coverage": 0.9,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9658227848101266,
+      "structure": 0.9658227848101266,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/main/div/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cern-template-001-refined-07d86c20/test-grpo.json"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "method": "opd",
+    "score": 95.21518987341773,
+    "qualified_page_coverage": 0.9,
+    "severe_rate": 0.1,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9658227848101266,
+      "structure": 0.9658227848101266,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/main/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cern-template-001-refined-07d86c20/test-opd.json"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "method": "base",
+    "score": 95.61034734271576,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9471336835678941,
+      "structure": 0.9471336835678941,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/main/div",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-sidebar-secondary ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-footer-article ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-header-article ')]"
+      ]
+    },
+    "record": "downloaded/run15/sklearn-template-001-refined-80c0cc9b/test-base.json"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "method": "sft",
+    "score": 95.61034734271576,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9471336835678941,
+      "structure": 0.9471336835678941,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-footer-content ')]",
+        ".//footer",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-sidebar-secondary ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-footer-article ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-header-article ')]"
+      ]
+    },
+    "record": "downloaded/run15/sklearn-template-001-refined-80c0cc9b/test-sft.json"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "method": "grpo",
+    "score": 95.61034734271576,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9471336835678941,
+      "structure": 0.9471336835678941,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-footer-content ')]",
+        ".//footer",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-sidebar-secondary ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-footer-article ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-header-article ')]"
+      ]
+    },
+    "record": "downloaded/run15/sklearn-template-001-refined-80c0cc9b/test-grpo.json"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "method": "opd",
+    "score": 95.61034734271576,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9471336835678941,
+      "structure": 0.9471336835678941,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div[4]/div/main/div",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-sidebar-secondary ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-footer-article ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' bd-header-article ')]"
+      ]
+    },
+    "record": "downloaded/run15/sklearn-template-001-refined-80c0cc9b/test-opd.json"
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "method": "base",
+    "score": 95.02346512636915,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9455866281592289,
+      "structure": 0.9455866281592289,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' documentation ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/opensuse-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "method": "sft",
+    "score": 95.02346512636915,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9455866281592289,
+      "structure": 0.9455866281592289,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' documentation ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/opensuse-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "method": "grpo",
+    "score": 95.02346512636915,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9455866281592289,
+      "structure": 0.9455866281592289,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' documentation ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/opensuse-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "method": "opd",
+    "score": 95.02346512636915,
+    "qualified_page_coverage": 0.8,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9455866281592289,
+      "structure": 0.9455866281592289,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' documentation ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/opensuse-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "method": "base",
+    "score": 39.50653600986227,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.4,
+    "dimensions": {
+      "completeness": 0.6,
+      "cleanliness": 0.5906104979954694,
+      "structure": 0.30824275362318837,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' sect1 ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/postgres-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "method": "sft",
+    "score": 60.42981240675139,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.77718323639273,
+      "cleanliness": 0.9401758268957388,
+      "structure": 0.2833333333333333,
+      "title": 0.1,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='docContent']",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' navfooter ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' navheader ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' toc ')]"
+      ]
+    },
+    "record": "downloaded/run15/postgres-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "method": "grpo",
+    "score": 60.42981240675139,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.77718323639273,
+      "cleanliness": 0.9401758268957388,
+      "structure": 0.2833333333333333,
+      "title": 0.1,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='docContent']",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' navfooter ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' navheader ')]",
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' toc ')]"
+      ]
+    },
+    "record": "downloaded/run15/postgres-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "method": "opd",
+    "score": 70.29868592352435,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.6,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.7170965646278956,
+      "structure": 0.4598151919531272,
+      "title": 0.1,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='pgContentWrap']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/postgres-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "method": "base",
+    "score": 93.04277485116467,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9050583606004802,
+      "structure": 0.8339747761859606,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='bodyContent']",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' printfooter ')]"
+      ]
+    },
+    "record": "downloaded/run15/archlinux-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "method": "opd",
+    "score": 93.04277485116467,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.9050583606004802,
+      "structure": 0.8339747761859606,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='bodyContent']",
+      "exclude_xpaths": [
+        ".//*[contains(concat(' ',normalize-space(@class),' '),' printfooter ')]"
+      ]
+    },
+    "record": "downloaded/run15/archlinux-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "method": "base",
+    "score": 72.18641129862361,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.7883235571590002,
+      "cleanliness": 0.8589461096045822,
+      "structure": 0.7805499862084588,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' leftcol ')]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "method": "sft",
+    "score": 64.52867697468925,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.7820878226198834,
+      "cleanliness": 0.8588615345368634,
+      "structure": 0.7363353800336971,
+      "title": 0.12105495726372228,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//main",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav",
+        ".//header"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "method": "grpo",
+    "score": 72.18641129862361,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.7883235571590002,
+      "cleanliness": 0.8589461096045822,
+      "structure": 0.7805499862084588,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' leftcol ')]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "method": "opd",
+    "score": 72.18641129862361,
+    "qualified_page_coverage": 0.7,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.7883235571590002,
+      "cleanliness": 0.8589461096045822,
+      "structure": 0.7805499862084588,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' leftcol ')]",
+      "exclude_xpaths": [
+        ".//aside",
+        ".//nav"
+      ]
+    },
+    "record": "downloaded/run15/w3c-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "php-template-001",
+    "method": "base",
+    "score": 12.551778572148937,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.013557804043176297,
+      "cleanliness": 0.11578947368421051,
+      "structure": 0.0013888888888888887,
+      "title": 0.7,
+      "format": 0.7
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' page-tools ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/php-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "php-template-001",
+    "method": "sft",
+    "score": 66.76071007981591,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.7,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.5655695614729613,
+      "structure": 0.47556066805829217,
+      "title": 0.7,
+      "format": 0.7646423878015158
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='layout']",
+      "exclude_xpaths": [
+        ".//aside"
+      ]
+    },
+    "record": "downloaded/run15/php-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "php-template-001",
+    "method": "grpo",
+    "score": 66.76071007981591,
+    "qualified_page_coverage": 0.2,
+    "severe_rate": 0.7,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.5655695614729613,
+      "structure": 0.47556066805829217,
+      "title": 0.7,
+      "format": 0.7646423878015158
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='layout']",
+      "exclude_xpaths": [
+        ".//aside"
+      ]
+    },
+    "record": "downloaded/run15/php-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "php-template-001",
+    "method": "opd",
+    "score": 14.76190369933543,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 1.0,
+    "dimensions": {
+      "completeness": 0.018246560690551132,
+      "cleanliness": 0.164,
+      "structure": 0.0013888888888888887,
+      "title": 0.7,
+      "format": 0.7
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='search-modal__backdrop']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/php-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "method": "base",
+    "score": 80.22874191296741,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8803890479609435,
+      "structure": 0.2333333333333333,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "/html/body/div/div/header/div/div[2]/main/div",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cornell-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "method": "sft",
+    "score": 80.22874191296741,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8803890479609435,
+      "structure": 0.2333333333333333,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='block-chronicle-content']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cornell-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "method": "grpo",
+    "score": 80.22874191296741,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8803890479609435,
+      "structure": 0.2333333333333333,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//*[@id='block-chronicle-content']",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cornell-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "method": "opd",
+    "score": 80.22874191296741,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.0,
+    "dimensions": {
+      "completeness": 1.0,
+      "cleanliness": 0.8803890479609435,
+      "structure": 0.2333333333333333,
+      "title": 1.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//article",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/cornell-template-001/test-opd.json"
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "method": "base",
+    "score": 45.250113125029806,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.8,
+      "cleanliness": 0.752088046876242,
+      "structure": 0.0,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' section ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/debian-zh-template-001/test-base.json"
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "method": "sft",
+    "score": 45.250113125029806,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.8,
+      "cleanliness": 0.752088046876242,
+      "structure": 0.0,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' section ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/debian-zh-template-001/test-sft.json"
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "method": "grpo",
+    "score": 45.250113125029806,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.8,
+      "cleanliness": 0.752088046876242,
+      "structure": 0.0,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' section ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/debian-zh-template-001/test-grpo.json"
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "method": "opd",
+    "score": 45.250113125029806,
+    "qualified_page_coverage": 0.0,
+    "severe_rate": 0.2,
+    "dimensions": {
+      "completeness": 0.8,
+      "cleanliness": 0.752088046876242,
+      "structure": 0.0,
+      "title": 0.0,
+      "format": 1.0
+    },
+    "published": false,
+    "unsafe_publication": false,
+    "rule": {
+      "version": 1,
+      "container_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' section ')]",
+      "exclude_xpaths": []
+    },
+    "record": "downloaded/run15/debian-zh-template-001/test-opd.json"
+  }
+]

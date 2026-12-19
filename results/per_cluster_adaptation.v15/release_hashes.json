@@ -1,0 +1,28 @@
+{
+  "files": {
+    "artifact_locations.json": "0d655b8208d3075c48c5ea1dbb339413a2e161ac1d91b8e273676ca572e0bd5b",
+    "comparison.csv": "bdcdab872321ce7f881bde48cb8d0a99a896ed7e719d9a24e2a7306a0926be31",
+    "comparison.json": "86d48e288fecd93f0e1c0f546ff59de4e1e7d9aa225366aa8916488aa180c5ef",
+    "config.json": "b2a878af930150212d0b790a8382377a110f03f0636f271afff1b1bfa7afea02",
+    "cost_summary.json": "629329f8275cf74d2936fbef1440d24af3dd35b302cf7e9d8914902730cc9c54",
+    "data_audit.json": "b206045c0b126373dbacdb666281b91640bc134d87f7e63ed02c1fc1bbea6a21",
+    "delivery_audit.json": "5f2738c54e41c359f75c2931a4c826e6152be27a752a14f67dd1102050714701",
+    "delivery_sources.json": "baff0b0e915484c15375efbcb93089892e1bab1ac23aa7f63b686838e0db7c2c",
+    "failure_cases.json": "bac52dc083b003c75e0cabedf80000525efe01bcf6a6683f33a92657546b0dea",
+    "FINAL_REPORT.md": "67cf15d6949032af6cebb93e119e3e9d913df99417162fbf1ff57e7bf92ea32d",
+    "grpo_vs_sft.json": "2135beab7220abb1a651f4fe2a6c29e2f2e8760da3fb4dced3cb55821ccaa8f2",
+    "historical_cost_snapshot.json": "cdb0957888168f04d6b339d998187459778246f444d47cc9119be6cafec979d7",
+    "index.html": "fb8f2bb81f925ec8281574fe368c7f1ee5f4976f7320746aa134128e8264164d",
+    "model_hashes.json": "ce36ade75169a7c61a0780d092698f58d0169627dc2fc8f804215423d2a061e5",
+    "model_index.json": "c17416563562f3359e177d455e09e3a20f0b35580c0ab1dc3ad97ace9b6359c9",
+    "paired_changes.json": "7bb2b21f64de84d48a321e866cbc1d7c4a660efa190a6af540e4ea0336865cfc",
+    "partitions.json": "e6c97cd841049bae3698c2ad8b894dd9f999e84583e7820abe5beee8d1ee3540",
+    "per_cluster.csv": "fb59c421124940fcce100cae129717baca02f832877f4380b8f79322860a0747",
+    "per_cluster.json": "f835d2832273678bc0898dd24e81ad1dae67e3ed1f78d4872852b601a5061d95",
+    "plain_conclusion.json": "da3b48e5b64cd5570238c33cd312c425932785194ac51822e194cd8c7c9d28f0",
+    "README.md": "a9533c5feecf2e889754e94bf1fd07d42b90ee4e8d7e84b15fdb57c4a07c791d",
+    "resource_amendment.json": "e7273c99ad25247949cac8e344cf4100852e5d967888aca4791146a0d8c0d4d1"
+  },
+  "configured_secret_scan_passed": true,
+  "files_scanned": 22
+}

@@ -16,3 +16,14 @@ html/
 model/
 run[0-9]*/
 experiment[0-9]*/
+
+# Personal career materials are outside the project publication scope.
+*.docx
+*.pptx
+*.pdf
+~$*
+**/简历*/
+**/改简历/
+**/面试PPT/
+**/职位*/
+**/求职*/

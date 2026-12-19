@@ -1,7 +1,7 @@
 # Evidence manifests hash exact result bytes on all operating systems.
 *.py text eol=lf
 *.md text eol=lf
-results/** -text
+results/** -text whitespace=cr-at-eol
 samples/** -text
 # Preserve deployed RSI source bytes for source_provenance.json verification.
 examples/rubrics_rsi/scripts/** -text whitespace=cr-at-eol

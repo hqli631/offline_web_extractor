@@ -1,0 +1,1172 @@
+[
+  {
+    "cluster_id": "berkeley-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\berkeley-template-001\\sft\\adapter",
+    "model_sha256": "3a86b2b8289b64ba546afe424672a22377012bf32cf9f53cb363577ab0ee478e"
+  },
+  {
+    "cluster_id": "berkeley-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\berkeley-template-001\\grpo\\adapter",
+    "model_sha256": "3a86b2b8289b64ba546afe424672a22377012bf32cf9f53cb363577ab0ee478e"
+  },
+  {
+    "cluster_id": "berkeley-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\berkeley-template-001\\opd\\adapter",
+    "model_sha256": "7b703383c71d5c2f0d777bbf987a8a771f90ad168f4a9d7337b1b778e77dec91"
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\wordpress-template-001\\sft\\adapter",
+    "model_sha256": "690ae5135193fb3abb4c6e825bafe35ca99942fec32629b89104387fd6fd5daf"
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\wordpress-template-001\\grpo\\adapter",
+    "model_sha256": "6ab05939ebc80be3852a7341882a3dd8adf2902dfd7eb0e942d81abd5ed3fd22"
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\wordpress-template-001\\opd\\adapter",
+    "model_sha256": "51bc37c627948361ef342d651700bbee835817b5988c5cb88aa5e068f2d64fb4"
+  },
+  {
+    "cluster_id": "numpy-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-002\\sft\\adapter",
+    "model_sha256": "b770626a5b29989ae3e00b0990555f7db274534071f0f96a2e796e9983eba0be"
+  },
+  {
+    "cluster_id": "numpy-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-002\\grpo\\adapter",
+    "model_sha256": "b770626a5b29989ae3e00b0990555f7db274534071f0f96a2e796e9983eba0be"
+  },
+  {
+    "cluster_id": "numpy-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-002\\opd\\adapter",
+    "model_sha256": "241f7a102c1f6f1cac76651b669df264f4a537ae77fe450259219118409c8397"
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\wordpress-template-002\\sft\\adapter",
+    "model_sha256": "2c67eed9243220c5cd6d0ee5756e80acf8409019ebfb49a66d2e80e42ba62e7e"
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\wordpress-template-002\\grpo\\adapter",
+    "model_sha256": "2c67eed9243220c5cd6d0ee5756e80acf8409019ebfb49a66d2e80e42ba62e7e"
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\wordpress-template-002\\opd\\adapter",
+    "model_sha256": "57d757055129e83b67addf4ae87536c22b68e50d3a1b04114853f62532d7eaa9"
+  },
+  {
+    "cluster_id": "sympy-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sympy-template-001\\sft\\adapter",
+    "model_sha256": "23dc5f586ada327ef3c02fc40e38d73f06f7415e8124b18a086ce58c7b179bbc"
+  },
+  {
+    "cluster_id": "sympy-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sympy-template-001\\grpo\\adapter",
+    "model_sha256": "23dc5f586ada327ef3c02fc40e38d73f06f7415e8124b18a086ce58c7b179bbc"
+  },
+  {
+    "cluster_id": "sympy-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sympy-template-001\\opd\\adapter",
+    "model_sha256": "18cace75b86e2d9494722ac1bac41b7f05eaf002b9bf71b79c7fea02e667418f"
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\debian-template-001\\sft\\adapter",
+    "model_sha256": "7f575a706d786d3dcf2c574583c03e4e6e240e5dc968c2c18e20dddc60b9d057"
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\debian-template-001\\grpo\\adapter",
+    "model_sha256": "7f575a706d786d3dcf2c574583c03e4e6e240e5dc968c2c18e20dddc60b9d057"
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\debian-template-001\\opd\\adapter",
+    "model_sha256": "9999e45aad7e14315ca5b433cb7183519e3af22d1e1ead6bdb37a61793ee744a"
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-002\\sft\\adapter",
+    "model_sha256": "9b390ae83ecc122eb92f1af5ff848a4ac92deb97b5ae688652ff79ffb7935228"
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-002\\grpo\\adapter",
+    "model_sha256": "9b390ae83ecc122eb92f1af5ff848a4ac92deb97b5ae688652ff79ffb7935228"
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-002\\opd\\adapter",
+    "model_sha256": "30058a4b0f78d1eb9c89432d12487512a24bb74ebf1d35184f9d061bf0ec0e0a"
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nginx-template-001\\sft\\adapter",
+    "model_sha256": "3204f06526d47857702774722a362abe7b64d352c153e28c623e8824e9f65bf7"
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nginx-template-001\\grpo\\adapter",
+    "model_sha256": "a2524c8475bf9b9c94977227df0a403a0594473155044ab8e7f6c7ce76d9719a"
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nginx-template-001\\opd\\adapter",
+    "model_sha256": "b8fa994f46d9ad58d85a45f7a272b8ce8846b544474ebc913ec17789e56226b5"
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nginx-template-002\\sft\\adapter",
+    "model_sha256": "d608ae9b4c7871a52fe86b9bc2304e345ba6902170328d3c4398fb44ad380c28"
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nginx-template-002\\grpo\\adapter",
+    "model_sha256": "d608ae9b4c7871a52fe86b9bc2304e345ba6902170328d3c4398fb44ad380c28"
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nginx-template-002\\opd\\adapter",
+    "model_sha256": "18a5522b3b0be00b49dc05849c04b9634627fb3023045b780ffeaaa5660a6e74"
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sympy-template-002\\sft\\adapter",
+    "model_sha256": "bc76cd8dd154253983b1ecec38e24c0612bf12d97ed5bb3dde155b2c222f2a4e"
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sympy-template-002\\grpo\\adapter",
+    "model_sha256": "fa6ad9f38ea45b0004838317656c18878e1c36a31dfe301548e39500ad3fb2c0"
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sympy-template-002\\opd\\adapter",
+    "model_sha256": "405ecf2044d3674368f1562d42a3cf0ad664613d1bdca025d9d01b5ee62b91c2"
+  },
+  {
+    "cluster_id": "react-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\react-template-001\\sft\\adapter",
+    "model_sha256": "3642f3dc79bc94346c46831bf1087476523a0b733bcee0b55d3c2018da1a6705"
+  },
+  {
+    "cluster_id": "react-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\react-template-001\\grpo\\adapter",
+    "model_sha256": "3642f3dc79bc94346c46831bf1087476523a0b733bcee0b55d3c2018da1a6705"
+  },
+  {
+    "cluster_id": "react-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\react-template-001\\opd\\adapter",
+    "model_sha256": "b1996afadae56f0ba43c4a10cd34364cef08153465c85281148aab74f8409c5d"
+  },
+  {
+    "cluster_id": "pandas-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-001\\sft\\adapter",
+    "model_sha256": "940da42fa51be04a3ae183f5c30e343bb1d16a86e1369f83a06e568ffea7b854"
+  },
+  {
+    "cluster_id": "pandas-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-001\\grpo\\adapter",
+    "model_sha256": "ec4d6486d1cc2d8b7a0e620b82482af04e4479476c6a68b1f102f8eb5c63ff7d"
+  },
+  {
+    "cluster_id": "pandas-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-001\\opd\\adapter",
+    "model_sha256": "82732cbfd52602d019ecd5ad5cb263cd7ffe93b0aeeacde48c78935bdd7b5b88"
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\loc-template-001\\sft\\adapter",
+    "model_sha256": "2d5c7087f0c8de9d30f738d438c9857a93c58f9c0ed86e346b091ddc90570bcb"
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\loc-template-001\\grpo\\adapter",
+    "model_sha256": "2d5c7087f0c8de9d30f738d438c9857a93c58f9c0ed86e346b091ddc90570bcb"
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\loc-template-001\\opd\\adapter",
+    "model_sha256": "6c76edf4ebc06acb6193f696358b1243122ca836b0a510317ca334c1657c916d"
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-zh-template-001\\sft\\adapter",
+    "model_sha256": "decc66ecfd34832873f6d234ae697f54c4ecccba5f61f8fd7db1a60670f02390"
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-zh-template-001\\grpo\\adapter",
+    "model_sha256": "8d43f5bed48c44ddc3bf595332fe3949046cd9fd92f3b9352dd5c80bf3a9e0e2"
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-zh-template-001\\opd\\adapter",
+    "model_sha256": "29fdddea2efbf59eefe00602e27f7cf4a86a056e2a83963a072962ca8bfc92a7"
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\matplotlib-template-001\\sft\\adapter",
+    "model_sha256": "8a409432a51e50597a8e8c2b2115d947674e44e454801674661d36fc01616e70"
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\matplotlib-template-001\\grpo\\adapter",
+    "model_sha256": "896de12d8427f390e807d5a19d4807bdb01a2488e92c12278374b693bb9fdfe0"
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\matplotlib-template-001\\opd\\adapter",
+    "model_sha256": "2abc31da47dcb59fb2de331634e2badc7b5e6f833631ab695d21d5147fdd6707"
+  },
+  {
+    "cluster_id": "django-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\django-template-001\\sft\\adapter",
+    "model_sha256": "75baf7103fe639fdbe922ff3ff564747e257700f04045ed901d4bf644053023a"
+  },
+  {
+    "cluster_id": "django-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\django-template-001\\grpo\\adapter",
+    "model_sha256": "75baf7103fe639fdbe922ff3ff564747e257700f04045ed901d4bf644053023a"
+  },
+  {
+    "cluster_id": "django-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\django-template-001\\opd\\adapter",
+    "model_sha256": "afcfe5e4bde518c04f93c04d8252313ac36971821cb487814805d88b46cd3e74"
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-template-001\\sft\\adapter",
+    "model_sha256": "8bc3a55a336f1441da36ed6f7e91bf261479b380f826fb64902e13ebee8cee0e"
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-template-001\\grpo\\adapter",
+    "model_sha256": "8bc3a55a336f1441da36ed6f7e91bf261479b380f826fb64902e13ebee8cee0e"
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-template-001\\opd\\adapter",
+    "model_sha256": "22fc213b13e1433d74eecca3cf6d3cb7460cb0dee43b8336db53fe96ee9d4a77"
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\ubuntu-template-001\\sft\\adapter",
+    "model_sha256": "1dc43986a0c985c328a4ba3491156e54cf33a3624b8e5b92c9f94f1b2dbfb7da"
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\ubuntu-template-001\\grpo\\adapter",
+    "model_sha256": "cb84355c70c93adb89cc32d9afc4b81022f369a26c212f91fb1a4175e0010be9"
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\ubuntu-template-001\\opd\\adapter",
+    "model_sha256": "ff0b23f0dd16d3a5742ad33b7ecdbd3cc84c53ff1f14cd5730566fc002723eff"
+  },
+  {
+    "cluster_id": "pandas-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-002\\sft\\adapter",
+    "model_sha256": "b83b154573bc85f9ca29c2dcc05b91ce22d82d635de018ea7f24c5d40f76061c"
+  },
+  {
+    "cluster_id": "pandas-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-002\\grpo\\adapter",
+    "model_sha256": "33b447c93e0568d715ac5a58db2d98f5c1d977c4aa285788f3bc4f1c4b2c9c43"
+  },
+  {
+    "cluster_id": "pandas-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-002\\opd\\adapter",
+    "model_sha256": "f8d25d2dc656526833410adffdb6af4025f1dd6f76412a7c856a792d641f1e1a"
+  },
+  {
+    "cluster_id": "go-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\go-template-001\\sft\\adapter",
+    "model_sha256": "b4926fc0301f9974248b4e7ae601a05394d83111f09725cd22d0ad86f59cf422"
+  },
+  {
+    "cluster_id": "go-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\go-template-001\\grpo\\adapter",
+    "model_sha256": "33c4892e9c81670e3bbd59d0af6b8c3c03365c35d68a88f2252895f7675ceaab"
+  },
+  {
+    "cluster_id": "go-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\go-template-001\\opd\\adapter",
+    "model_sha256": "14668db4a386412a5fdb08c1803f6151386d4be2ff759e20358ab46f0a350776"
+  },
+  {
+    "cluster_id": "jupyter-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\jupyter-template-001\\sft\\adapter",
+    "model_sha256": "d8afe8a9585fa8e7cc505f2c1478c040dc44b1cc9658efd2e32ef7f7f8b28dcd"
+  },
+  {
+    "cluster_id": "jupyter-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\jupyter-template-001\\grpo\\adapter",
+    "model_sha256": "790be56738d7c10afcaa9e206b014e6ecbce31189382366f88b6bb689da8c7a1"
+  },
+  {
+    "cluster_id": "jupyter-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\jupyter-template-001\\opd\\adapter",
+    "model_sha256": "517fbfaa5d95909fb1b018592d817345205395d4b746f2a4712829dcf867d786"
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-template-002\\sft\\adapter",
+    "model_sha256": "5e719a2d67a45b55832d5841a6a9b6cfd49fb1c01f955c0adde3b268a3adf91c"
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-template-002\\grpo\\adapter",
+    "model_sha256": "84ba043a3d7f96b2c8c60c1c8e023efd329f8babe00a78acbfba9d14efa08061"
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mdn-template-002\\opd\\adapter",
+    "model_sha256": "64be529a0eefe596e6e084e689d53c0994526992b3083804b151b80304a6603b"
+  },
+  {
+    "cluster_id": "ruby-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\ruby-template-002\\sft\\adapter",
+    "model_sha256": "93d467c648fadfd8717ad5fb358235af7c32e12f6a5be8b63f6cb9caba29a657"
+  },
+  {
+    "cluster_id": "ruby-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\ruby-template-002\\grpo\\adapter",
+    "model_sha256": "fe800c153ba46c92b682f887cef28450fe0d098b9f12e62a5008595c69d8df57"
+  },
+  {
+    "cluster_id": "ruby-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\ruby-template-002\\opd\\adapter",
+    "model_sha256": "9141474eb847083765908283f69bd5517ea133a47ed4b04abcc134da416a4bca"
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-002\\sft\\adapter",
+    "model_sha256": "7e297cc73795374c9cfba47f3861de84a602d8692064c9699cd8b27c1913dc37"
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-002\\grpo\\adapter",
+    "model_sha256": "d2b006d707bdd1c4cc220a420eb2684880772846ff594608b86859637c4f87e6"
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-002\\opd\\adapter",
+    "model_sha256": "ace187c2f63317be376466796af322d603c216b1e7234c903647f1a5e7743c37"
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\llvm-template-001\\sft\\adapter",
+    "model_sha256": "2eabfe01b4ee86de207481ed0ff05b4d86817613d88048a5fcf6e9afe68b9b01"
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\llvm-template-001\\grpo\\adapter",
+    "model_sha256": "be70268771fa223026a33304a7dbfbe5695389c321bf302b68367c146d59e524"
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\llvm-template-001\\opd\\adapter",
+    "model_sha256": "241de882e8460d111f981126737dd01ba2588cfcebb4596233d1c3987d8b5819"
+  },
+  {
+    "cluster_id": "matplotlib-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\matplotlib-template-002\\sft\\adapter",
+    "model_sha256": "1358c197e2d3c1cd98d983f572aa4db83875646e6b9c53191cca22258b50281e"
+  },
+  {
+    "cluster_id": "matplotlib-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\matplotlib-template-002\\grpo\\adapter",
+    "model_sha256": "008866d2ece77a16fc7cc33570d5db7347773d5a72b59eca93853704226cc355"
+  },
+  {
+    "cluster_id": "matplotlib-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\matplotlib-template-002\\opd\\adapter",
+    "model_sha256": "dd318544e98f7118a8dc195aab764d634b89af9a923ced19f588a0fd75b0238e"
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\julia-template-001\\sft\\adapter",
+    "model_sha256": "20e080b87fd6387a55d5ccf5c38ecd89d7fc3f03e7705491259482d04528bd42"
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\julia-template-001\\grpo\\adapter",
+    "model_sha256": "035a1e31ca390fd037309cddc1c9783c9ffa74a8d4f79b953c6669993194ec4c"
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\julia-template-001\\opd\\adapter",
+    "model_sha256": "bf7a085ca58c187572f2697b2df774e8e8df8c59ccb68e7617923989488a30fa"
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\vue-template-001\\sft\\adapter",
+    "model_sha256": "9122c45605bbcd4a4a05b27449f1cfcb66cba572ea4c69c53ba4148ff81c974d"
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\vue-template-001\\grpo\\adapter",
+    "model_sha256": "fce636cf3e52364cddd16f483665e625e3069781fdcecda2bc688b2e05c84e99"
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\vue-template-001\\opd\\adapter",
+    "model_sha256": "73aab3b4a2597112885fe4ddc9f3555c368c7a03f55be184b297248b94bad770"
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\scipy-template-001\\sft\\adapter",
+    "model_sha256": "a9e0d8fdd77ebbb1eebfd3cead1b54a7d95f27d77b51d32718908f91b4a8d5d1"
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\scipy-template-001\\grpo\\adapter",
+    "model_sha256": "6090e33eea1ebece82372debd91034aff2c68124380fc9f618104f1f88491bd0"
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\scipy-template-001\\opd\\adapter",
+    "model_sha256": "f7f30411fef7abd288678852f645ad72e1712ce55e9337aa86e429fe49bbfe28"
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-003\\sft\\adapter",
+    "model_sha256": "d4b2b4ec2eae49615e739c63c7fc6897de55e518fe36927722863478e0aa7552"
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-003\\grpo\\adapter",
+    "model_sha256": "d4b2b4ec2eae49615e739c63c7fc6897de55e518fe36927722863478e0aa7552"
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-003\\opd\\adapter",
+    "model_sha256": "ce45cd859bdaedc42ca4179e1f8406d53e5a3dbc4fd26cd8854fc2003d9ad6b1"
+  },
+  {
+    "cluster_id": "go-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\go-template-002\\sft\\adapter",
+    "model_sha256": "87ebd8c63ce817d37f293a16ba018a6039b76342bd7ca96c1f98de3850f1c55a"
+  },
+  {
+    "cluster_id": "go-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\go-template-002\\grpo\\adapter",
+    "model_sha256": "91b5b76207603c8465c1248b48e7bdbd7177fa9b23683f8f4d5f245a40b33616"
+  },
+  {
+    "cluster_id": "go-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\go-template-002\\opd\\adapter",
+    "model_sha256": "9f6eeea24d33330f5c1805d12243593b60006fc0ea69e997ede105b916c86c2c"
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\loc-template-002\\sft\\adapter",
+    "model_sha256": "68931dbd0552712a85e535c2379e6a9b9f208d563b50ff69e0dc46f021af0eeb"
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\loc-template-002\\grpo\\adapter",
+    "model_sha256": "96f312bea0d92560bdcacdcfbfc5eaadb9bca2d0ffc48bb29a5ba763fc6451c9"
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\loc-template-002\\opd\\adapter",
+    "model_sha256": "3ca4b94147ffacbec0367b5dd343c60f290d30af9ff9d866a03fff5e66ce471d"
+  },
+  {
+    "cluster_id": "pandas-template-003",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-003\\sft\\adapter",
+    "model_sha256": "0623ff8b3dd9bafb530e223b9c3a151d7f3e1d5fed98df350f45527392d0ee7a"
+  },
+  {
+    "cluster_id": "pandas-template-003",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-003\\grpo\\adapter",
+    "model_sha256": "0623ff8b3dd9bafb530e223b9c3a151d7f3e1d5fed98df350f45527392d0ee7a"
+  },
+  {
+    "cluster_id": "pandas-template-003",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\pandas-template-003\\opd\\adapter",
+    "model_sha256": "008db27ac522c59b5e605ee73ff52c409b0500adbc6a8c5e64b174928dbab104"
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-004\\sft\\adapter",
+    "model_sha256": "80e3c4ec499e2933464f5184a9cb8addcc6a25dbb07158f4ba7f17a19ba71b1c"
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-004\\grpo\\adapter",
+    "model_sha256": "80e3c4ec499e2933464f5184a9cb8addcc6a25dbb07158f4ba7f17a19ba71b1c"
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-004\\opd\\adapter",
+    "model_sha256": "e595c991faee64f61faecade8bd0d68be5f72f60e84b8b58a3f9ceab5094fdad"
+  },
+  {
+    "cluster_id": "w3c-template-005",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-005\\sft\\adapter",
+    "model_sha256": "9dff669123d0073f16553f861b92a845c731f2fdc05cc2e39d990dfac9d052d6"
+  },
+  {
+    "cluster_id": "w3c-template-005",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-005\\grpo\\adapter",
+    "model_sha256": "9dff669123d0073f16553f861b92a845c731f2fdc05cc2e39d990dfac9d052d6"
+  },
+  {
+    "cluster_id": "w3c-template-005",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-005\\opd\\adapter",
+    "model_sha256": "67a2ddb644cd5ac4e741fe7136f4e49ebd5f284cae418093105a035876a871bf"
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mongodb-template-001\\sft\\adapter",
+    "model_sha256": "34c441a28509ffcfcb3c7d3f74675d8a281f421355126d6234854b2b1fe31e8a"
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mongodb-template-001\\grpo\\adapter",
+    "model_sha256": "ffd8f4cb0c94228476457c28a8737639d93a35ceadf34932c8df59aaf110d562"
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\mongodb-template-001\\opd\\adapter",
+    "model_sha256": "35fb1b1779a4c6204696886907d02f54558504274ec2b5f0bfec88333b1dfa3f"
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-rust-538988f1b7\\sft\\adapter",
+    "model_sha256": "4a6da36555726f3077f4e0408776fc50b9edac821b7a69c3ec702b7209717695"
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-rust-538988f1b7\\grpo\\adapter",
+    "model_sha256": "7d38ac0a5911795eeb743d595d8c09aeb35c44a661d1336ac78ba317e55adaaa"
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-rust-538988f1b7\\opd\\adapter",
+    "model_sha256": "5365ec83e9be44ce4d639b192a41a571b9118ce5d7ccdd7cf0c7fb07183bfebd"
+  },
+  {
+    "cluster_id": "extra-django-dcdb424ef6",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-django-dcdb424ef6\\sft\\adapter",
+    "model_sha256": "8da682c69129b0e09ebac4eb9fdf346e4d406f3fff9283da5cdb857eb10bde04"
+  },
+  {
+    "cluster_id": "extra-django-dcdb424ef6",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-django-dcdb424ef6\\grpo\\adapter",
+    "model_sha256": "8da682c69129b0e09ebac4eb9fdf346e4d406f3fff9283da5cdb857eb10bde04"
+  },
+  {
+    "cluster_id": "extra-django-dcdb424ef6",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-django-dcdb424ef6\\opd\\adapter",
+    "model_sha256": "8ee50826fbcc6d8336387f6e70f017c904e267408d4b5c9274bc821fdd0f28be"
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-python-0933a87f79\\sft\\adapter",
+    "model_sha256": "fa1a63c042b1b0745099a51f3a6c16b8fc835a8ff8971d14fa2d7a4db116604a"
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-python-0933a87f79\\grpo\\adapter",
+    "model_sha256": "5adf1b73f662175aaf761770bef33a81640ffcaf160dde295f5aa1b3641fe9af"
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-python-0933a87f79\\opd\\adapter",
+    "model_sha256": "eb74440cade92838e0e401d0963f4950d3b7f188c82d56fb17d4293fae7d8347"
+  },
+  {
+    "cluster_id": "extra-sympy-71f25575b3",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-sympy-71f25575b3\\sft\\adapter",
+    "model_sha256": "98ee8e1d0fd0430bfc9a81b27d4d82dc28da005c5970b71d80f3086b448673dc"
+  },
+  {
+    "cluster_id": "extra-sympy-71f25575b3",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-sympy-71f25575b3\\grpo\\adapter",
+    "model_sha256": "98ee8e1d0fd0430bfc9a81b27d4d82dc28da005c5970b71d80f3086b448673dc"
+  },
+  {
+    "cluster_id": "extra-sympy-71f25575b3",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-sympy-71f25575b3\\opd\\adapter",
+    "model_sha256": "abd82a15960e31f35077121667335d143a4970667f27ecb7df0738971ab300db"
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-flask-1937c3d4ca\\sft\\adapter",
+    "model_sha256": "82bf75d3b2763665144775b2f9cce2987f620a3a0bca88ff84f1210d137067f4"
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-flask-1937c3d4ca\\grpo\\adapter",
+    "model_sha256": "af7c25e4502925a9208ed29a78e1c70a989a3238bd7200fc7ea012ceb729ac72"
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-flask-1937c3d4ca\\opd\\adapter",
+    "model_sha256": "7c84e838f7e965958cfd44f493b9d1765cd2a19def3d8a115f0fed390c16cf80"
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-001-refined-2cbeabcd\\sft\\adapter",
+    "model_sha256": "fb50d2f3d39b241a57a3a4090d3a71cffcd1ff7e1cae05815184cbcafd5533b5"
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-001-refined-2cbeabcd\\grpo\\adapter",
+    "model_sha256": "fb50d2f3d39b241a57a3a4090d3a71cffcd1ff7e1cae05815184cbcafd5533b5"
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-001-refined-2cbeabcd\\opd\\adapter",
+    "model_sha256": "2c3ce957f6285117bf992791ef2cf22c2de08c978ead4b75a0e139836f052927"
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-cac0bdd9",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-001-refined-cac0bdd9\\sft\\adapter",
+    "model_sha256": "9018fe595553c24b445e9db612d19986bde76e4e6a0c82bb0816c23cbe246308"
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-cac0bdd9",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-001-refined-cac0bdd9\\grpo\\adapter",
+    "model_sha256": "9018fe595553c24b445e9db612d19986bde76e4e6a0c82bb0816c23cbe246308"
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-cac0bdd9",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\numpy-template-001-refined-cac0bdd9\\opd\\adapter",
+    "model_sha256": "7ec6a6000b2feb10754de34414c1a4d22b16374de36288632135fba961b4d860"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-001-refined-83ba5fb5\\sft\\adapter",
+    "model_sha256": "2b718316e4d23abc8254dcf85eeaf6a2647d71611ac7a3220fac403aadc4bc1e"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-001-refined-83ba5fb5\\grpo\\adapter",
+    "model_sha256": "eee3b3461e410e38224dfa847ca96829da426736e9abe835b89cca2189d69856"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-001-refined-83ba5fb5\\opd\\adapter",
+    "model_sha256": "784274495053417884e9b9b5a3e3752aba298c19dbaa90b43c5de36437b2d819"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-001-refined-40e6987a\\sft\\adapter",
+    "model_sha256": "14518f7f7c8595bf9d9a67383b448ad2d6d205bdb9ef42efb2234c0437112477"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-001-refined-40e6987a\\grpo\\adapter",
+    "model_sha256": "e3d02cb2b30e99967b201c2a4389009addd6b9855623333b7688c2406b737ebc"
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cambridge-template-001-refined-40e6987a\\opd\\adapter",
+    "model_sha256": "f7d6aa7268421722e5fcf0781c00ea1958c207671d281314d5778a075c52210c"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archwiki-zh-template-001-refined-230f8ff1\\sft\\adapter",
+    "model_sha256": "9cdbbd93b584e216d3c73533a7bade2a4eea4938657496bdca107edeeb6f6a69"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archwiki-zh-template-001-refined-230f8ff1\\grpo\\adapter",
+    "model_sha256": "9affd99ca250de6e87f63553c8323bdc5a7b9133f79ef3926ac28d9e53ee37f5"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archwiki-zh-template-001-refined-230f8ff1\\opd\\adapter",
+    "model_sha256": "7400c9905b5e87984464fd3085850adccef61392bd6c453c815efb1354b93e86"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archwiki-zh-template-001-refined-5b3c3c1e\\sft\\adapter",
+    "model_sha256": "0fcec3bdfccae6b78725b686dec685c81c257bb5e9e0cfd4c7ddc3aec684688d"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archwiki-zh-template-001-refined-5b3c3c1e\\grpo\\adapter",
+    "model_sha256": "ae70c19109187ac4c702e056857cf7ee7f11193402ddd101eee49406d95830e0"
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archwiki-zh-template-001-refined-5b3c3c1e\\opd\\adapter",
+    "model_sha256": "4ed5eaee05f14964d870a1149be65582d1cbd3ac6051c9c0df0319984d5f7d5a"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-a8238239",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\fastapi-template-001-refined-a8238239\\sft\\adapter",
+    "model_sha256": "6581530f99b786f789ab9ea048328fb30c8426bed75451dafee5c6205ca58d45"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-a8238239",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\fastapi-template-001-refined-a8238239\\grpo\\adapter",
+    "model_sha256": "0ae0920cbd8717adf29c57ce35890bec93badaeb112562aeb76a1a7c8c1dddf5"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-a8238239",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\fastapi-template-001-refined-a8238239\\opd\\adapter",
+    "model_sha256": "8f3057e1278afafda747ae13bdfb51ea933b0148550be8e28aef86fa8cd269f4"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\fastapi-template-001-refined-c25412fc\\sft\\adapter",
+    "model_sha256": "5773efacbee66e7f6c110065d4237667a9edb9aa826ed0bc604cf82e652abf1a"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\fastapi-template-001-refined-c25412fc\\grpo\\adapter",
+    "model_sha256": "5773efacbee66e7f6c110065d4237667a9edb9aa826ed0bc604cf82e652abf1a"
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\fastapi-template-001-refined-c25412fc\\opd\\adapter",
+    "model_sha256": "2614feac4e38a84c36185c536c200caa79a5185659acbcb1c928c1f21aef7b72"
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nobel-template-001-refined-5ab801b0\\sft\\adapter",
+    "model_sha256": "787ce83143abd71fb79f2a7085dd75858e5188a4199f9461d8688b4c57a80a1e"
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nobel-template-001-refined-5ab801b0\\grpo\\adapter",
+    "model_sha256": "787ce83143abd71fb79f2a7085dd75858e5188a4199f9461d8688b4c57a80a1e"
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\nobel-template-001-refined-5ab801b0\\opd\\adapter",
+    "model_sha256": "a515610c2181786b1cb2ba83410936623908e849e5759f718aad4d9754587b5f"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cern-template-001-refined-07d86c20\\sft\\adapter",
+    "model_sha256": "85f3ded9a09a87e4f6307e3c35691be49f6e36042d5469db6a8372328597fd6f"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cern-template-001-refined-07d86c20\\grpo\\adapter",
+    "model_sha256": "85f3ded9a09a87e4f6307e3c35691be49f6e36042d5469db6a8372328597fd6f"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cern-template-001-refined-07d86c20\\opd\\adapter",
+    "model_sha256": "40ea9e655b85153529f981fc140ea309d2c8c6d3d8ca6b474913c4621c603563"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-6cfe80bb",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cern-template-001-refined-6cfe80bb\\sft\\adapter",
+    "model_sha256": "617b76aa18f7f9dd9fe3ffde4d2498f0116e583ca65621493c968d1280ac6257"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-6cfe80bb",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cern-template-001-refined-6cfe80bb\\grpo\\adapter",
+    "model_sha256": "617b76aa18f7f9dd9fe3ffde4d2498f0116e583ca65621493c968d1280ac6257"
+  },
+  {
+    "cluster_id": "cern-template-001-refined-6cfe80bb",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cern-template-001-refined-6cfe80bb\\opd\\adapter",
+    "model_sha256": "af0de890fb01eba192ddf2d4a5969e2098ce596177d4fe3a4fb7e3691246195d"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sklearn-template-001-refined-80c0cc9b\\sft\\adapter",
+    "model_sha256": "152380015471c818ec4f6eb3c14b41545caafaa7d7129bb48d8f1ea84803b737"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sklearn-template-001-refined-80c0cc9b\\grpo\\adapter",
+    "model_sha256": "152380015471c818ec4f6eb3c14b41545caafaa7d7129bb48d8f1ea84803b737"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sklearn-template-001-refined-80c0cc9b\\opd\\adapter",
+    "model_sha256": "944a1ee8b0423841645c9d3c3d802e0d692b09b9519ad1f68c0a9672054980af"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-39fad1e2",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sklearn-template-001-refined-39fad1e2\\sft\\adapter",
+    "model_sha256": "e0a01d54c43f53b65a2bd449ae19950e70a93d0b9fde7b0d38dbfac1a467dd9b"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-39fad1e2",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sklearn-template-001-refined-39fad1e2\\grpo\\adapter",
+    "model_sha256": "c16512c6476cde06b222a16700ec5222324cacc1b339024192f45874b99b4fd2"
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-39fad1e2",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\sklearn-template-001-refined-39fad1e2\\opd\\adapter",
+    "model_sha256": "e3b3addb634948875cd125262e7dc85119afe9af646fa7075867adb860608828"
+  },
+  {
+    "cluster_id": "typescript-template-001-refined-a98dae7b",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\typescript-template-001-refined-a98dae7b\\sft\\adapter",
+    "model_sha256": "b9ee031e94871fe26b1d29c72118b69468c76e1daf608a2c7973c4294ef796bd"
+  },
+  {
+    "cluster_id": "typescript-template-001-refined-a98dae7b",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\typescript-template-001-refined-a98dae7b\\grpo\\adapter",
+    "model_sha256": "b9ee031e94871fe26b1d29c72118b69468c76e1daf608a2c7973c4294ef796bd"
+  },
+  {
+    "cluster_id": "typescript-template-001-refined-a98dae7b",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\typescript-template-001-refined-a98dae7b\\opd\\adapter",
+    "model_sha256": "f2844785ff30ff3e2d06f4fcb1640115d34dcdca892cbbc02d9261ae5406423a"
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\opensuse-template-001\\sft\\adapter",
+    "model_sha256": "f3537acc6e297f3d3ca1770e5fbe08734a89651fbcf1e495b6d65b3e6803aca1"
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\opensuse-template-001\\grpo\\adapter",
+    "model_sha256": "3c59ac5432a8b12e77fc332aac0b5b2f2c2914f97c77d87f9fc0c14e75676086"
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\opensuse-template-001\\opd\\adapter",
+    "model_sha256": "d56ec3e6467396a9b2003af0a83d943073727b874c6a853320603c246d69c403"
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\postgres-template-001\\sft\\adapter",
+    "model_sha256": "4e5819e321e9c6d513662f843c6e1108e9f1aa2f6edab9ef4de98dd8f8c9833b"
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\postgres-template-001\\grpo\\adapter",
+    "model_sha256": "115277a78f97a09f1ec40beaa365686c870c21dd6739dc27598af0e8a60430d7"
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\postgres-template-001\\opd\\adapter",
+    "model_sha256": "b4632774e44c3d0a1814eba246049cddb233bb0204dba31619212db81d500c48"
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archlinux-template-001\\sft\\adapter",
+    "model_sha256": "1e26b5526dfd87ebefce3397503d57524157cc6b8b7c7358fb0c5d62e46fdcfa"
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archlinux-template-001\\grpo\\adapter",
+    "model_sha256": "cf404b1e3e08e17cd6f9dfed07625f89edace481a08a2b845fb6383e2daf93a1"
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\archlinux-template-001\\opd\\adapter",
+    "model_sha256": "b04382466b29bc3353c1d1fc18730fa43a609c7367bbec7f92ed47f0b29b0a53"
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-001\\sft\\adapter",
+    "model_sha256": "5fd6f36c60e500b3051c78f1e8b14e0a83eef8b75528694669218e2490e4f3e3"
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-001\\grpo\\adapter",
+    "model_sha256": "ba19c68589418eac81d492aac7f455630e20be203a05e224ff568084b1d13943"
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\w3c-template-001\\opd\\adapter",
+    "model_sha256": "048b33338a1d7b32fb7fae5b2ebd0656817cb46ca60b31c9c66c152077162c0e"
+  },
+  {
+    "cluster_id": "php-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\php-template-001\\sft\\adapter",
+    "model_sha256": "ab65c35e2e8431305b35ca8c863e55cf390d065afe500f7834877054579f5f8c"
+  },
+  {
+    "cluster_id": "php-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\php-template-001\\grpo\\adapter",
+    "model_sha256": "00a8621f8ba35e29c6f725c90b1cab0d5158fc474ab7ef295bd9b22320f8b90b"
+  },
+  {
+    "cluster_id": "php-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\php-template-001\\opd\\adapter",
+    "model_sha256": "b5303c83a8c5a8d222a4d3bb33db09fd215d234b29d553c41b8e8c787c5905f1"
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cornell-template-001\\sft\\adapter",
+    "model_sha256": "c9397e842a657edbbea9bbf3faa7dc936846ebd3a14fc191d52c61c97c03cb2b"
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cornell-template-001\\grpo\\adapter",
+    "model_sha256": "0e5636cc746f1078080cb31eefac518e8b9bf6f3a8254eda0bfe62f3db1f4c65"
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\cornell-template-001\\opd\\adapter",
+    "model_sha256": "ea22f8cfa82bfc9eb555d9401c9c45eacc0d50be9654295d867ee7303c1290d9"
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\debian-zh-template-001\\sft\\adapter",
+    "model_sha256": "1ee149c5ab512097e2690b54c507dcaed6219e77270e0a0100c8c7d10b7c8d5e"
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\debian-zh-template-001\\grpo\\adapter",
+    "model_sha256": "3ed77f5fae3d99ee5c98c70839094e6bcad3e5d450c96ba03d1d8e64adebd8c8"
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\debian-zh-template-001\\opd\\adapter",
+    "model_sha256": "68b0e69425b7488cbe91a073902f1284558bbfca97e35e5900452e8383fc292a"
+  },
+  {
+    "cluster_id": "python-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\python-template-001\\sft\\adapter",
+    "model_sha256": "51dddd298f600a0a1353094679214f6a576ee4ee671e56668a53bb46aaca624f"
+  },
+  {
+    "cluster_id": "python-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\python-template-001\\grpo\\adapter",
+    "model_sha256": "51dddd298f600a0a1353094679214f6a576ee4ee671e56668a53bb46aaca624f"
+  },
+  {
+    "cluster_id": "python-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\python-template-001\\opd\\adapter",
+    "model_sha256": "f2e923af233b77cd168feb9b08d7267f5a156a406c9eea2c06df9db287aed6a3"
+  },
+  {
+    "cluster_id": "python-zh-template-001",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\python-zh-template-001\\sft\\adapter",
+    "model_sha256": "b4c18338a32b599fdafd2435c33e8477a2023a11c6c9ba1336e3daed0c951425"
+  },
+  {
+    "cluster_id": "python-zh-template-001",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\python-zh-template-001\\grpo\\adapter",
+    "model_sha256": "b4c18338a32b599fdafd2435c33e8477a2023a11c6c9ba1336e3daed0c951425"
+  },
+  {
+    "cluster_id": "python-zh-template-001",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\python-zh-template-001\\opd\\adapter",
+    "model_sha256": "6fa0e5fc6baa62d5ffd66ecce98aa33db84261052d6f0d0d2af1f7286d4aebea"
+  },
+  {
+    "cluster_id": "extra-python-52593369a2",
+    "method": "sft",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-python-52593369a2\\sft\\adapter",
+    "model_sha256": "b6c45282a36e1e2f358b1bca319311890b27bddc1ff400f81620be76632c5da1"
+  },
+  {
+    "cluster_id": "extra-python-52593369a2",
+    "method": "grpo",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-python-52593369a2\\grpo\\adapter",
+    "model_sha256": "36994ef7ca546f7681c7a5b2a69a9740e70fe1292663bc3bf1a2df48e85f831e"
+  },
+  {
+    "cluster_id": "extra-python-52593369a2",
+    "method": "opd",
+    "adapter_path": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\extra-python-52593369a2\\opd\\adapter",
+    "model_sha256": "a411ebead0a421c7049f1250e5ba90aeec6c12f31f59ef54b6d9c0899116d03e"
+  }
+]

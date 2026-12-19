@@ -1,0 +1,2602 @@
+[
+  {
+    "cluster_id": "berkeley-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 94.52553623087263,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "berkeley-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 94.52553623087263,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "berkeley-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 94.52553623087263,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "berkeley-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 94.52553623087263,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 93.91742555895259,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 97.04271985503574,
+    "steps": 5,
+    "quality_delta_from_base": 3.1252942960831547,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 97.04271985503574,
+    "steps": 5,
+    "quality_delta_from_base": 3.1252942960831547,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 93.91742555895259,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-002",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-002",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-002",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-002",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 97.74853054232747,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 99.97734355229383,
+    "steps": 5,
+    "quality_delta_from_base": 2.228813009966359,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 99.97734355229383,
+    "steps": 5,
+    "quality_delta_from_base": 2.228813009966359,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 99.97734355229383,
+    "steps": 8,
+    "quality_delta_from_base": 2.228813009966359,
+    "steps_delta_from_base": -2,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sympy-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 99.26396797547963,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sympy-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 99.89434692371935,
+    "steps": 5,
+    "quality_delta_from_base": 0.6303789482397235,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sympy-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 99.89434692371935,
+    "steps": 5,
+    "quality_delta_from_base": 0.6303789482397235,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sympy-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 99.89434692371935,
+    "steps": 4,
+    "quality_delta_from_base": 0.6303789482397235,
+    "steps_delta_from_base": -1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 66.72415793675277,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 67.20598213397139,
+    "steps": 5,
+    "quality_delta_from_base": 0.48182419721861436,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 67.20598213397139,
+    "steps": 5,
+    "quality_delta_from_base": 0.48182419721861436,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 66.72415793675277,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 80.19671163478648,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 80.19671163478648,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 80.19671163478648,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 80.19671163478648,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 78.91154482560029,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 98.82826872336108,
+    "steps": 11,
+    "quality_delta_from_base": 19.91672389776079,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 98.82826872336108,
+    "steps": 5,
+    "quality_delta_from_base": 19.91672389776079,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 98.82826872336108,
+    "steps": 11,
+    "quality_delta_from_base": 19.91672389776079,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 9.980573507713807,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 99.67125190555046,
+    "steps": 5,
+    "quality_delta_from_base": 89.69067839783665,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 99.67125190555046,
+    "steps": 5,
+    "quality_delta_from_base": 89.69067839783665,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 99.67125190555046,
+    "steps": 5,
+    "quality_delta_from_base": 89.69067839783665,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 94.91314946373991,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 99.80788177339903,
+    "steps": 5,
+    "quality_delta_from_base": 4.894732309659119,
+    "steps_delta_from_base": -5,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 99.80788177339903,
+    "steps": 5,
+    "quality_delta_from_base": 4.894732309659119,
+    "steps_delta_from_base": -5,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 99.80788177339903,
+    "steps": 5,
+    "quality_delta_from_base": 4.894732309659119,
+    "steps_delta_from_base": -5,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "react-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 90.53464519536857,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "react-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 90.79500493602669,
+    "steps": 5,
+    "quality_delta_from_base": 0.2603597406581173,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "react-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 90.79500493602669,
+    "steps": 5,
+    "quality_delta_from_base": 0.2603597406581173,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "react-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 90.53464519536857,
+    "steps": 8,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 77.53990116131648,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 92.09942141695237,
+    "steps": 5,
+    "quality_delta_from_base": 14.559520255635888,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 92.09942141695237,
+    "steps": 5,
+    "quality_delta_from_base": 14.559520255635888,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 92.09942141695237,
+    "steps": 7,
+    "quality_delta_from_base": 14.559520255635888,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 80.58239025882204,
+    "steps": 7,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 88.08239025882203,
+    "steps": 10,
+    "quality_delta_from_base": 7.499999999999986,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 88.08239025882203,
+    "steps": 10,
+    "quality_delta_from_base": 7.499999999999986,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 80.58239025882204,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 97.1033243829263,
+    "steps": 8,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 97.1033243829263,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 97.1033243829263,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 97.1033243829263,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "django-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 17.720898284038892,
+    "steps": 7,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "django-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 82.2791017159611,
+    "steps_delta_from_base": -2,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "django-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 82.2791017159611,
+    "steps_delta_from_base": -2,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "django-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 4,
+    "quality_delta_from_base": 82.2791017159611,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 86.4304154389524,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 88.62518397281643,
+    "steps": 5,
+    "quality_delta_from_base": 2.1947685338640355,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 88.62518397281643,
+    "steps": 5,
+    "quality_delta_from_base": 2.1947685338640355,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 86.4304154389524,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 45.774782212753365,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 99.2415833668762,
+    "steps": 11,
+    "quality_delta_from_base": 53.466801154122834,
+    "steps_delta_from_base": 7,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 99.2415833668762,
+    "steps": 11,
+    "quality_delta_from_base": 53.466801154122834,
+    "steps_delta_from_base": 7,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 99.2415833668762,
+    "steps": 11,
+    "quality_delta_from_base": 53.466801154122834,
+    "steps_delta_from_base": 7,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-002",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 98.3271186440678,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-002",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 98.3271186440678,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-002",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 98.3271186440678,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-002",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 99.31482965931863,
+    "steps": 5,
+    "quality_delta_from_base": 0.9877110152508379,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "go-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 22.398782843535503,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "go-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 92.69937500330133,
+    "steps": 5,
+    "quality_delta_from_base": 70.30059215976583,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "go-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 92.69937500330133,
+    "steps": 5,
+    "quality_delta_from_base": 70.30059215976583,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "go-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 26.831881945288355,
+    "steps": 10,
+    "quality_delta_from_base": 4.433099101752852,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "jupyter-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "jupyter-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "jupyter-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "jupyter-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 8,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 66.68606104547831,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 66.68606104547831,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 74.1860610454783,
+    "steps": 10,
+    "quality_delta_from_base": 7.499999999999986,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 66.68606104547831,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "ruby-template-002",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 11,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "ruby-template-002",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "ruby-template-002",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "ruby-template-002",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 97.00578034682081,
+    "steps": 10,
+    "quality_delta_from_base": -2.9942196531791865,
+    "steps_delta_from_base": -1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 88.90011463796827,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 96.43341240629702,
+    "steps": 10,
+    "quality_delta_from_base": 7.533297768328751,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 96.43341240629702,
+    "steps": 10,
+    "quality_delta_from_base": 7.533297768328751,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 96.43341240629702,
+    "steps": 10,
+    "quality_delta_from_base": 7.533297768328751,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 96.6461578276573,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 3.353842172342695,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 3.353842172342695,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 96.6461578276573,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "matplotlib-template-002",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 98.42544336089944,
+    "steps": 8,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "matplotlib-template-002",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 98.42544336089944,
+    "steps": 8,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "matplotlib-template-002",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 98.42544336089944,
+    "steps": 8,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "matplotlib-template-002",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 98.42544336089944,
+    "steps": 7,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 95.42203535665473,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 4.577964643345268,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 4.577964643345268,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 95.42203535665473,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 10.645515185872819,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 99.66860580163623,
+    "steps": 5,
+    "quality_delta_from_base": 89.02309061576341,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 99.66860580163623,
+    "steps": 5,
+    "quality_delta_from_base": 89.02309061576341,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 99.57394069460126,
+    "steps": 8,
+    "quality_delta_from_base": 88.92842550872844,
+    "steps_delta_from_base": -2,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 88.75012052956147,
+    "steps": 7,
+    "quality_delta_from_base": -11.249879470438529,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 30.84649864521556,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 98.43927529190499,
+    "steps": 5,
+    "quality_delta_from_base": 67.59277664668943,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 98.43927529190499,
+    "steps": 5,
+    "quality_delta_from_base": 67.59277664668943,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 98.43927529190499,
+    "steps": 5,
+    "quality_delta_from_base": 67.59277664668943,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "go-template-002",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 86.97003503872611,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "go-template-002",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 93.9852842776315,
+    "steps": 10,
+    "quality_delta_from_base": 7.015249238905383,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "go-template-002",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 86.97003503872611,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "go-template-002",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 86.97003503872611,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 80.35972753780814,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 88.013353115727,
+    "steps": 10,
+    "quality_delta_from_base": 7.653625577918859,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 88.013353115727,
+    "steps": 10,
+    "quality_delta_from_base": 7.653625577918859,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 80.35972753780814,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-003",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 96.32509789105514,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-003",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 96.32509789105514,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-003",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 96.32509789105514,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "pandas-template-003",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 96.32509789105514,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 93.72059961950578,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 93.72059961950578,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 93.72059961950578,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 93.72059961950578,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-005",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 95.19434458181024,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-005",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 95.19434458181024,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-005",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 95.19434458181024,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-005",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 95.19434458181024,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 25.77936133470623,
+    "steps": 7,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 94.9540390117589,
+    "steps": 10,
+    "quality_delta_from_base": 69.17467767705267,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 94.9540390117589,
+    "steps": 10,
+    "quality_delta_from_base": 69.17467767705267,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 94.9540390117589,
+    "steps": 10,
+    "quality_delta_from_base": 69.17467767705267,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 83.8536606061928,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 94.64135001430672,
+    "steps": 5,
+    "quality_delta_from_base": 10.78768940811392,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 83.8536606061928,
+    "steps": 7,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 92.44168015302397,
+    "steps": 10,
+    "quality_delta_from_base": 8.588019546831163,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-django-dcdb424ef6",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-django-dcdb424ef6",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-django-dcdb424ef6",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-django-dcdb424ef6",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 8,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 72.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 72.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 72.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 72.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-sympy-71f25575b3",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 99.01017745790952,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-sympy-71f25575b3",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 99.74339489926423,
+    "steps": 5,
+    "quality_delta_from_base": 0.7332174413547108,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-sympy-71f25575b3",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 99.74339489926423,
+    "steps": 5,
+    "quality_delta_from_base": 0.7332174413547108,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-sympy-71f25575b3",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 99.01017745790952,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 24.383534649795834,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 99.98319327731093,
+    "steps": 5,
+    "quality_delta_from_base": 75.5996586275151,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 99.98319327731093,
+    "steps": 5,
+    "quality_delta_from_base": 75.5996586275151,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 99.98319327731093,
+    "steps": 5,
+    "quality_delta_from_base": 75.5996586275151,
+    "steps_delta_from_base": 1,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 67.16902050776703,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 98.92866160946537,
+    "steps": 5,
+    "quality_delta_from_base": 31.759641101698335,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 98.92866160946537,
+    "steps": 5,
+    "quality_delta_from_base": 31.759641101698335,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 94.27162418670044,
+    "steps": 5,
+    "quality_delta_from_base": 27.102603678933406,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-cac0bdd9",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 98.2683399032488,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-cac0bdd9",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 98.2683399032488,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-cac0bdd9",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 98.2683399032488,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-cac0bdd9",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 98.2683399032488,
+    "steps": 11,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 82.23783497934608,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 82.23783497934608,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 82.23783497934608,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 82.23783497934608,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 94.61443956532997,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 94.61443956532997,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 94.61443956532997,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 94.61443956532997,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 93.37385476255793,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 93.27833633403537,
+    "steps": 10,
+    "quality_delta_from_base": -0.09551842852255277,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 93.27833633403537,
+    "steps": 10,
+    "quality_delta_from_base": -0.09551842852255277,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 93.37385476255793,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 9
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 94.97518298852503,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 94.97518298852503,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 94.97518298852503,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 85.52007806648018,
+    "steps": 10,
+    "quality_delta_from_base": -9.455104922044853,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-a8238239",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 96.39169318048819,
+    "steps": 11,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-a8238239",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 96.39169318048819,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-a8238239",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 96.39169318048819,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-a8238239",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 96.39169318048819,
+    "steps": 11,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 83.86405792652077,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 83.86405792652077,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 83.86405792652077,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 83.86405792652077,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 94.38469744411871,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 93.78036695363998,
+    "steps": 5,
+    "quality_delta_from_base": -0.6043304904787306,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 93.78036695363998,
+    "steps": 5,
+    "quality_delta_from_base": -0.6043304904787306,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 94.38469744411871,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 95.21518987341773,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 95.21518987341773,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 95.21518987341773,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 95.21518987341773,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cern-template-001-refined-6cfe80bb",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cern-template-001-refined-6cfe80bb",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cern-template-001-refined-6cfe80bb",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cern-template-001-refined-6cfe80bb",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 95.61034734271576,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 95.61034734271576,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 95.61034734271576,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 95.61034734271576,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-39fad1e2",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 98.6227528532269,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-39fad1e2",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 98.6227528532269,
+    "steps": 7,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-39fad1e2",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 98.6227528532269,
+    "steps": 7,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-39fad1e2",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 98.6227528532269,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "typescript-template-001-refined-a98dae7b",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 99.71093047359454,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "typescript-template-001-refined-a98dae7b",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 99.71093047359454,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "typescript-template-001-refined-a98dae7b",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 99.71093047359454,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "typescript-template-001-refined-a98dae7b",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 99.73376176683563,
+    "steps": 5,
+    "quality_delta_from_base": 0.022831293241083017,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 95.02346512636915,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 95.02346512636915,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 95.02346512636915,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 95.02346512636915,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 39.50653600986227,
+    "steps": 7,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 60.42981240675139,
+    "steps": 10,
+    "quality_delta_from_base": 20.923276396889115,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 60.42981240675139,
+    "steps": 10,
+    "quality_delta_from_base": 20.923276396889115,
+    "steps_delta_from_base": 3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 70.29868592352435,
+    "steps": 4,
+    "quality_delta_from_base": 30.792149913662072,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 93.04277485116467,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 99.96183395291202,
+    "steps": 5,
+    "quality_delta_from_base": 6.919059101747351,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 99.96183395291202,
+    "steps": 5,
+    "quality_delta_from_base": 6.919059101747351,
+    "steps_delta_from_base": -5,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 93.04277485116467,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 72.18641129862361,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 64.52867697468925,
+    "steps": 10,
+    "quality_delta_from_base": -7.657734323934363,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 72.18641129862361,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 72.18641129862361,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "php-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 12.551778572148937,
+    "steps": 4,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "php-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 66.76071007981591,
+    "steps": 10,
+    "quality_delta_from_base": 54.208931507666975,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "php-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 66.76071007981591,
+    "steps": 10,
+    "quality_delta_from_base": 54.208931507666975,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "php-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 14.76190369933543,
+    "steps": 10,
+    "quality_delta_from_base": 2.210125127186494,
+    "steps_delta_from_base": 6,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "historical_split": "train",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 80.22874191296741,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "historical_split": "train",
+    "model": "SFT",
+    "quality": 80.22874191296741,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "historical_split": "train",
+    "model": "SFT＋GRPO",
+    "quality": 80.22874191296741,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "historical_split": "train",
+    "model": "OPD",
+    "quality": 80.22874191296741,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 45.250113125029806,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 45.250113125029806,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 45.250113125029806,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 45.250113125029806,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "python-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "python-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "python-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "python-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 10,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "python-zh-template-001",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 99.91298570849594,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "python-zh-template-001",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0870142915040617,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "python-zh-template-001",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0870142915040617,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "python-zh-template-001",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 99.91298570849594,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-python-52593369a2",
+    "historical_split": "validation",
+    "model": "Qwen3-8B 基础模型",
+    "quality": 100.0,
+    "steps": 8,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": 0,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-python-52593369a2",
+    "historical_split": "validation",
+    "model": "SFT",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-python-52593369a2",
+    "historical_split": "validation",
+    "model": "SFT＋GRPO",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  },
+  {
+    "cluster_id": "extra-python-52593369a2",
+    "historical_split": "validation",
+    "model": "OPD",
+    "quality": 100.0,
+    "steps": 5,
+    "quality_delta_from_base": 0.0,
+    "steps_delta_from_base": -3,
+    "test_pages": 10
+  }
+]

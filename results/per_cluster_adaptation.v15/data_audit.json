@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "clusters": 65,
+  "unique_pages": 1492,
+  "adapt_pages": 650,
+  "selection_pages": 195,
+  "test_pages": 647,
+  "test_pages_excluded_from_update": true
+}

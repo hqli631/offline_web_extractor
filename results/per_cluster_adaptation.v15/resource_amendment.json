@@ -1,0 +1,8 @@
+{
+  "wall_cap_seconds": 36000,
+  "original_wall_cap_seconds": 21600,
+  "reason": "Complete all 65 clusters on existing rented resource after prolonged bridge wait; no purchase, renewal or API budget increase. User authorized reasonable resources and continuation until training ends.",
+  "time": 1796467531.4093874,
+  "old_sha256": "c784623160083745cabd629b55b2cf851d1a86be63c3951bc797d7c383665159",
+  "new_sha256": "e422e61ca9ca1aae92a6fe19c037f937dc17b9ec5a2e90eb483995886cc6ddcb"
+}

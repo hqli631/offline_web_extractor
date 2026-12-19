@@ -1,0 +1,16 @@
+{
+  "api_calls": 373,
+  "known_api_cost_cny": "5.498724",
+  "unknown_reserved_cny": 0,
+  "input_tokens": 380593,
+  "output_tokens": 25878,
+  "api_halted": false,
+  "job_seconds": 27519.293699026108,
+  "input_scoring_tokens": 11157969,
+  "action_tokens": 16158,
+  "rent": "用户提供资源，租金未提供；GPU作业时间包括工具/API等待，不等于GPU核忙时",
+  "historical_cumulative_api_known_cny": 536.284368,
+  "historical_unknown_reserved_cny": 14.549532,
+  "historical_cost_source": "historical_cost_snapshot.json",
+  "cumulative_api_known_cny": 541.783092
+}

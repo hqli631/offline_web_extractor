@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "failures": [],
+  "completed": 65,
+  "planned": 65,
+  "all_clusters_completed": true,
+  "page_hash_checks": 1492,
+  "adapter_files": 195,
+  "cluster_archives_verified": 65,
+  "adapter_behavior_reload_checks": 195,
+  "text_files_scanned": 3796,
+  "exact_configured_secrets_scan": true,
+  "secret_sources_present": true,
+  "download_hash_verified": true
+}

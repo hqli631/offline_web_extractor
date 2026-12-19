@@ -1,0 +1,9 @@
+{
+  "raw_results": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\results.json",
+  "models": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15",
+  "training_log": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\training.log",
+  "verification_log": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\verification.log",
+  "teacher_ledger": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\teacher\\ledger.json",
+  "tasks": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\tasks.json",
+  "reload_checks": "D:\\codex project\\offline_web_extractor\\outputs\\realweb_training.v15\\downloaded\\run15\\reload_checks.json"
+}

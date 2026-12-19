@@ -1,0 +1,41 @@
+{
+  "version": "v15-per-cluster-adaptation",
+  "base": "Qwen3-8B",
+  "seed": 117,
+  "gpu_cap_seconds": 21600,
+  "sft": {
+    "epochs": 3,
+    "lr": 3e-05,
+    "accumulation": 2,
+    "max_updates": 24
+  },
+  "grpo": {
+    "groups": 6,
+    "group_size": 4,
+    "lr": 5e-06,
+    "temperature": 0.7,
+    "clip": 0.15,
+    "kl": 0.04
+  },
+  "opd": {
+    "rounds": 2,
+    "max_states_per_round": 3,
+    "epochs": 3,
+    "lr": 2e-05,
+    "accumulation": 2,
+    "max_updates_per_round": 8
+  },
+  "api": {
+    "model": "qwen3.8-max",
+    "max_calls": 390,
+    "max_cost_cny": 50,
+    "input_price_per_million": 12,
+    "output_price_per_million": 36,
+    "max_output": 800,
+    "max_request_chars": 24000
+  },
+  "decision": "select on selection pages only: severe, quality then steps; actual trained checkpoints retained even when inferior",
+  "scope": "65 existing clusters; independent base initialization per cluster; historical data not fresh independent corpus test",
+  "teacher": "new on-policy hard-label Qwen3.8-max visible-state guidance; existing per-page references are silver",
+  "comparison": "23 historical dev subset paired comparison; all65 separate; unchanged raw quality formula"
+}

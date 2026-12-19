@@ -1,0 +1,23 @@
+{
+  "sft": {
+    "improved": 30,
+    "degraded": 4,
+    "unchanged": 31,
+    "faster": 16,
+    "slower": 14
+  },
+  "grpo": {
+    "improved": 29,
+    "degraded": 2,
+    "unchanged": 34,
+    "faster": 16,
+    "slower": 13
+  },
+  "opd": {
+    "improved": 20,
+    "degraded": 2,
+    "unchanged": 43,
+    "faster": 14,
+    "slower": 17
+  }
+}

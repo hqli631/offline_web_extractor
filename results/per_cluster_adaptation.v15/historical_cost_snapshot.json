@@ -1,0 +1,26 @@
+{
+  "source": "results/latest/cost_summary.json",
+  "sha256": "d4117a59cf8e825f150dec8eb416f9e79e9871b0946a5090c861f3386e30020c",
+  "content": {
+    "new_calls": 252,
+    "new_usage": {
+      "prompt_tokens": 263460,
+      "completion_tokens": 19674,
+      "total_tokens": 283134
+    },
+    "new_known_cost_cny": "3.869784",
+    "new_unknown_reserved_cny": "0",
+    "historical_known_cost_cny": "532.414584",
+    "historical_unknown_reserved_cny": "14.549532",
+    "cumulative_known_cost_cny": "536.284368",
+    "cumulative_known_plus_unknown_cny": "550.833900",
+    "gpu_rental_cny": null,
+    "pricing_basis": "usage; estimated CNY12 input/CNY36 output per million, no cache discount",
+    "branches": {
+      "static": "1.933320",
+      "opd1": "0.647352",
+      "opd2": "0.639540",
+      "opd3": "0.649572"
+    }
+  }
+}

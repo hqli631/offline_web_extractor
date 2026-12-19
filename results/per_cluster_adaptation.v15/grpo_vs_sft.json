@@ -1,0 +1,392 @@
+[
+  {
+    "cluster_id": "berkeley-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "wordpress-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "numpy-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "wordpress-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "sympy-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "debian-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "cambridge-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "nginx-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": -6,
+    "updates": 5
+  },
+  {
+    "cluster_id": "nginx-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "sympy-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "react-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "pandas-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  },
+  {
+    "cluster_id": "loc-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "mdn-zh-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 6
+  },
+  {
+    "cluster_id": "matplotlib-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 5
+  },
+  {
+    "cluster_id": "django-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "mdn-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "ubuntu-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 5
+  },
+  {
+    "cluster_id": "pandas-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "go-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "jupyter-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "mdn-template-002",
+    "quality_delta": 7.499999999999986,
+    "steps_delta": 0,
+    "updates": 6
+  },
+  {
+    "cluster_id": "ruby-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 3
+  },
+  {
+    "cluster_id": "w3c-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  },
+  {
+    "cluster_id": "llvm-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "matplotlib-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "julia-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  },
+  {
+    "cluster_id": "vue-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  },
+  {
+    "cluster_id": "scipy-template-001",
+    "quality_delta": 11.249879470438529,
+    "steps_delta": 3,
+    "updates": 4
+  },
+  {
+    "cluster_id": "w3c-template-003",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "go-template-002",
+    "quality_delta": -7.015249238905383,
+    "steps_delta": 0,
+    "updates": 6
+  },
+  {
+    "cluster_id": "loc-template-002",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 6
+  },
+  {
+    "cluster_id": "pandas-template-003",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "w3c-template-004",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "w3c-template-005",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "mongodb-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "extra-rust-538988f1b7",
+    "quality_delta": -10.78768940811392,
+    "steps_delta": 2,
+    "updates": 5
+  },
+  {
+    "cluster_id": "extra-django-dcdb424ef6",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "extra-python-0933a87f79",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 2
+  },
+  {
+    "cluster_id": "extra-sympy-71f25575b3",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "extra-flask-1937c3d4ca",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 2
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-2cbeabcd",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "numpy-template-001-refined-cac0bdd9",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-83ba5fb5",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 2
+  },
+  {
+    "cluster_id": "cambridge-template-001-refined-40e6987a",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-230f8ff1",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "archwiki-zh-template-001-refined-5b3c3c1e",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 6
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-a8238239",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  },
+  {
+    "cluster_id": "fastapi-template-001-refined-c25412fc",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "nobel-template-001-refined-5ab801b0",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "cern-template-001-refined-07d86c20",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "cern-template-001-refined-6cfe80bb",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-80c0cc9b",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "sklearn-template-001-refined-39fad1e2",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  },
+  {
+    "cluster_id": "typescript-template-001-refined-a98dae7b",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "opensuse-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "postgres-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 5
+  },
+  {
+    "cluster_id": "archlinux-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 5
+  },
+  {
+    "cluster_id": "w3c-template-001",
+    "quality_delta": 7.657734323934363,
+    "steps_delta": 0,
+    "updates": 5
+  },
+  {
+    "cluster_id": "php-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 2
+  },
+  {
+    "cluster_id": "cornell-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  },
+  {
+    "cluster_id": "debian-zh-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 1
+  },
+  {
+    "cluster_id": "python-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "python-zh-template-001",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 0
+  },
+  {
+    "cluster_id": "extra-python-52593369a2",
+    "quality_delta": 0.0,
+    "steps_delta": 0,
+    "updates": 4
+  }
+]

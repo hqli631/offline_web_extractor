@@ -2,6 +2,8 @@
 
 先按布局聚簇，为每簇生成、验证并发布共享XPath，由CPU批量提取。异常页面进入受限Agent修复。Actor采用Qwen3-8B，对比基础模型、SFT、SFT＋GRPO和OPD，并以条例驱动RSI检验Rubrics反馈对训练奖励的改进。
 
+当前主方案采用共享Actor：每种方案维护一套模型参数，各网页簇使用自己的代表页、搜索状态与抽取规则。2026-12-05经用户确认，逐簇独立适配作为补充实验保留，不替换主方案。共享参数不代表所有簇共用同一条XPath。见[方案选择说明](docs/ACTOR_STRATEGY.md)。
+
 ## 当前结果
 
 相同23个开发簇527页；逐页Qwen3.8-max输出作为silver参考；开发集已用于选模型，不是独立测试。
@@ -33,6 +35,12 @@
 
 正式结果采用预设流程选出的第18次尝试检查点。连续训练末Actor的 **91.86分／7.48步** 单独保留为终点诊断。没有同起点普通GRPO消融，不能把全部差值独立归因于条例；自动采用列表为空，原主模型未被替换。完整方法、网页案例、候选排列敏感性和运行条件见[RSI说明](docs/RUBRICS_RSI.md)。
 
+## 项目更新与补充实验
+
+- [共享策略方案与模型选择](docs/ACTOR_STRATEGY.md)
+- [近期实验索引](docs/EXPERIMENT_STATUS.md)：区分已完成实验、未通过门槛的尝试与未采用结果。
+- [逐页面集合独立适配对照](results/per_cluster_adaptation.v15/README.md)：补充实验，不替换共享策略主方案。
+
 ## 目录
 
 | 目录 | 内容 |
@@ -57,5 +65,7 @@ Python3.10+，安装requirements.txt。Windows使用run.cmd。
     ./run.cmd extract --show-candidates
     ./run.cmd test
     python -m tools.current_results
+
+运行完整离线回归测试前，安装开发依赖：`python -m pip install -r requirements-dev.txt`。测试包含SSH配置校验，但不会建立远程连接；依赖原始任务数据的分区检查可使用已发布的页面ID清单。未安装PyTorch时，相关张量测试会明确跳过。
 
 GPU依赖见训练规划。仅Actor更新参数，Reference和Critic为固定工具流程。策略选择受限候选动作，不是任意XPath生成。API Key仅从本机环境变量读取。

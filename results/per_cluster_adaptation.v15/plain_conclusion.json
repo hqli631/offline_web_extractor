@@ -1,0 +1,4 @@
+{
+  "text": "SFT相对Qwen3-8B 基础模型：质量分提高12.14分，平均搜索减少0.38步。 SFT＋GRPO相对SFT：质量分提高0.13分，平均搜索减少0.02步。 OPD相对Qwen3-8B 基础模型：质量分提高9.82分，平均搜索增加0.45步。",
+  "score_definition": "unchanged raw five-dimensional silver quality"
+}

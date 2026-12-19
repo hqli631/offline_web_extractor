@@ -10,8 +10,12 @@ def main():
         verify();return
     for n in ('comparison.csv','comparison.json','quality_components.json','quality_score_definition.json','FINAL_REPORT.md','index.html'):
         shutil.copy2(v11/n,OUT/n)
+    strategy='当前主方案采用共享Actor：每种方案共享模型参数，各簇分别搜索并发布自己的规则。逐簇独立适配保留为补充实验；经用户确认，本页继续采用上一轮23簇527页结果。此选择综合质量、搜索效率和训练维护成本，不代表共享方式在全部指标上占优。'
+    report=OUT/'FINAL_REPORT.md';text=report.read_text(encoding='utf8');heading,rest=text.split(chr(10),1)
+    report.write_text(heading+chr(10)*2+strategy+chr(10)+rest,encoding='utf8')
     # No links into local-only outputs on the published page.
     page=(OUT/'index.html').read_text(encoding='utf8');page=page.replace(' · <a href="full_experiment_archive/index.html">完整实验与失败记录</a>','')
+    page=page.replace('</h1>','</h1><p>'+strategy+'</p>',1)
     if (OUT/'opd_memory/index.html').exists():
         page=page.replace('</html>','<p><a href="opd_memory/index.html">最新OPD效率专项训练：结果与失败分析</a></p></html>')
     if (OUT/'opd_repair/index.html').exists():
